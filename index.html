@@ -133,7 +133,7 @@
         <ol class="steps">
             <li>When <code>single</code> backup mode is enabled, run <code>sudo bash oscar.sh backup</code> and <code>sudo bash oscar.sh backup-verify</code> from the active release directory before upgrading.</li>
             <li>Extract the target <code>oscar-3.12.0.zip</code> archive into a separate sibling directory — never unzip over an existing release directory.</li>
-            <li>Copy only <code>.env</code>, <code>secrets/</code>, and <code>tls/</code> (plus <code>.oscar-volume-adoption</code> if previously adopted) into the newly extracted directory.</li>
+            <li>Copy only <code>.env</code>, <code>secrets/</code>, and <code>tls/</code> into the newly extracted directory (in-place upgrades require an existing <code>4.0.0+</code> deployment; pre-4.0 pilot sites perform a clean <code>oscar init</code>).</li>
             <li>Run <code>sudo bash oscar.sh upgrade</code> (or <code>.\oscar.bat upgrade</code>) and confirm all containers return <code>healthy</code> with preserved named volumes and archive roots.</li>
         </ol>
         <div class="links">

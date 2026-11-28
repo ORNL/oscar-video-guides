@@ -76,7 +76,7 @@ Verify a pre-upgrade snapshot, copy only .env, secrets/, and tls/ into a newly e
 
 1. When `single` backup mode is enabled, run `sudo bash oscar.sh backup` and `sudo bash oscar.sh backup-verify` from the active release directory before upgrading.
 2. Extract the target `oscar-3.12.0.zip` archive into a separate sibling directory — never unzip over an existing release directory.
-3. Copy only `.env`, `secrets/`, and `tls/` (plus `.oscar-volume-adoption` if previously adopted) into the newly extracted directory.
+3. Copy only `.env`, `secrets/`, and `tls/` into the newly extracted directory (in-place upgrades require an existing `4.0.0+` deployment; pre-4.0 pilot sites perform a clean `oscar init`).
 4. Run `sudo bash oscar.sh upgrade` (or `.\oscar.bat upgrade`) and confirm all containers return `healthy` with preserved named volumes and archive roots.
 
 <a id="03-archive-and-snapshot-backup"></a>
