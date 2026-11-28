@@ -347,8 +347,8 @@ Open Users & Access -> System Update (/users?tab=update), discover and SHA-256-v
 
 - **Video:** [Watch `30-zero-login-github-system-update.mp4` (38s, 1118.9 KiB)](videos/30-zero-login-github-system-update.mp4) · [WebVTT Captions](captions/30-zero-login-github-system-update.vtt) · [SRT Captions](captions/30-zero-login-github-system-update.srt)
 
-1. Open **Users & Access -> System Update** (`/users?tab=update`) to verify `Zero GitHub Login Required` and `Host Update Agent: Active`.
-2. Click **Check GitHub Releases** to discover the latest official `ORNL/oscar` release anonymously via `releases/latest` and `releases.atom` and verify its expected SHA-256 digest.
+1. Open **Users & Access -> System Update** (`/users?tab=update`) to verify `No GitHub Login Required`, `Host Update Agent: Active`, and the **Release Channel** selector (**Production (Stable — Latest)** default vs. optional **Development (Pre-release — Opt-in)**).
+2. Click **Check GitHub for Updates** to discover the latest official `ORNL/oscar` release (or opted-in Dev pre-release) anonymously via `releases/latest` and `releases.atom` and verify its expected SHA-256 digest.
 3. Click **Download & Install** to open the native confirmation `<dialog>` (`Cancel` focused by default), review sibling-directory extraction and automatic fail-safe rollback, and confirm installation.
 4. Monitor live host-agent download, SHA-256 verification, container rebuild, and `/healthz` readiness cutover—or upload an air-gapped `oscar-<version>.zip` bundle on offline portals.
 
