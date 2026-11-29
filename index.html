@@ -611,7 +611,7 @@
           <span class="badge">19</span>
           <div>
             <h2>Manage Users, Bulk QR Invites, Offline Passkeys &amp; Federation Tokens</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 39.5s · 2798.3 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 39.5s · 3056.4 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Open Users &amp; Access (/users) to enroll offline WebAuthn Passkeys, bulk-enroll a CSV user list with 1-tap setup QR codes, mint scoped Federation Service Tokens, and launch Servers (/servers?auth=bearer) in Federation Token mode.</p>
@@ -623,7 +623,7 @@
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/19-viewer-users-passkeys-and-access.vtt">
         </video>
         <ol class="steps">
-            <li>Open <strong>Users &amp; Access</strong> (<code>/users</code>) from the navigation drawer to inspect persistent session status (<code>Stays signed in until you click Log Out</code>), register offline <strong>Passkeys / YubiKeys</strong>, or update your local OSCAR password (separate from Octelium tunnel credentials).</li>
+            <li>Open <strong>Users &amp; Access</strong> (<code>/users</code>) from the navigation drawer to inspect persistent session status (<code>Stays signed in until you click Log Out</code>), register offline <strong>Passkeys / YubiKeys</strong>, or update a local OSCAR password (separate from Authentik Zero-Trust SSO credentials).</li>
             <li>Switch to <strong>Users &amp; Roles</strong> and click <strong>Bulk Enroll (CSV / Paste)</strong> to upload or paste a CSV/Excel user list (<code>username, role, display_name, views</code>), preview validated rows, and click <strong>Enroll User(s) &amp; Generate QR Pack</strong>.</li>
             <li>Copy or print the generated <strong>Startup Messages &amp; 1-Tap Setup QR Codes</strong> (<code>/login/enroll?token=oscar_inv_...</code>, including fallback workstation codes for phone-free facilities).</li>
             <li>Open <strong>Federation Tokens</strong>, mint a least-privilege <code>oscar_fed_...</code> token, inspect the minted token banner, and click <strong>Open Servers Page (Federation Token Mode)</strong> (<code>/servers?auth=bearer</code>) to paste the token into <strong>Servers</strong> (<code>HTTPS</code>, port <code>443</code>).</li>
@@ -669,10 +669,10 @@
           <span class="badge">21</span>
           <div>
             <h2>Onboard Authentik SSO Passkey Users &amp; Revoke Access Across All Layers</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 39.5s · 1790.5 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 60.5s · 2558.5 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Create centralized operator and viewer accounts in Authentik, map roles via oscar-admins, oscar-operators, and oscar-viewers, issue single-use 1-tap SSO Passkey enrollment links, and permanently revoke access across Authentik, Octelium Zero-Trust Hub, and OSCAR /users.</p>
+        <p class="summary">Create centralized operator and viewer accounts in Authentik, map roles via oscar-admins, oscar-operators, and oscar-viewers, issue single-use 1-tap SSO Passkey enrollment links, and immediately revoke access across Authentik, Caddy Forward-Auth, and OSCAR /users.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/21-federated-sso-passkey-onboarding-and-revocation.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/21-federated-sso-passkey-onboarding-and-revocation.vtt" default>
@@ -682,8 +682,8 @@
         </video>
         <ol class="steps">
             <li>In <strong>Authentik Admin (<code>https://auth.hub.example.org/if/admin/</code>) -&gt; Directory -&gt; Users</strong>, click <strong>Create</strong>, enter the username, display name, and email address, and add the user to <code>oscar-admins</code>, <code>oscar-operators</code>, or <code>oscar-viewers</code>.</li>
-            <li>Open the user's <strong>Overview</strong> tab and click <strong>Create Recovery Link</strong> to copy a single-use <code>oscar-passkey-onboarding</code> URL so the recipient registers their FIDO2 Passkey in one tap.</li>
-            <li>To completely offboard a user, select the account in <strong>Authentik -&gt; Directory -&gt; Users</strong>, click <strong>Delete</strong>, and confirm permanent deletion (<code>oscar-hub-sync.timer</code> purges Octelium Zero-Trust access automatically), then verify <code>/users</code> on OSCAR nodes.</li>
+            <li>Open the user's <strong>Overview</strong> tab and click <strong>Create Recovery Link</strong> to copy a single-use <code>oscar-passkey-onboarding</code> URL so the recipient registers a FIDO2 Passkey in one tap.</li>
+            <li>To completely offboard a user, select the account in <strong>Authentik -&gt; Directory -&gt; Users</strong>, click <strong>Delete</strong>, and confirm permanent deletion (Caddy Forward-Auth blocks every hub and site URL immediately with zero sync lag), then verify <code>/users</code> on OSCAR nodes.</li>
         </ol>
         <div class="links">
           <a href="videos/21-federated-sso-passkey-onboarding-and-revocation.mp4" aria-label="MP4 Video — Module 21: Onboard Authentik SSO Passkey Users &amp; Revoke Access Across All Layers">MP4 Video</a>
@@ -1064,6 +1064,35 @@
           <a href="videos/34-start-training-sandbox-and-academy.mp4" aria-label="MP4 Video — Module 34: Launch the Training Sandbox &amp; Start Your First Guided Academy Lab">MP4 Video</a>
           <a href="captions/34-start-training-sandbox-and-academy.vtt" aria-label="WebVTT (.vtt) — Module 34: Launch the Training Sandbox &amp; Start Your First Guided Academy Lab">WebVTT (.vtt)</a>
           <a href="captions/34-start-training-sandbox-and-academy.srt" aria-label="SubRip (.srt) — Module 34: Launch the Training Sandbox &amp; Start Your First Guided Academy Lab">SubRip (.srt)</a>
+        </div>
+      </article>
+
+      <article class="card" id="35-federation-hub-setup-site-connect-and-patching" data-track="Track A — Deployment &amp; Lifecycle (CLI)">
+        <div class="card-head">
+          <span class="badge">35</span>
+          <div>
+            <h2>Deploy, Connect &amp; Patch the Zero-Trust Federation Hub</h2>
+            <p class="meta">Track A — Deployment &amp; Lifecycle (CLI) · 86s · 2241.1 KiB · 1080p NVENC H.264 30 FPS</p>
+          </div>
+        </div>
+        <p class="summary">Deploy the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik), register and connect an OSCAR site with a single-use WireGuard key, open the authenticated Hub Portal and OSCAR Sign-In &amp; SSO Policy, issue a 2-step Passkey + Video #34 invite, and run periodic security patches.</p>
+        <video controls width="1920" height="1080" preload="metadata" playsinline>
+          <source src="videos/35-federation-hub-setup-site-connect-and-patching.mp4" type="video/mp4" />
+          <track kind="captions" srclang="en" label="English" src="captions/35-federation-hub-setup-site-connect-and-patching.vtt" default>
+          <track kind="captions" srclang="es" label="Español" src="captions/es/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="fr" label="Français" src="captions/fr/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/35-federation-hub-setup-site-connect-and-patching.vtt">
+        </video>
+        <ol class="steps">
+            <li>Clone <code>ORNL/oscar-federation-hub</code>, run <code>sudo ./oscar-hub.sh install-prereqs</code>, and initialize Headscale (<code>v0.29.8</code>), Caddy (<code>2.11.9-alpine</code>), and Authentik (<code>2026.8.7</code>) with <code>sudo ./oscar-hub.sh init --domain hub.example.org --admin-email secops@example.org</code>.</li>
+            <li>Register each site (<code>sudo ./oscar-hub.sh add-site central-hq --display-name &quot;Central HQ Portal&quot;</code>), run <code>sudo bash oscar.sh remote-access enable --domain hub.example.org --service central-hq --auth-key-file /root/central-hq.key</code>, and shred the single-use key.</li>
+            <li>Open the authenticated <strong>Hub Portal (<code>https://hub.example.org/</code>)</strong> for 1-click access to connected sites and sandboxes, and verify <strong>Zero-Trust Tunnel SSO (<code>X-Authentik-Username</code>, <code>X-Authentik-Groups</code>)</strong> under OSCAR <strong>Users &amp; Access (<code>/users</code>) -&gt; Sign-In &amp; SSO Policy</strong>.</li>
+            <li>Onboard users with <code>sudo ./oscar-hub.sh invite-user j.rivera --email j.rivera@example.org --role operator</code> (2-step Passkey + Video #34 email), and apply periodic security patches via <code>sudo ./oscar-hub.sh check-updates</code> and <code>sudo ./oscar-hub.sh upgrade</code>.</li>
+        </ol>
+        <div class="links">
+          <a href="videos/35-federation-hub-setup-site-connect-and-patching.mp4" aria-label="MP4 Video — Module 35: Deploy, Connect &amp; Patch the Zero-Trust Federation Hub">MP4 Video</a>
+          <a href="captions/35-federation-hub-setup-site-connect-and-patching.vtt" aria-label="WebVTT (.vtt) — Module 35: Deploy, Connect &amp; Patch the Zero-Trust Federation Hub">WebVTT (.vtt)</a>
+          <a href="captions/35-federation-hub-setup-site-connect-and-patching.srt" aria-label="SubRip (.srt) — Module 35: Deploy, Connect &amp; Patch the Zero-Trust Federation Hub">SubRip (.srt)</a>
         </div>
       </article>
   </main>

@@ -1,15 +1,15 @@
 1
-00:00:00,040 --> 00:00:08,441
-Review persistent Stay Signed In status, offline Passkeys, and local-password vs. Octelium tunnel separation.
+00:00:00,040 --> 00:00:08,442
+Review persistent Stay Signed In status, offline Passkeys, and local-password vs. Zero-Trust SSO separation.
 
 2
-00:00:08,481 --> 00:00:17,780
+00:00:08,482 --> 00:00:17,782
 Open Users & Roles, click Bulk Enroll (CSV / Paste), and submit an operator and viewer roster.
 
 3
-00:00:17,820 --> 00:00:26,181
+00:00:17,822 --> 00:00:26,182
 Inspect the generated Startup Messages & 1-Tap Setup QR Codes pack.
 
 4
-00:00:26,221 --> 00:00:39,033
+00:00:26,222 --> 00:00:39,005
 Mint a scoped Federation Service Token and open Servers (/servers?auth=bearer) in Federation Token mode.

@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:21.028
+Initialisez Headscale, Caddy et Authentik avec
+oscar-hub.sh init, puis enregistrez un site avec add-site.
+
+2
+00:00:21.068 --> 00:00:44.515
+Connectez le site OSCAR avec oscar.sh remote-access enable, détruisez
+la clé à usage unique et vérifiez les pairs WireGuard en ligne.
+
+3
+00:00:44.555 --> 00:00:52.917
+Ouvrez le Portail Hub authentifié (https://hub.example.org/)
+pour accéder en un clic aux sites, bacs à sable et à Authentik.
+
+4
+00:00:53.220 --> 00:01:02.981
+Dans /users -> Politique SSO d'OSCAR, vérifiez les en-têtes
+Zero-Trust Tunnel SSO (X-Authentik-Username, X-Authentik-Groups).
+
+5
+00:01:03.021 --> 00:01:25.142
+Invitez les utilisateurs avec l'e-mail en 2 étapes Passkey + Vidéo #34
+(invite-user), et appliquez les correctifs via check-updates et upgrade.

@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:08.441
-Vérifiez l’état de session persistante, les Passkeys hors ligne
-et la séparation entre mot de passe local et tunnel Octelium.
+00:00:00.040 --> 00:00:08.442
+Vérifiez l'état persistant de connexion, les Passkeys hors ligne
+et la séparation entre mot de passe local et SSO Zero-Trust.
 
 2
-00:00:08.481 --> 00:00:17.780
-Ouvrez Utilisateurs et rôles, cliquez sur Bulk Enroll (CSV
-/ Paste) et soumettez une liste d’opérateurs et de lecteurs.
+00:00:08.482 --> 00:00:17.782
+Ouvrez Utilisateurs et rôles, cliquez sur Inscription groupée
+(CSV / Coller) et soumettez la liste opérateur et lecteur.
 
 3
-00:00:17.820 --> 00:00:26.181
-Inspectez le pack généré de messages de démarrage
-et de codes QR de configuration en 1 geste.
+00:00:17.822 --> 00:00:26.182
+Inspectez le pack généré des messages de démarrage
+et des codes QR de configuration en un clic.
 
 4
-00:00:26.221 --> 00:00:39.033
-Créez un Jeton de service de fédération restreint et
-ouvrez Serveurs (/servers?auth=bearer) en mode jeton.
+00:00:26.222 --> 00:00:39.005
+Créez un jeton de service de fédération à privilèges minimaux et
+ouvrez Serveurs (/servers?auth=bearer) en mode jeton de fédération.

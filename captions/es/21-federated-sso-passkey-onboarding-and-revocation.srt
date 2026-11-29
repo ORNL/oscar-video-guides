@@ -1,14 +1,14 @@
 1
-00:00:00,040 --> 00:00:15,888
-En Authentik Directory -> Users, cree demo.operator con
-correo electrónico y asigne el grupo oscar-operators.
+00:00:00,040 --> 00:00:23,166
+En Directorio -> Usuarios de Authentik, cree demo.operator
+con correo electrónico y asigne el grupo oscar-operators.
 
 2
-00:00:15,928 --> 00:00:26,068
-Abra la pestaña Overview del usuario y pulse Create recovery
-link para generar un enlace SSO Passkey de un solo uso.
+00:00:23,206 --> 00:00:47,487
+Abra la pestaña Resumen del usuario y pulse Crear enlace de
+recuperación para generar una URL de Passkey SSO de un solo uso.
 
 3
-00:00:26,108 --> 00:00:38,738
-Elimine demo.operator en Authentik para activar la revocación Zero-Trust
-de oscar-hub-sync y verifique Usuarios y roles (/users) en OSCAR.
+00:00:47,527 --> 00:00:59,965
+Elimine demo.operator en Authentik para revocar de inmediato el acceso
+Zero-Trust en Caddy Forward-Auth y confirme Usuarios y roles (/users) en OSCAR.
