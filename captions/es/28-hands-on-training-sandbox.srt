@@ -1,15 +1,19 @@
 1
 00:00:00,040 --> 00:00:10,641
-Confirme la insignia TRAINING SANDBOX (:8444), revise los Permisos de Rol, el progreso del recorrido y seleccione el Laboratorio 1.5 con Términos Clave desplegables.
+Confirme la insignia TRAINING SANDBOX (:8444), revise los Permisos de Rol, el progreso
+del recorrido y seleccione el Laboratorio 1.5 con Términos Clave desplegables.
 
 2
 00:00:10,681 --> 00:01:18,430
-Haga clic en Inyectar NORM Distribuido (Código 9999) en DemoLane01 y espere a que la adjudicación automática EML marque el Laboratorio 1.5 como Autoverificado.
+Haga clic en Inyectar NORM Distribuido (Code 9999) en DemoLane01
+y espere a que EML marque Lab 1.5 como Autoverificado.
 
 3
 00:01:18,470 --> 00:01:29,451
-Cambie al Recorrido 3 — Administrador (9 laboratorios), abra SensorHub Admin en pantalla dividida e inspeccione Servicios -> OSCAR Service junto al Coach.
+Cambie al Recorrido 3 — Administrador (9 laboratorios), abra SensorHub Admin
+en pantalla dividida e inspeccione Servicios -> OSCAR Service junto al Coach.
 
 4
 00:01:29,491 --> 00:01:39,632
-Revise el Laboratorio 3.9 sobre Canales de Versión y ciclo de vida de almacenamiento a 10 años, y luego exporte el PDF de 1 página con marca de agua del Registro de Capacitación.
+Revise el Laboratorio 3.9 sobre Canales de Versión y ciclo de vida de almacenamiento a 10
+años, y luego exporte el PDF de 1 página con marca de agua del Registro de Capacitación.

@@ -1,6 +1,7 @@
 1
 00:00:00,040 --> 00:00:09,206
-Extract the next 4.0.0+ release archive into a clean sibling directory without overlaying old files.
+Extract the next 4.0.0+ release archive into a clean
+sibling directory without overlaying old files.
 
 2
 00:00:09,246 --> 00:00:19,678
@@ -8,4 +9,5 @@ Copy only .env, secrets/, and tls/ from the active 4.0.0+ deployment into next/o
 
 3
 00:00:19,718 --> 00:00:30,373
-Run sudo bash oscar.sh upgrade to enforce the >= 4.0.0 floor, verify versioned PGDATA, and recreate containers cleanly.
+Run sudo bash oscar.sh upgrade to enforce the >= 4.0.0 floor,
+verify versioned PGDATA, and recreate containers cleanly.

@@ -1,15 +1,19 @@
 1
 00:00:00,040 --> 00:00:12,740
-Open Users & Access -> System Update, confirm Production (Stable — Latest) is the default Release Channel, and optionally toggle Development (Pre-release) before checking GitHub.
+Open Users & Access -> System Update, confirm Production (Stable — Latest) is the default
+Release Channel, and optionally toggle Development (Pre-release) before checking GitHub.
 
 2
 00:00:12,792 --> 00:00:22,972
-Inspect the Dev Pre-release badge and SHA-256 digest, then open the confirmation dialog to review pre-release and rollback safeguards.
+Inspect the Dev Pre-release badge and SHA-256 digest, then open the
+confirmation dialog to review pre-release and rollback safeguards.
 
 3
 00:00:23,012 --> 00:00:31,903
-Start the upgrade to watch live host-agent download, SHA-256 verification, sibling extraction, and health-checked cutover.
+Start the upgrade to watch live host-agent download, SHA-256
+verification, sibling extraction, and health-checked cutover.
 
 4
 00:00:31,943 --> 00:00:43,344
-Close the completed dialog and scroll to Offline Release .zip Upload and Ubuntu 24.04 / 26.04 LTS CLI commands for air-gapped portals.
+Close the completed dialog and scroll to Offline Release .zip Upload
+and Ubuntu 24.04 / 26.04 LTS CLI commands for air-gapped portals.

@@ -4,7 +4,8 @@ Vérifiez l'état des générations d'archive froide PARQUET_PRIMARY et les reç
 
 2
 00:00:08,482 --> 00:00:16,885
-Vérifiez les empreintes SHA-256 et la parité du nombre de lignes sur les partitions Parquet scellées.
+Vérifiez les empreintes SHA-256 et la parité du
+nombre de lignes sur les partitions Parquet scellées.
 
 3
 00:00:16,925 --> 00:00:26,495

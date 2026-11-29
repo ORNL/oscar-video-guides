@@ -1,15 +1,19 @@
 1
 00:00:00,040 --> 00:00:09,800
-Click Help (?) in the top bar and browse Console Pages, Reports & Exports, and Key Terms Explained.
+Click Help (?) in the top bar and browse Console
+Pages, Reports & Exports, and Key Terms Explained.
 
 2
 00:00:09,840 --> 00:00:19,141
-Open Manual & Video Guides and click Export Support Bundle to download secret-redacted client + server diagnostics.
+Open Manual & Video Guides and click Export Support Bundle
+to download secret-redacted client + server diagnostics.
 
 3
 00:00:19,181 --> 00:00:28,482
-When containers are stopped or unreachable, run sudo bash oscar.sh support-bundle or oscar.bat support-bundle on the host.
+When containers are stopped or unreachable, run sudo bash
+oscar.sh support-bundle or oscar.bat support-bundle on the host.
 
 4
 00:00:28,522 --> 00:00:36,916
-Inspect summary.json, client/client-diagnostics.json, and redaction-report.json side-by-side to verify automatic [REDACTED] credential scrubbing.
+Inspect summary.json, client/client-diagnostics.json, and redaction-report.json
+side-by-side to verify automatic [REDACTED] credential scrubbing.

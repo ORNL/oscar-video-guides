@@ -1,6 +1,7 @@
 1
 00:00:00,040 --> 00:00:09,206
-Extraiga el siguiente archivo de versión 4.0.0+ en un directorio hermano limpio sin sobrescribir archivos antiguos.
+Extraiga el siguiente archivo de versión 4.0.0+ en un
+directorio hermano limpio sin sobrescribir archivos antiguos.
 
 2
 00:00:09,246 --> 00:00:19,678
@@ -8,4 +9,5 @@ Copie solo .env, secrets/ y tls/ desde la instalación activa 4.0.0+ hacia next/
 
 3
 00:00:19,718 --> 00:00:30,373
-Ejecute sudo bash oscar.sh upgrade para aplicar el mínimo >= 4.0.0, verificar PGDATA versionado y recrear contenedores limpiamente.
+Ejecute sudo bash oscar.sh upgrade para aplicar el mínimo >= 4.0.0,
+verificar PGDATA versionado y recrear contenedores limpiamente.

@@ -1,15 +1,19 @@
 1
 00:00:00,040 --> 00:00:10,641
-Confirm the TRAINING SANDBOX badge (:8444), inspect Role Permissions, track progress, and select Lab 1.5 with expandable Plain-Language Key Terms.
+Confirm the TRAINING SANDBOX badge (:8444), inspect Role Permissions, track
+progress, and select Lab 1.5 with expandable Plain-Language Key Terms.
 
 2
 00:00:10,681 --> 00:01:18,430
-Click Inject Distributed NORM (Code 9999) on DemoLane01 and wait for live EML auto-adjudication to mark Lab 1.5 Auto-Verified.
+Click Inject Distributed NORM (Code 9999) on DemoLane01 and wait
+for live EML auto-adjudication to mark Lab 1.5 Auto-Verified.
 
 3
 00:01:18,470 --> 00:01:29,451
-Switch to Track 3 — Administrator (9 labs), open Split-Pane SensorHub Admin, and inspect Services -> OSCAR Service beside the Coach.
+Switch to Track 3 — Administrator (9 labs), open Split-Pane SensorHub
+Admin, and inspect Services -> OSCAR Service beside the Coach.
 
 4
 00:01:29,491 --> 00:01:39,632
-Review Lab 3.9 on Release Channels and 10-year storage lifecycle, then export the watermarked 1-page PDF Training Completion Record.
+Review Lab 3.9 on Release Channels and 10-year storage lifecycle,
+then export the watermarked 1-page PDF Training Completion Record.

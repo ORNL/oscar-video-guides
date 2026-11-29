@@ -2,16 +2,20 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:11.481
-Abra la interfaz gráfica independiente del Creador USB Autoinstall, seleccione una unidad USB extraíble de 64 GiB y verifique las rutas autodetectadas de la ISO y del paquete sin conexión.
+Abra el Creador USB Autoinstall, elija una unidad USB extraíble
+de 64 GiB y verifique la ISO y el paquete sin conexión detectados.
 
 2
 00:00:11.521 --> 00:00:27.574
-Preconfigure la contraseña administrativa PBKDF2 de OSCAR y lanes.csv con auto-init en el primer arranque, escriba ERASE-USB y cree el USB verificado.
+Preconfigure la contraseña administrativa PBKDF2 de OSCAR y lanes.csv con
+auto-init en el primer arranque, escriba ERASE-USB y cree el USB verificado.
 
 3
 00:00:27.739 --> 00:00:38.339
-Ejecute --list-drives en la terminal para verificar que las unidades internas NVMe del SO y OSCAR_BACKUP permanezcan protegidas antes de iniciar TUI o CLI.
+Ejecute --list-drives en la terminal para verificar que las unidades internas
+NVMe del SO y OSCAR_BACKUP permanezcan protegidas antes de iniciar TUI o CLI.
 
 4
 00:00:38.379 --> 00:01:06.451
-Ejecute la CLI no interactiva con --oscar-admin-password-file, --lanes-file y --auto-init-oscar para una preparación llave en mano Dual-LTS en servidor físico.
+Ejecute la CLI no interactiva con --oscar-admin-password-file, --lanes-file y
+--auto-init-oscar para una preparación llave en mano Dual-LTS en servidor físico.
