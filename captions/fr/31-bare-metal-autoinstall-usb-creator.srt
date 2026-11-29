@@ -3,13 +3,13 @@
 Ouvrez l'interface graphique autonome du Créateur USB Autoinstall, sélectionnez une clé USB amovible de 64 GiB et vérifiez les chemins détectés de l'ISO et du pack hors ligne.
 
 2
-00:00:11,521 --> 00:00:27,551
+00:00:11,521 --> 00:00:27,574
 Préconfigurez le mot de passe administrateur PBKDF2 d'OSCAR et lanes.csv avec auto-init au premier démarrage, saisissez ERASE-USB et créez la clé USB vérifiée.
 
 3
-00:00:27,705 --> 00:00:38,306
+00:00:27,739 --> 00:00:38,339
 Exécutez --list-drives dans le terminal pour vérifier que les disques internes NVMe du système et OSCAR_BACKUP restent protégés avant de lancer TUI ou CLI.
 
 4
-00:00:38,346 --> 00:01:06,813
+00:00:38,379 --> 00:01:06,451
 Exécutez la CLI non interactive avec --oscar-admin-password-file, --lanes-file et --auto-init-oscar pour un déploiement clé en main Dual-LTS sur serveur nu.

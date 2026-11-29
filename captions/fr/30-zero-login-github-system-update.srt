@@ -7,9 +7,9 @@ Ouvrez Utilisateurs et accès -> Mise à jour système, confirmez que Production
 Inspectez le badge Préversion Dev et l'empreinte SHA-256, puis ouvrez la boîte de confirmation pour vérifier les garde-fous de préversion et de restauration.
 
 3
-00:00:23,012 --> 00:00:31,955
+00:00:23,012 --> 00:00:31,903
 Lancez la mise à jour pour suivre en direct le téléchargement de l'agent hôte, la vérification SHA-256, l'extraction en répertoire frère et le basculement vérifié.
 
 4
-00:00:31,995 --> 00:00:43,395
+00:00:31,943 --> 00:00:43,344
 Fermez la boîte de dialogue terminée et faites défiler jusqu'au Téléversement .zip hors ligne et aux commandes CLI Ubuntu 24.04 / 26.04 LTS pour portails isolés.
