@@ -1,26 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:21.028
-Inicialice Headscale, Caddy y Authentik con oscar-hub.sh
-init y luego registre una sede con add-site.
+00:00:00.040 --> 00:00:25.363
+Inicialice el Hub una vez con oscar-hub.sh init
+y conecte cada sitio OSCAR con remote-access enable.
 
 2
-00:00:21.068 --> 00:00:44.515
-Conecte la sede OSCAR con oscar.sh remote-access enable, destruya
-la clave de un solo uso y confirme los nodos WireGuard en línea.
+00:00:26.164 --> 00:00:35.925
+Abra el Centro de Control (https://hub.example.org/) para ver sitios
+WireGuard en vivo, añadir túneles y consultar valores SSO.
 
 3
-00:00:44.555 --> 00:00:52.917
-Abra el Portal Hub autenticado (https://hub.example.org/) para
-acceder en 1 clic a sedes, entornos de práctica y Authentik.
+00:00:36.332 --> 00:00:48.782
+En Usuarios e invitaciones, pulse + Invite User / Tester para asignar
+un rol y generar el correo de Passkey + Vídeo #34.
 
 4
-00:00:53.220 --> 00:01:02.981
-En /users -> Política SSO de OSCAR, verifique los encabezados
-Zero-Trust Tunnel SSO (X-Authentik-Username, X-Authentik-Groups).
+00:00:48.977 --> 00:00:59.157
+En Actualizaciones y copias, verifique salud, aplique parches ORNL
+con protección anti-ruptura y gestione copias atómicas.
 
 5
-00:01:03.021 --> 00:01:25.142
-Invite usuarios con correo de 2 pasos Passkey + Video #34 (invite-user)
-y aplique parches de seguridad con check-updates y upgrade.
+00:00:59.493 --> 00:01:10.093
+Desde Usuarios y acceso (/users), abra la consola del Hub en 1 clic
+o verifique las cabeceras SSO de túnel Zero-Trust.

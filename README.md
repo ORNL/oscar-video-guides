@@ -53,7 +53,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
-| 35 | [Deploy, Connect & Patch the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 86s | 2241.1 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
+| 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -465,13 +465,13 @@ Use the compact standalone oscar-4.0.0-autoinstall-usb-creator.zip on Windows 11
 ## Track A — Deployment & Lifecycle (CLI)
 
 <a id="35-federation-hub-setup-site-connect-and-patching"></a>
-### 35. Deploy, Connect & Patch the Zero-Trust Federation Hub
+### 35. Deploy, Connect & Manage the Zero-Trust Federation Hub
 
-Deploy the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik), register and connect an OSCAR site with a single-use WireGuard key, open the authenticated Hub Portal and OSCAR Sign-In & SSO Policy, issue a 2-step Passkey + Video #34 invite, and run periodic security patches.
+Initialize the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site, manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.
 
-- **Video:** [Watch `35-federation-hub-setup-site-connect-and-patching.mp4` (86s, 2241.1 KiB)](videos/35-federation-hub-setup-site-connect-and-patching.mp4) · [WebVTT Captions](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT Captions](captions/35-federation-hub-setup-site-connect-and-patching.srt)
+- **Video:** [Watch `35-federation-hub-setup-site-connect-and-patching.mp4` (71s, 2628 KiB)](videos/35-federation-hub-setup-site-connect-and-patching.mp4) · [WebVTT Captions](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT Captions](captions/35-federation-hub-setup-site-connect-and-patching.srt)
 
-1. Clone `ORNL/oscar-federation-hub`, run `sudo ./oscar-hub.sh install-prereqs`, and initialize Headscale (`v0.29.8`), Caddy (`2.11.9-alpine`), and Authentik (`2026.8.7`) with `sudo ./oscar-hub.sh init --domain hub.example.org --admin-email secops@example.org`.
-2. Register each site (`sudo ./oscar-hub.sh add-site central-hq --display-name "Central HQ Portal"`), run `sudo bash oscar.sh remote-access enable --domain hub.example.org --service central-hq --auth-key-file /root/central-hq.key`, and shred the single-use key.
-3. Open the authenticated **Hub Portal (`https://hub.example.org/`)** for 1-click access to connected sites and sandboxes, and verify **Zero-Trust Tunnel SSO (`X-Authentik-Username`, `X-Authentik-Groups`)** under OSCAR **Users & Access (`/users`) -> Sign-In & SSO Policy**.
-4. Onboard users with `sudo ./oscar-hub.sh invite-user j.rivera --email j.rivera@example.org --role operator` (2-step Passkey + Video #34 email), and apply periodic security patches via `sudo ./oscar-hub.sh check-updates` and `sudo ./oscar-hub.sh upgrade`.
+1. Bootstrap the Hub once with `sudo ./oscar-hub.sh init --domain hub.example.org` and enroll each OSCAR site with `oscar.sh remote-access enable` using a single-use WireGuard key.
+2. Open the authenticated **Hub Control Center (`https://hub.example.org/`)** under **Sites & Tunnels** to monitor live WireGuard status, register new sites, or reveal Zero-Click SSO setup values.
+3. Open **Users & Invites**, click **+ Invite User / Tester**, pick their OSCAR role, and copy or send the ready-to-send **2-step Passkey + Video #34 onboarding email**.
+4. Open **Updates & Backups** to verify container health, apply ORNL-tested security releases protected by the **Breaking-Change Guard & automatic rollback**, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR `/users`.
