@@ -1,24 +1,24 @@
 1
-00:00:00,040 --> 00:00:21,028
-Initialisez Headscale, Caddy et Authentik avec
-oscar-hub.sh init, puis enregistrez un site avec add-site.
+00:00:00,040 --> 00:00:25,363
+Initialisez le Hub une fois avec oscar-hub.sh init,
+puis connectez chaque site OSCAR via remote-access enable.
 
 2
-00:00:21,068 --> 00:00:44,515
-Connectez le site OSCAR avec oscar.sh remote-access enable, détruisez
-la clé à usage unique et vérifiez les pairs WireGuard en ligne.
+00:00:26,164 --> 00:00:35,925
+Ouvrez le Centre de contrôle (https://hub.example.org/) pour suivre
+les sites WireGuard, ajouter des tunnels et voir les valeurs SSO.
 
 3
-00:00:44,555 --> 00:00:52,917
-Ouvrez le Portail Hub authentifié (https://hub.example.org/)
-pour accéder en un clic aux sites, bacs à sable et à Authentik.
+00:00:36,332 --> 00:00:48,782
+Dans Utilisateurs et invitations, cliquez sur + Invite User / Tester
+pour attribuer un rôle et générer l'e-mail Passkey + Vidéo #34.
 
 4
-00:00:53,220 --> 00:01:02,981
-Dans /users -> Politique SSO d'OSCAR, vérifiez les en-têtes
-Zero-Trust Tunnel SSO (X-Authentik-Username, X-Authentik-Groups).
+00:00:48,977 --> 00:00:59,157
+Dans Mises à jour et sauvegardes, vérifiez la santé, appliquez les
+correctifs ORNL protégés et lancez des sauvegardes atomiques.
 
 5
-00:01:03,021 --> 00:01:25,142
-Invitez les utilisateurs avec l'e-mail en 2 étapes Passkey + Vidéo #34
-(invite-user), et appliquez les correctifs via check-updates et upgrade.
+00:00:59,493 --> 00:01:10,093
+Depuis Utilisateurs et accès (/users), ouvrez la console du Hub en
+1 clic ou vérifiez les en-têtes SSO du tunnel Zero-Trust.

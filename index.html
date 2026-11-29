@@ -1071,11 +1071,11 @@
         <div class="card-head">
           <span class="badge">35</span>
           <div>
-            <h2>Deploy, Connect &amp; Patch the Zero-Trust Federation Hub</h2>
-            <p class="meta">Track A — Deployment &amp; Lifecycle (CLI) · 86s · 2241.1 KiB · 1080p NVENC H.264 30 FPS</p>
+            <h2>Deploy, Connect &amp; Manage the Zero-Trust Federation Hub</h2>
+            <p class="meta">Track A — Deployment &amp; Lifecycle (CLI) · 71s · 2628 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Deploy the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik), register and connect an OSCAR site with a single-use WireGuard key, open the authenticated Hub Portal and OSCAR Sign-In &amp; SSO Policy, issue a 2-step Passkey + Video #34 invite, and run periodic security patches.</p>
+        <p class="summary">Initialize the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site, manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/35-federation-hub-setup-site-connect-and-patching.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/35-federation-hub-setup-site-connect-and-patching.vtt" default>
@@ -1084,15 +1084,15 @@
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/35-federation-hub-setup-site-connect-and-patching.vtt">
         </video>
         <ol class="steps">
-            <li>Clone <code>ORNL/oscar-federation-hub</code>, run <code>sudo ./oscar-hub.sh install-prereqs</code>, and initialize Headscale (<code>v0.29.8</code>), Caddy (<code>2.11.9-alpine</code>), and Authentik (<code>2026.8.7</code>) with <code>sudo ./oscar-hub.sh init --domain hub.example.org --admin-email secops@example.org</code>.</li>
-            <li>Register each site (<code>sudo ./oscar-hub.sh add-site central-hq --display-name &quot;Central HQ Portal&quot;</code>), run <code>sudo bash oscar.sh remote-access enable --domain hub.example.org --service central-hq --auth-key-file /root/central-hq.key</code>, and shred the single-use key.</li>
-            <li>Open the authenticated <strong>Hub Portal (<code>https://hub.example.org/</code>)</strong> for 1-click access to connected sites and sandboxes, and verify <strong>Zero-Trust Tunnel SSO (<code>X-Authentik-Username</code>, <code>X-Authentik-Groups</code>)</strong> under OSCAR <strong>Users &amp; Access (<code>/users</code>) -&gt; Sign-In &amp; SSO Policy</strong>.</li>
-            <li>Onboard users with <code>sudo ./oscar-hub.sh invite-user j.rivera --email j.rivera@example.org --role operator</code> (2-step Passkey + Video #34 email), and apply periodic security patches via <code>sudo ./oscar-hub.sh check-updates</code> and <code>sudo ./oscar-hub.sh upgrade</code>.</li>
+            <li>Bootstrap the Hub once with <code>sudo ./oscar-hub.sh init --domain hub.example.org</code> and enroll each OSCAR site with <code>oscar.sh remote-access enable</code> using a single-use WireGuard key.</li>
+            <li>Open the authenticated <strong>Hub Control Center (<code>https://hub.example.org/</code>)</strong> under <strong>Sites &amp; Tunnels</strong> to monitor live WireGuard status, register new sites, or reveal Zero-Click SSO setup values.</li>
+            <li>Open <strong>Users &amp; Invites</strong>, click <strong>+ Invite User / Tester</strong>, pick their OSCAR role, and copy or send the ready-to-send <strong>2-step Passkey + Video #34 onboarding email</strong>.</li>
+            <li>Open <strong>Updates &amp; Backups</strong> to verify container health, apply ORNL-tested security releases protected by the <strong>Breaking-Change Guard &amp; automatic rollback</strong>, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR <code>/users</code>.</li>
         </ol>
         <div class="links">
-          <a href="videos/35-federation-hub-setup-site-connect-and-patching.mp4" aria-label="MP4 Video — Module 35: Deploy, Connect &amp; Patch the Zero-Trust Federation Hub">MP4 Video</a>
-          <a href="captions/35-federation-hub-setup-site-connect-and-patching.vtt" aria-label="WebVTT (.vtt) — Module 35: Deploy, Connect &amp; Patch the Zero-Trust Federation Hub">WebVTT (.vtt)</a>
-          <a href="captions/35-federation-hub-setup-site-connect-and-patching.srt" aria-label="SubRip (.srt) — Module 35: Deploy, Connect &amp; Patch the Zero-Trust Federation Hub">SubRip (.srt)</a>
+          <a href="videos/35-federation-hub-setup-site-connect-and-patching.mp4" aria-label="MP4 Video — Module 35: Deploy, Connect &amp; Manage the Zero-Trust Federation Hub">MP4 Video</a>
+          <a href="captions/35-federation-hub-setup-site-connect-and-patching.vtt" aria-label="WebVTT (.vtt) — Module 35: Deploy, Connect &amp; Manage the Zero-Trust Federation Hub">WebVTT (.vtt)</a>
+          <a href="captions/35-federation-hub-setup-site-connect-and-patching.srt" aria-label="SubRip (.srt) — Module 35: Deploy, Connect &amp; Manage the Zero-Trust Federation Hub">SubRip (.srt)</a>
         </div>
       </article>
   </main>

@@ -1,21 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:21.028
-Initialize Headscale, Caddy, and Authentik with oscar-hub.sh init, then register a site with add-site.
+00:00:00.040 --> 00:00:25.363
+Bootstrap the Hub once with oscar-hub.sh init,
+then connect each OSCAR site with remote-access enable.
 
 2
-00:00:21.068 --> 00:00:44.515
-Connect the OSCAR site with oscar.sh remote-access enable, shred the key, and confirm online WireGuard peers.
+00:00:26.164 --> 00:00:35.925
+Open the Hub Control Center (https://hub.example.org/) to monitor
+live WireGuard sites, add tunnels, and view SSO setup values.
 
 3
-00:00:44.555 --> 00:00:52.917
-Open the authenticated Hub Portal (https://hub.example.org/) for 1-click access to sites, sandboxes, and Authentik.
+00:00:36.332 --> 00:00:48.782
+In Users & Invites, click + Invite User / Tester to assign a role
+and generate a ready-to-send 2-step Passkey + Video #34 email.
 
 4
-00:00:53.220 --> 00:01:02.981
-In OSCAR Users & Access (/users -> Sign-In & SSO Policy), verify Zero-Trust Tunnel SSO headers (X-Authentik-Username, X-Authentik-Groups).
+00:00:48.977 --> 00:00:59.157
+In Updates & Backups, check live health, apply tested ORNL updates
+with breaking-change protection, and run atomic backups or restores.
 
 5
-00:01:03.021 --> 00:01:25.142
-Invite users with a 2-step Passkey + Video #34 email (invite-user), and apply security patches via check-updates and upgrade.
+00:00:59.493 --> 00:01:10.093
+From OSCAR Users & Access (/users), open the Federation Hub Console
+in 1 click or verify Zero-Trust Tunnel SSO headers.
