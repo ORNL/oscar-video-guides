@@ -810,7 +810,7 @@
             <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 33.5s · 1007.3 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Unpack the self-contained Ubuntu 24.04 offline bundle on hotel/office Wi-Fi, identify physical NICs by carrier blink, pre-stage the portal's static Netplan YAML without dropping SSH, expand Ubuntu LVM root storage and initialize OSCAR 3.11.8 offline, then cut over on-site and discover RPMs and RTSP cameras.</p>
+        <p class="summary">Unpack the self-contained Ubuntu 24.04 offline bundle on hotel/office Wi-Fi, identify physical NICs by carrier blink, pre-stage the portal's static Netplan YAML without dropping SSH, expand Ubuntu LVM root storage and initialize OSCAR 4.0.0-dev.1 offline, then cut over on-site and discover RPMs and RTSP cameras.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/26-ubuntu-hotel-staging-and-airgapped-cutover.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt" default>
@@ -819,7 +819,7 @@
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
         </video>
         <ol class="steps">
-            <li>Off-site (hotel or staging bench), extract <code>oscar-3.12.0-ubuntu-x86_64-offline-full.zip</code>, verify bundle checksums (<code>sudo bash verify-bundle.sh</code>), and run <code>sudo bash oscar.sh identify-nics --watch</code> while plugging a patch cord into the target NIC to confirm its Linux interface name (<code>enp2s0</code>).</li>
+            <li>Off-site (hotel or staging bench), extract <code>oscar-4.0.0-dev.1-ubuntu-x86_64-offline-full.zip</code>, verify bundle checksums (<code>sudo bash verify-bundle.sh</code>), and run <code>sudo bash oscar.sh identify-nics --watch</code> while plugging a patch cord into the target NIC to confirm its Linux interface name (<code>enp2s0</code>).</li>
             <li>Stage the portal's static IPv4 configuration safely without touching active Wi-Fi/SSH via <code>sudo bash oscar.sh stage-site-network --interface enp2s0 --ip 198.51.100.10/24 --gateway 198.51.100.1</code>.</li>
             <li>Run <code>sudo bash oscar.sh prepare-host --offline --expand-lvm</code> to expand Ubuntu Server's default <code>100 GiB</code> LVM logical volume across the full NVMe disk and install offline <code>.deb</code> packages, then run <code>sudo bash oscar.sh init --offline</code> to load air-gapped container images and initialize credentials.</li>
             <li>On-site inside the air-gapped portal rack, apply the pre-staged static subnet with <code>sudo bash oscar.sh apply-site-network</code> and scan the sensor LAN with <code>sudo bash oscar.sh discover-devices --interface enp2s0</code> to verify Rapiscan RPM (<code>10001–10050</code>) and RTSP camera (<code>554</code>/<code>8554</code>) endpoints.</li>
