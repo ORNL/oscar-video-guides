@@ -10,7 +10,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`272` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`280` subtitle files) |
 
 - **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions.
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
@@ -37,9 +37,9 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 16 | [Analyze National View Statistics & Generate Multi-Format Reports](#16-national-statistics-and-reports) ([MP4](videos/16-national-statistics-and-reports.mp4)) | Track C | 36s | 842.7 KiB | [VTT](captions/16-national-statistics-and-reports.vtt) · [SRT](captions/16-national-statistics-and-reports.srt) |
 | 17 | [Configure Vehicle OCR, Compare Multi-Pass Transits & Adjudicate](#17-vehicle-ocr-and-adjudication) ([MP4](videos/17-vehicle-ocr-and-adjudication.mp4)) | Track C | 48.5s | 2912.5 KiB | [VTT](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT](captions/17-vehicle-ocr-and-adjudication.srt) |
 | 18 | [Use Flight Recorder, Help (?) & Redacted Support Bundles (UI & CLI)](#18-operator-help-and-support-bundle) ([MP4](videos/18-operator-help-and-support-bundle.mp4)) | Track C | 37.5s | 3237.7 KiB | [VTT](captions/18-operator-help-and-support-bundle.vtt) · [SRT](captions/18-operator-help-and-support-bundle.srt) |
-| 19 | [Manage Users, Bulk QR Invites, Offline Passkeys & Federation Tokens](#19-viewer-users-passkeys-and-access) ([MP4](videos/19-viewer-users-passkeys-and-access.mp4)) | Track C | 39.5s | 2798.3 KiB | [VTT](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT](captions/19-viewer-users-passkeys-and-access.srt) |
+| 19 | [Manage Users, Bulk QR Invites, Offline Passkeys & Federation Tokens](#19-viewer-users-passkeys-and-access) ([MP4](videos/19-viewer-users-passkeys-and-access.mp4)) | Track C | 39.5s | 3056.4 KiB | [VTT](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT](captions/19-viewer-users-passkeys-and-access.srt) |
 | 20 | [Federate Multi-Site Nodes, Search Vehicles Across Portals & Generate Reports](#20-multi-node-federation-vehicle-search-and-report) ([MP4](videos/20-multi-node-federation-vehicle-search-and-report.mp4)) | Track C | 90s | 4423.5 KiB | [VTT](captions/20-multi-node-federation-vehicle-search-and-report.vtt) · [SRT](captions/20-multi-node-federation-vehicle-search-and-report.srt) |
-| 21 | [Onboard Authentik SSO Passkey Users & Revoke Access Across All Layers](#21-federated-sso-passkey-onboarding-and-revocation) ([MP4](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4)) | Track C | 39.5s | 1790.5 KiB | [VTT](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT](captions/21-federated-sso-passkey-onboarding-and-revocation.srt) |
+| 21 | [Onboard Authentik SSO Passkey Users & Revoke Access Across All Layers](#21-federated-sso-passkey-onboarding-and-revocation) ([MP4](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4)) | Track C | 60.5s | 2558.5 KiB | [VTT](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT](captions/21-federated-sso-passkey-onboarding-and-revocation.srt) |
 | 22 | [Install, Configure & Run the End-to-End OSCAR Regression Suite](#22-regression-suite-setup-and-certification) ([MP4](videos/22-regression-suite-setup-and-certification.mp4)) | Track D | 42.5s | 1748.3 KiB | [VTT](captions/22-regression-suite-setup-and-certification.vtt) · [SRT](captions/22-regression-suite-setup-and-certification.srt) |
 | 23 | [Prepare Windows 11 WSL 2 Hosts & Right-Size 100% Per-Lane OCR](#23-windows-wsl2-host-readiness-and-ocr-scaling) ([MP4](videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4)) | Track D | 55s | 13167.7 KiB | [VTT](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt) · [SRT](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt) |
 | 24 | [Manage Continual & Occasional USB NVMe Backups & Safe Field Eject](#24-continual-and-occasional-usb-backups) ([MP4](videos/24-continual-and-occasional-usb-backups.mp4)) | Track C | 43.5s | 1570.8 KiB | [VTT](captions/24-continual-and-occasional-usb-backups.vtt) · [SRT](captions/24-continual-and-occasional-usb-backups.srt) |
@@ -53,6 +53,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
+| 35 | [Deploy, Connect & Patch the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 86s | 2241.1 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -275,9 +276,9 @@ Open Help (?) to browse the localized Operator Quick Guide & Glossary, export th
 
 Open Users & Access (/users) to enroll offline WebAuthn Passkeys, bulk-enroll a CSV user list with 1-tap setup QR codes, mint scoped Federation Service Tokens, and launch Servers (/servers?auth=bearer) in Federation Token mode.
 
-- **Video:** [Watch `19-viewer-users-passkeys-and-access.mp4` (39.5s, 2798.3 KiB)](videos/19-viewer-users-passkeys-and-access.mp4) · [WebVTT Captions](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT Captions](captions/19-viewer-users-passkeys-and-access.srt)
+- **Video:** [Watch `19-viewer-users-passkeys-and-access.mp4` (39.5s, 3056.4 KiB)](videos/19-viewer-users-passkeys-and-access.mp4) · [WebVTT Captions](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT Captions](captions/19-viewer-users-passkeys-and-access.srt)
 
-1. Open **Users & Access** (`/users`) from the navigation drawer to inspect persistent session status (`Stays signed in until you click Log Out`), register offline **Passkeys / YubiKeys**, or update your local OSCAR password (separate from Octelium tunnel credentials).
+1. Open **Users & Access** (`/users`) from the navigation drawer to inspect persistent session status (`Stays signed in until you click Log Out`), register offline **Passkeys / YubiKeys**, or update a local OSCAR password (separate from Authentik Zero-Trust SSO credentials).
 2. Switch to **Users & Roles** and click **Bulk Enroll (CSV / Paste)** to upload or paste a CSV/Excel user list (`username, role, display_name, views`), preview validated rows, and click **Enroll User(s) & Generate QR Pack**.
 3. Copy or print the generated **Startup Messages & 1-Tap Setup QR Codes** (`/login/enroll?token=oscar_inv_...`, including fallback workstation codes for phone-free facilities).
 4. Open **Federation Tokens**, mint a least-privilege `oscar_fed_...` token, inspect the minted token banner, and click **Open Servers Page (Federation Token Mode)** (`/servers?auth=bearer`) to paste the token into **Servers** (`HTTPS`, port `443`).
@@ -297,13 +298,13 @@ Mint a scoped oscar_fed_* Federation Service Token on West Gate Portal, register
 <a id="21-federated-sso-passkey-onboarding-and-revocation"></a>
 ### 21. Onboard Authentik SSO Passkey Users & Revoke Access Across All Layers
 
-Create centralized operator and viewer accounts in Authentik, map roles via oscar-admins, oscar-operators, and oscar-viewers, issue single-use 1-tap SSO Passkey enrollment links, and permanently revoke access across Authentik, Octelium Zero-Trust Hub, and OSCAR /users.
+Create centralized operator and viewer accounts in Authentik, map roles via oscar-admins, oscar-operators, and oscar-viewers, issue single-use 1-tap SSO Passkey enrollment links, and immediately revoke access across Authentik, Caddy Forward-Auth, and OSCAR /users.
 
-- **Video:** [Watch `21-federated-sso-passkey-onboarding-and-revocation.mp4` (39.5s, 1790.5 KiB)](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4) · [WebVTT Captions](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT Captions](captions/21-federated-sso-passkey-onboarding-and-revocation.srt)
+- **Video:** [Watch `21-federated-sso-passkey-onboarding-and-revocation.mp4` (60.5s, 2558.5 KiB)](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4) · [WebVTT Captions](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT Captions](captions/21-federated-sso-passkey-onboarding-and-revocation.srt)
 
 1. In **Authentik Admin (`https://auth.hub.example.org/if/admin/`) -> Directory -> Users**, click **Create**, enter the username, display name, and email address, and add the user to `oscar-admins`, `oscar-operators`, or `oscar-viewers`.
-2. Open the user's **Overview** tab and click **Create Recovery Link** to copy a single-use `oscar-passkey-onboarding` URL so the recipient registers their FIDO2 Passkey in one tap.
-3. To completely offboard a user, select the account in **Authentik -> Directory -> Users**, click **Delete**, and confirm permanent deletion (`oscar-hub-sync.timer` purges Octelium Zero-Trust access automatically), then verify `/users` on OSCAR nodes.
+2. Open the user's **Overview** tab and click **Create Recovery Link** to copy a single-use `oscar-passkey-onboarding` URL so the recipient registers a FIDO2 Passkey in one tap.
+3. To completely offboard a user, select the account in **Authentik -> Directory -> Users**, click **Delete**, and confirm permanent deletion (Caddy Forward-Auth blocks every hub and site URL immediately with zero sync lag), then verify `/users` on OSCAR nodes.
 
 <a id="24-continual-and-occasional-usb-backups"></a>
 ### 24. Manage Continual & Occasional USB NVMe Backups & Safe Field Eject
@@ -460,3 +461,17 @@ Use the compact standalone oscar-4.0.0-autoinstall-usb-creator.zip on Windows 11
 2. Launch the Desktop GUI (`create-autoinstall-usb.bat` on Windows 11 or `sudo bash create-autoinstall-usb.sh --gui` on Ubuntu) to pick a removable USB drive while internal NVMe OS and `OSCAR_BACKUP` disks stay hidden.
 3. Set the server hostname, Linux admin password (`$6$` SHA-512), optional LUKS2 encryption, initial OSCAR web `admin` password (PBKDF2-hashed), and `lanes.csv` with `Auto-initialize OSCAR on first boot`, then type `ERASE-USB` to build and export the local Letter-size (8.5×11 in) Technician Handover One-Sheet PDF.
 4. Use the interactive terminal TUI (`-Tui` / `--tui`) or non-interactive CLI flags (`--oscar-admin-password-file`, `--lanes-file`, `--auto-init-oscar`, `--confirm ERASE-USB`) so on site you only register users and upload `.pmtiles` or the site diagram.
+
+## Track A — Deployment & Lifecycle (CLI)
+
+<a id="35-federation-hub-setup-site-connect-and-patching"></a>
+### 35. Deploy, Connect & Patch the Zero-Trust Federation Hub
+
+Deploy the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik), register and connect an OSCAR site with a single-use WireGuard key, open the authenticated Hub Portal and OSCAR Sign-In & SSO Policy, issue a 2-step Passkey + Video #34 invite, and run periodic security patches.
+
+- **Video:** [Watch `35-federation-hub-setup-site-connect-and-patching.mp4` (86s, 2241.1 KiB)](videos/35-federation-hub-setup-site-connect-and-patching.mp4) · [WebVTT Captions](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT Captions](captions/35-federation-hub-setup-site-connect-and-patching.srt)
+
+1. Clone `ORNL/oscar-federation-hub`, run `sudo ./oscar-hub.sh install-prereqs`, and initialize Headscale (`v0.29.8`), Caddy (`2.11.9-alpine`), and Authentik (`2026.8.7`) with `sudo ./oscar-hub.sh init --domain hub.example.org --admin-email secops@example.org`.
+2. Register each site (`sudo ./oscar-hub.sh add-site central-hq --display-name "Central HQ Portal"`), run `sudo bash oscar.sh remote-access enable --domain hub.example.org --service central-hq --auth-key-file /root/central-hq.key`, and shred the single-use key.
+3. Open the authenticated **Hub Portal (`https://hub.example.org/`)** for 1-click access to connected sites and sandboxes, and verify **Zero-Trust Tunnel SSO (`X-Authentik-Username`, `X-Authentik-Groups`)** under OSCAR **Users & Access (`/users`) -> Sign-In & SSO Policy**.
+4. Onboard users with `sudo ./oscar-hub.sh invite-user j.rivera --email j.rivera@example.org --role operator` (2-step Passkey + Video #34 email), and apply periodic security patches via `sudo ./oscar-hub.sh check-updates` and `sudo ./oscar-hub.sh upgrade`.
