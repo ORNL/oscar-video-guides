@@ -1,19 +1,15 @@
 1
-00:00:00,040 --> 00:00:11,482
-Open the Autoinstall USB Creator GUI, pick a 64 GiB USB drive, and
-verify ISO & bundle paths.
+00:00:00,040 --> 00:00:11,481
+Open the standalone Autoinstall USB Creator GUI, select a removable 64 GiB USB drive, and verify auto-detected ISO and offline bundle paths.
 
 2
-00:00:11,522 --> 00:00:27,578
-Pre-stage PBKDF2 OSCAR admin password & lanes.csv with first-boot
-auto-init, then build.
+00:00:11,521 --> 00:00:27,551
+Pre-stage the PBKDF2 OSCAR admin password and lanes.csv with first-boot auto-init, type ERASE-USB, and build the verified USB.
 
 3
-00:00:27,724 --> 00:00:38,325
-Run --list-drives to confirm internal NVMe OS and OSCAR_BACKUP
-drives remain protected.
+00:00:27,705 --> 00:00:38,306
+Run --list-drives in the terminal to verify internal NVMe OS and OSCAR_BACKUP drives remain protected before launching TUI or CLI.
 
 4
-00:00:38,365 --> 00:01:06,510
-Run the CLI with --oscar-admin-password-file, --lanes-file, and
---auto-init-oscar.
+00:00:38,346 --> 00:01:06,813
+Run the non-interactive CLI with --oscar-admin-password-file, --lanes-file, and --auto-init-oscar for turnkey Dual-LTS bare-metal staging.

@@ -1,19 +1,15 @@
 1
-00:00:00,040 --> 00:00:09,382
-Ouvrez Utilisateurs -> Mise à jour système, vérifiez zéro compte
-GitHub requis et cliquez sur Vérifier GitHub.
+00:00:00,040 --> 00:00:12,740
+Ouvrez Utilisateurs et accès -> Mise à jour système, confirmez que Production (Stable — Dernière) est le Canal de version par défaut et activez éventuellement Développement (Préversion) avant de vérifier GitHub.
 
 2
-00:00:09,436 --> 00:00:19,195
-Consultez les notes et le condensé SHA-256 anonymes, puis ouvrez la
-confirmation avec repli automatique.
+00:00:12,792 --> 00:00:22,972
+Inspectez le badge Préversion Dev et l'empreinte SHA-256, puis ouvrez la boîte de confirmation pour vérifier les garde-fous de préversion et de restauration.
 
 3
-00:00:19,235 --> 00:00:28,078
-Lancez la mise à niveau pour suivre téléchargement, contrôle
-SHA-256, extraction propre et bascule /healthz.
+00:00:23,012 --> 00:00:31,955
+Lancez la mise à jour pour suivre en direct le téléchargement de l'agent hôte, la vérification SHA-256, l'extraction en répertoire frère et le basculement vérifié.
 
 4
-00:00:28,118 --> 00:00:37,419
-Fermez la fenêtre terminée et descendez au téléversement .zip hors
-ligne pour les portails isolés.
+00:00:31,995 --> 00:00:43,395
+Fermez la boîte de dialogue terminée et faites défiler jusqu'au Téléversement .zip hors ligne et aux commandes CLI Ubuntu 24.04 / 26.04 LTS pour portails isolés.

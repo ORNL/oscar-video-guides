@@ -1,13 +1,13 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.241
-Extract oscar-3.11.8.zip into a clean sibling directory without overlaying old files.
+00:00:00.040 --> 00:00:09.218
+Extract the next 4.0.0+ release archive into a clean sibling directory without overlaying old files.
 
 2
-00:00:09.281 --> 00:00:19.050
-Copy only .env, secrets/, and tls/ from the active deployment into next/oscar-3.11.8/.
+00:00:09.258 --> 00:00:20.751
+Copy only .env, secrets/, and tls/ from the active 4.0.0+ deployment into next/oscar-4.0.0/.
 
 3
-00:00:19.090 --> 00:00:28.799
-Run sudo bash oscar.sh upgrade to migrate indexes under lock and recreate containers cleanly.
+00:00:20.791 --> 00:00:31.467
+Run sudo bash oscar.sh upgrade to enforce the >= 4.0.0 floor, verify versioned PGDATA, and recreate containers cleanly.

@@ -1,16 +1,13 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.241
-Extrayez oscar-3.11.8.zip dans un répertoire
-parallèle propre sans écraser d’anciens fichiers.
+00:00:00.040 --> 00:00:09.218
+Extrayez la prochaine archive de version 4.0.0+ dans un répertoire frère propre sans écraser les anciens fichiers.
 
 2
-00:00:09.281 --> 00:00:19.050
-Copiez uniquement .env, secrets/ et tls/ du
-déploiement actif vers next/oscar-3.11.8/.
+00:00:09.258 --> 00:00:20.751
+Copiez uniquement .env, secrets/ et tls/ depuis le déploiement actif 4.0.0+ vers next/oscar-4.0.0/.
 
 3
-00:00:19.090 --> 00:00:28.799
-Exécutez sudo bash oscar.sh upgrade pour migrer
-les index sous verrou et recréer les conteneurs.
+00:00:20.791 --> 00:00:31.467
+Exécutez sudo bash oscar.sh upgrade pour appliquer le seuil >= 4.0.0, vérifier PGDATA versionné et recréer les conteneurs proprement.

@@ -1,19 +1,15 @@
 1
-00:00:00,040 --> 00:00:09,382
-Abra Usuarios y acceso -> Actualización del sistema, verifique cero
-login GitHub y pulse Comprobar versiones.
+00:00:00,040 --> 00:00:12,740
+Abra Usuarios y Acceso -> Actualización del Sistema, confirme que Producción (Estable — Última) es el Canal de Versión predeterminado y opcionalmente active Desarrollo (Prelanzamiento) antes de consultar GitHub.
 
 2
-00:00:09,436 --> 00:00:19,195
-Revise las notas y el resumen SHA-256 anónimos, y abra el cuadro de
-confirmación con respaldo automático.
+00:00:12,792 --> 00:00:22,972
+Inspeccione la insignia Prelanzamiento Dev y el resumen SHA-256, y luego abra el diálogo de confirmación para revisar las garantías de prelanzamiento y reversión.
 
 3
-00:00:19,235 --> 00:00:28,078
-Inicie la actualización para ver descarga, verificación SHA-256,
-extracción limpia y corte verificado por /healthz.
+00:00:23,012 --> 00:00:31,955
+Inicie la actualización para observar en vivo la descarga del agente local, verificación SHA-256, extracción en directorio hermano y conmutación con chequeo de salud.
 
 4
-00:00:28,118 --> 00:00:37,419
-Cierre el cuadro completado y baje hasta Carga de paquete .zip sin
-conexión para portales aislados.
+00:00:31,995 --> 00:00:43,395
+Cierre el diálogo completado y desplácese hasta Carga de .zip de Versión Sin Conexión y comandos CLI para Ubuntu 24.04 / 26.04 LTS en portales aislados.
