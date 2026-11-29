@@ -10,7 +10,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`264` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`272` subtitle files) |
 
 - **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions.
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
@@ -52,6 +52,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 67s | 1764.6 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
+| 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -374,6 +375,18 @@ Provision a Mobile Detector System (RS-350 Backpack or Kromek D5) in SensorHub A
 1. In **SensorHub Admin** (`/sensorhub/admin`), add a **Mobile Detector System** (`PatrolRS350`), select **RS-350 Backpack** (or **Kromek D5**), enter the detector TCP host and port, and click **Apply Changes** + **Start**.
 2. Open **Map** (`/map`) to track the live roving walker marker, GPS breadcrumb trail, and spectroscopic alarm popups alongside fixed portal lanes.
 3. Click the mobile unit marker to open **Lane View** (`/lane-view`) and inspect the **LIVE** telemetry card, GPS coordinates, real-time gamma/neutron count waveforms, and full-channel energy spectrum.
+
+<a id="34-start-training-sandbox-and-academy"></a>
+### 34. Launch the Training Sandbox & Start Your First Guided Academy Lab
+
+First-time operator quick start: open Help (?) on OSCAR, launch the isolated Hands-On Training Sandbox (:8444 or remote tunnel subdomain) with zero impact on live data, open the Training Coach dock, review the 3 role tracks (22 labs) and Role Permissions, and practice in Lab 1.2 (Health & Faults) with 1-click injectors, Watch Out tips, and Plain-Language Key Terms.
+
+- **Video:** [Watch `34-start-training-sandbox-and-academy.mp4` (46s, 3991.9 KiB)](videos/34-start-training-sandbox-and-academy.mp4) · [WebVTT Captions](captions/34-start-training-sandbox-and-academy.vtt) · [SRT Captions](captions/34-start-training-sandbox-and-academy.srt)
+
+1. Sign in to OSCAR and click **Help (`?`)** in the top navigation bar, then select **Manual & Video Guides** to find the **Hands-On Training Sandbox (`:8444`)** card.
+2. Click **Launch Sandbox (`:8444`)** (automatically exposed at `https://<site>-sandbox.<hub>` over remote tunnels; auto-shuts down after 120 minutes with zero production writes), then click **Open Training Sandbox**.
+3. Inside the sandbox (amber **TRAINING SANDBOX** banner), click **Training Coach** in the top bar and review the 3 role tracks (22 labs across Operator/Viewer, Shift Supervisor, and Administrator) plus **Role Permissions**.
+4. Select **Lab 1.2 (Health & Faults)** to jump to Status of Health with 1-click practice fault injectors, expand **Plain-Language Key Terms** and **Watch Out** tips, and practice safely without touching operational records.
 
 ## Track D — End-to-End Regression & Multi-OS Capacity Scaling
 
