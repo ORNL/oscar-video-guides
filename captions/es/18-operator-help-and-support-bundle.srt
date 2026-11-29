@@ -1,19 +1,19 @@
 1
 00:00:00,040 --> 00:00:09,800
-Pulse Ayuda (?) en la barra superior y explore Páginas
-de consola, Informes y formatos y Términos explicados.
+Haga clic en Ayuda (?) en la barra superior y explore Páginas
+de Consola, Informes y Exportaciones y Términos Clave.
 
 2
-00:00:09,840 --> 00:00:19,140
-Abra Manual y videoguías y pulse Exportar paquete de soporte
-para descargar diagnósticos redactados de cliente y servidor.
+00:00:09,840 --> 00:00:19,141
+Abra Manual y Guías en Video y haga clic en Exportar Paquete de Soporte
+para descargar diagnósticos de cliente y servidor con secretos redactados.
 
 3
-00:00:19,180 --> 00:00:28,480
-Si los contenedores están detenidos o inaccesibles, ejecute
-sudo bash oscar.sh support-bundle u oscar.bat support-bundle en el host.
+00:00:19,181 --> 00:00:28,482
+Cuando los contenedores estén detenidos o inaccesibles, ejecute sudo
+bash oscar.sh support-bundle o oscar.bat support-bundle en el host.
 
 4
-00:00:28,520 --> 00:00:36,908
-Revise summary.json, client/client-diagnostics.json y
-redaction-report.json para verificar el filtrado automático [REDACTED].
+00:00:28,522 --> 00:00:36,916
+Inspeccione summary.json, client/client-diagnostics.json y redaction-report.json
+en paralelo para verificar la censura automática [REDACTED] de credenciales.

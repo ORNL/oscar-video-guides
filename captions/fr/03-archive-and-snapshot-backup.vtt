@@ -1,15 +1,14 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.240
-Vérifiez l’état des générations du niveau
-froid PARQUET_PRIMARY et les reçus de parité.
+00:00:00.040 --> 00:00:08.442
+Vérifiez l'état des générations d'archive froide PARQUET_PRIMARY et les reçus de parité.
 
 2
-00:00:09.280 --> 00:00:18.440
-Validez les empreintes SHA-256 et la parité du
-nombre de lignes des partitions Parquet scellées.
+00:00:08.482 --> 00:00:16.885
+Vérifiez les empreintes SHA-256 et la parité du
+nombre de lignes sur les partitions Parquet scellées.
 
 3
-00:00:18.480 --> 00:00:27.661
-Créez une sauvegarde instantanée coordonnée et exécutez backup-verify.
+00:00:16.925 --> 00:00:26.495
+Créez une sauvegarde coordonnée à instantané unique CURRENT et exécutez backup-verify.

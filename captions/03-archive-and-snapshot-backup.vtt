@@ -1,13 +1,13 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.240
+00:00:00.040 --> 00:00:08.442
 Check PARQUET_PRIMARY cold-tier generation status and parity receipts.
 
 2
-00:00:09.280 --> 00:00:18.440
+00:00:08.482 --> 00:00:16.885
 Verify SHA-256 digests and row-count parity across sealed Parquet archive partitions.
 
 3
-00:00:18.480 --> 00:00:27.661
-Create a coordinated single-snapshot backup and run backup-verify.
+00:00:16.925 --> 00:00:26.495
+Create a coordinated single-snapshot CURRENT backup and run backup-verify.
