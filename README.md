@@ -10,7 +10,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`280` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`288` subtitle files) |
 
 - **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions.
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
@@ -54,6 +54,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 | 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
+| 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57s | 2736.4 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -475,3 +476,15 @@ Initialize the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Au
 2. Open the authenticated **Hub Control Center (`https://hub.example.org/`)** under **Sites & Tunnels** to monitor live WireGuard status, register new sites, or reveal Zero-Click SSO setup values.
 3. Open **Users & Invites**, click **+ Invite User / Tester**, pick their OSCAR role, and copy or send the ready-to-send **2-step Passkey + Video #34 onboarding email**.
 4. Open **Updates & Backups** to verify container health, apply ORNL-tested security releases protected by the **Breaking-Change Guard & automatic rollback**, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR `/users`.
+
+<a id="36-ups-monitoring-and-controlled-shutdown"></a>
+### 36. Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown
+
+Enable OSCAR's native host UPS monitor (NUT, apcupsd, USB HID sysfs, or Windows Win32_Battery) with read-only container telemetry, dry-run the PostgreSQL CHECKPOINT-protected ordered shutdown sequence, and verify live /health and global power-loss alert banners across OSCAR Viewer.
+
+- **Video:** [Watch `36-ups-monitoring-and-controlled-shutdown.mp4` (57s, 2736.4 KiB)](videos/36-ups-monitoring-and-controlled-shutdown.mp4) · [WebVTT Captions](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT Captions](captions/36-ups-monitoring-and-controlled-shutdown.srt)
+
+1. Configure host UPS protection with `sudo bash oscar.sh ups configure --driver auto --min-battery-pct 20 --min-runtime-seconds 300` (or `oscar.bat ups configure` on Windows) and verify the ordered drain plan via `oscar.sh ups shutdown --dry-run`.
+2. Open **Status of Health (`/health`)** to verify live read-only UPS telemetry (`ONLINE`, battery charge %, estimated runtime, and load %) and expand **UPS details & shutdown policy**.
+3. During a utility outage (`ON_BATTERY`), OSCAR raises a compact single-row power-loss warning banner across every Viewer page while updating battery charge and runtime live.
+4. When battery reaches the threshold (`LOW_BATTERY` / `SHUTTING_DOWN`), OSCAR escalates to a critical shutdown banner, stops `gateway` and `oscar`, flushes PostgreSQL with `CHECKPOINT;`, stops `postgres`, and syncs disks cleanly.

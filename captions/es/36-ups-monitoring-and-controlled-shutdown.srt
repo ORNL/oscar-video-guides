@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:21,381
+Configure el monitoreo UPS del host con oscar.sh ups configure,
+verifique el estado y pruebe el apagado con CHECKPOINT en dry-run.
+
+2
+00:00:23,247 --> 00:00:33,007
+En Estado de Salud (/health), confirme el estado UPS de solo
+lectura, carga, autonomía y política de apagado desplegable.
+
+3
+00:00:34,968 --> 00:00:44,728
+Durante un corte eléctrico (ON_BATTERY), OSCAR muestra una barra
+global de alerta de energía y métricas de descarga en vivo.
+
+4
+00:00:46,336 --> 00:00:56,096
+En umbral crítico de batería, OSCAR muestra una alerta roja
+global antes de detener contenedores y hacer CHECKPOINT.
