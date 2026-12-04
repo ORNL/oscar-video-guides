@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.801
+Review the Status of Health posture strip, filter Live Lanes by status, and jump straight to Maintenance Issues.
+
+2
+00:00:10.752 --> 00:00:23.944
+In Maintenance Issues, group alerts by issue type, expand a row for plain-language clues, and inspect Defer, Snooze, and Resolve.
+
+3
+00:00:25.687 --> 00:00:36.707
+Open Fleet Matrix to scan 14-day lane health across all 50 lanes and spot recurring or aging detectors at a glance.
+
+4
+00:00:37.685 --> 00:00:47.445
+In Host & Power, inspect read-only NVMe, thermal, and NIC telemetry, Historical Rollup Backfill, and active Assessment Rules.

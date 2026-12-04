@@ -1,16 +1,16 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.696
-Inspectez les badges En ligne RPM/caméra et l’état
-Extended occupancy: Clear de Lane01 dans État de santé.
+00:00:00.040 --> 00:00:08.539
+Inspectez les pastilles En ligne RPM/caméra et l'état
+Extended occupancy: Clear sur Lane01 dans État de santé.
 
 2
-00:00:09.736 --> 00:00:20.016
-Accédez à la Carte du site (/map) et vérifiez les tuiles
-chargées ainsi que les 50 marqueurs de voies géoréférencés.
+00:00:08.579 --> 00:00:18.298
+Ouvrez la Carte du site (/map) et vérifiez les tuiles
+chargées ainsi que les 50 marqueurs géoréférencés des voies.
 
 3
-00:00:20.056 --> 00:00:31.695
-Cliquez sur un marqueur de voie géoréférencé pour afficher
-son état en direct et inspecter les couches et le zoom.
+00:00:18.338 --> 00:00:28.749
+Cliquez sur un marqueur de voie géoréférencé pour ouvrir sa
+fenêtre d'état en direct et inspecter les couches et le zoom.

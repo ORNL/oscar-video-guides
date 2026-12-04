@@ -1,14 +1,14 @@
 1
-00:00:00,040 --> 00:00:08,441
-Inspectez les statistiques agrégées d’Occupation, d’alarmes
-gamma/neutrons et de défauts dans la Vue Nationale.
+00:00:00,040 --> 00:00:08,440
+Inspectez les statistiques agrégées d'occupation, d'alarmes
+gamma/neutron et de défauts dans la Vue nationale.
 
 2
-00:00:08,481 --> 00:00:26,977
-Ouvrez Générateur de rapports (/report), configurez un Rapport
-d’incident de véhicule CSV et cliquez sur Générer le rapport.
+00:00:08,480 --> 00:00:25,595
+Ouvrez le Générateur de rapports (/report), configurez un
+rapport CSV d'Incident véhicule et cliquez sur Générer.
 
 3
-00:00:27,017 --> 00:00:35,377
-Examinez l’aperçu multipassage intégré de l’incident
-et vérifiez les contrôles Ouvrir et Télécharger.
+00:00:25,635 --> 00:00:33,996
+Consultez l'aperçu multi-passages d'Incident véhicule
+intégré et inspectez les boutons Ouvrir et Télécharger.

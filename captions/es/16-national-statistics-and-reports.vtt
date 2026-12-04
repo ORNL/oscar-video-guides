@@ -1,16 +1,16 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:08.441
-Revise estadísticas agregadas de Ocupación,
-alarmas gamma/neutrones y fallos en Vista Nacional.
+00:00:00.040 --> 00:00:08.440
+Inspeccione las estadísticas agregadas de ocupación,
+alarmas gamma/neutrón y fallos en la Vista Nacional.
 
 2
-00:00:08.481 --> 00:00:26.977
-Abra Generador de informes (/report), configure un Informe
-de incidente de vehículo en CSV y pulse Generar informe.
+00:00:08.480 --> 00:00:25.595
+Abra el Generador de Informes (/report), configure un
+informe CSV de Incidente de Vehículo y pulse Generar Informe.
 
 3
-00:00:27.017 --> 00:00:35.377
-Revise la vista previa multipasada integrada del
-incidente y compruebe los botones Abrir y Descargar.
+00:00:25.635 --> 00:00:33.996
+Revise en línea la vista previa multipaso de Incidente de
+Vehículo e inspeccione los controles Abrir y Descargar.
