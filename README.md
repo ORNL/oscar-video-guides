@@ -1,6 +1,6 @@
 # OSCAR How-To Video Guides
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.1.0 (Beignet)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.1.1 (Beignet)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -55,7 +55,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 | 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 | 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57.5s | 2216.5 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
-| 37 | [Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 48s | 3491.8 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
+| 37 | [Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 50.5s | 3862.9 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -394,12 +394,12 @@ First-time operator quick start: open Help (?) on OSCAR, launch the isolated Han
 <a id="37-predictive-subsystem-health"></a>
 ### 37. Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry
 
-Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language Maintenance Issues with Defer/Resolve/Snooze controls, inspect the 14-day Fleet Health Matrix and lane trends, and verify Host Hardware telemetry, Assessment Rules, and privacy-checked Fleet Reliability Exports.
+Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, export signed NMT Maintenance Handoff QR/JSON/CSV packages or import closed-loop service receipts, inspect the 14-day Fleet Health Matrix, and verify Host Hardware telemetry and Assessment Rules.
 
-- **Video:** [Watch `37-predictive-subsystem-health.mp4` (48s, 3491.8 KiB)](videos/37-predictive-subsystem-health.mp4) · [WebVTT Captions](captions/37-predictive-subsystem-health.vtt) · [SRT Captions](captions/37-predictive-subsystem-health.srt)
+- **Video:** [Watch `37-predictive-subsystem-health.mp4` (50.5s, 3862.9 KiB)](videos/37-predictive-subsystem-health.mp4) · [WebVTT Captions](captions/37-predictive-subsystem-health.vtt) · [SRT Captions](captions/37-predictive-subsystem-health.srt)
 
 1. Open **Status of Health (`/health`)** to inspect the summary posture strip, filter **Live Lanes** with clickable status pills, and jump from any lane's **Maintenance** badge straight to its active issues.
-2. In **Maintenance Issues (`?tab=issues`)**, switch **Group by** (`Flat`, `By Issue Type`, or `By Lane`), expand an issue row to review plain-language root-cause clues and recommended checks, and choose **Defer for Maintenance**, **Snooze**, or **Resolve**.
+2. In **Maintenance Issues (`?tab=issues`)**, switch **Group by** (`Flat`, `By Issue Type`, or `By Lane`), expand a plain-language issue row, check rows to bulk **Defer**, **Snooze**, or **Resolve**, or open **Maintenance Handoff (NMT)** to export a signed QR/JSON/CSV worklist or import a closed-loop service receipt.
 3. Open **Fleet Matrix (`?tab=fleet`)** to scan 14-day health across all 50 lanes and inspect per-lane gamma/neutron trends against the site peer median.
 4. Open **Host & Power (`?tab=infrastructure`)** to inspect read-only NVMe/thermal/NIC telemetry, **Historical Rollup Backfill** status, **Assessment Rules & Advisors**, and the zero-PII **Fleet Reliability Export** preview.
 

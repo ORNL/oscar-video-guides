@@ -4,16 +4,16 @@ Consultez le bandeau État de santé, filtrez les Voies
 en direct par statut et ouvrez Problèmes de maintenance.
 
 2
-00:00:10,752 --> 00:00:23,944
-Dans Problèmes de maintenance, groupez par type, dépliez une alerte pour voir
-les causes en langage clair et inspectez Reporter, Mettre en veille et Résoudre.
+00:00:10,711 --> 00:00:26,019
+Dans Problèmes de maintenance, dépliez les causes en langage clair, traitez
+en lot (Reporter/Veille/Résoudre) ou exportez un QR signé pour NMT.
 
 3
-00:00:25,687 --> 00:00:36,707
+00:00:28,046 --> 00:00:39,067
 Ouvrez la Matrice de flotte pour examiner la santé des 50 voies sur
 14 jours et repérer d’un coup d’œil les détecteurs vieillissants.
 
 4
-00:00:37,685 --> 00:00:47,445
+00:00:40,114 --> 00:00:49,874
 Dans Hôte et alimentation, vérifiez la télémétrie NVMe, thermique et
 réseau, l’indexation historique et les Règles d’évaluation actives.
