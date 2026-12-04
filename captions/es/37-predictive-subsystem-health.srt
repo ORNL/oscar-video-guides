@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:09,801
+Revise la franja de Estado de salud, filtre Carriles en
+vivo por estado y salte a Incidencias de mantenimiento.
+
+2
+00:00:10,752 --> 00:00:23,944
+En Incidencias de mantenimiento, agrupe por tipo de problema, abra una
+fila para ver pistas claras y revise Posponer, Silenciar y Resolver.
+
+3
+00:00:25,687 --> 00:00:36,707
+Abra la Matriz de flota para explorar 14 días de salud en los
+50 carriles e identificar detectores con fallos recurrentes.
+
+4
+00:00:37,685 --> 00:00:47,445
+En Servidor y energía, consulte la telemetría NVMe, térmica y de
+red, la indexación histórica y las Reglas de evaluación activas.

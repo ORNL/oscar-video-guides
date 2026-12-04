@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OSCAR 4.0.0 (Beignet) How-To Video Guides</title>
+  <title>OSCAR 4.1.0 (Beignet) How-To Video Guides</title>
   <style>
     :root {
       color-scheme: dark;
@@ -86,7 +86,7 @@
 </head>
 <body>
   <header>
-    <h1>OSCAR 4.0.0 (Beignet) How-To Video Guides</h1>
+    <h1>OSCAR 4.1.0 (Beignet) How-To Video Guides</h1>
     <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 4-language (English, Español, Français, Ελληνικά) closed captions and sequential step references.</p>
   </header>
   <main>
@@ -326,7 +326,7 @@
           <span class="badge">09</span>
           <div>
             <h2>Monitor Live 50-Lane Dashboard &amp; Inspect Alarm Rows</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 29s · 2439.6 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 29.5s · 2274.1 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Monitor real-time 50-lane status tiles and live alarm occupancy rows on the Dashboard, toggle Dashboard Widgets, and launch rapid alarm telemetry and adjudication review.</p>
@@ -338,8 +338,8 @@
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/09-dashboard-monitoring-and-quick-adjudication.vtt">
         </video>
         <ol class="steps">
-            <li>Open the OSCAR <strong>Dashboard</strong> (<code>/</code>) to monitor real-time <strong>Lane Status</strong> tiles across all 50 portal lanes and use the <strong>Dashboard Widgets</strong> bar to toggle <strong>Lane Status</strong>, <strong>Events Table</strong>, or <strong>Map / Preview</strong>.</li>
-            <li>Review incoming occupancy and gamma/neutron alarm rows in the live Dashboard event table and open a row's action menu (<code>⋮</code> -&gt; <strong>Details</strong>).</li>
+            <li>Open the OSCAR <strong>Dashboard</strong> (<code>/</code>) to monitor the collapsed <strong>Lane Status</strong> exception strip (expandable on demand for all 50 portal tiles) and use <strong>Dashboard Widgets</strong> to toggle <strong>Lane Status</strong>, <strong>Unadjudicated Alarms</strong>, or <strong>Map / Preview</strong>.</li>
+            <li>Review incoming rows in <strong>Unadjudicated Alarms</strong> (with explicit <code>Gamma (CPS)</code> / <code>Neutron (CPS)</code> Event Preview traces) and open a row's action menu (<code>⋮</code> -&gt; <strong>Details</strong>).</li>
             <li>Inspect the populated <strong>Gamma</strong> and <strong>Neutron</strong> count-rate waveforms alongside the <strong>Adjudication Form</strong> on <strong>Event Details</strong>.</li>
         </ol>
         <div class="links">
@@ -497,7 +497,7 @@
           <span class="badge">15</span>
           <div>
             <h2>Monitor RPM/Camera Status of Health &amp; Georeferenced Site Map</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 32.5s · 2886 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 29.5s · 2176.5 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Track RPM connectivity, camera stream health, detector/tamper faults, and Extended occupancy: Clear status on Status of Health, then open live georeferenced portal lane marker popups on Site Map.</p>
@@ -525,7 +525,7 @@
           <span class="badge">16</span>
           <div>
             <h2>Analyze National View Statistics &amp; Generate Multi-Format Reports</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 36s · 842.7 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 34.5s · 900.9 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Review aggregated occupancy and alarm rows on National View, then configure and generate a populated Vehicle Incident Report preview inline with Open and Download controls.</p>
@@ -538,7 +538,7 @@
         </video>
         <ol class="steps">
             <li>Open <strong>National View</strong> (<code>/national-view</code>) to inspect aggregated occupancy totals, gamma/neutron alarm counts, and multi-lane trends.</li>
-            <li>Navigate to <strong>Report Generator</strong> (<code>/report</code>) and choose <strong>Node Selector</strong>, <strong>Report Scope</strong> (<code>Entire Node</code>, <code>Operational View</code>, or <code>Specific Lanes</code>), <strong>Report Type</strong> (<code>RDS_SITE</code>, <code>LANE</code>, <code>EVENT</code>, <code>ADJUDICATION</code>, <code>ADJUDICATION_DETAILS</code>, or <code>VEHICLE_INCIDENT</code>), <strong>Export Format</strong> (<code>PDF</code>, <code>CSV</code>, <code>JSON</code>, or <code>Excel (.xlsx)</code>), and <strong>Time Range</strong>.</li>
+            <li>Navigate to <strong>Report Generator</strong> (<code>/report</code>) and choose <strong>Node Selector</strong>, <strong>Report Scope</strong> (<code>Entire Node</code>, <code>Operational View</code>, or <code>Specific Lanes</code>), <strong>Report Type</strong> (<code>RDS_SITE</code>, <code>LANE</code>, <code>EVENT</code>, <code>ADJUDICATION</code>, <code>ADJUDICATION_DETAILS</code>, <code>VEHICLE_INCIDENT</code>, or <code>SUBSYSTEM_HEALTH</code>), <strong>Export Format</strong> (<code>PDF</code>, <code>CSV</code>, <code>JSON</code>, or <code>Excel (.xlsx)</code>), and <strong>Time Range</strong>.</li>
             <li>Enter a normalized <strong>Vehicle ID</strong>, click <strong>Generate Report</strong>, and review the populated inline tabular preview alongside <strong>Open</strong> and <strong>Download</strong> controls.</li>
         </ol>
         <div class="links">
@@ -1101,7 +1101,7 @@
           <span class="badge">36</span>
           <div>
             <h2>Configure Native UPS Monitoring, Power-Loss Alerts &amp; Graceful Controlled Shutdown</h2>
-            <p class="meta">Track A — Deployment &amp; Lifecycle (CLI) · 57s · 2736.4 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track A — Deployment &amp; Lifecycle (CLI) · 57.5s · 2216.5 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Enable OSCAR's native host UPS monitor (NUT, apcupsd, USB HID sysfs, or Windows Win32_Battery) with read-only container telemetry, dry-run the PostgreSQL CHECKPOINT-protected ordered shutdown sequence, and verify live /health and global power-loss alert banners across OSCAR Viewer.</p>
@@ -1114,7 +1114,7 @@
         </video>
         <ol class="steps">
             <li>Configure host UPS protection with <code>sudo bash oscar.sh ups configure --driver auto --min-battery-pct 20 --min-runtime-seconds 300</code> (or <code>oscar.bat ups configure</code> on Windows) and verify the ordered drain plan via <code>oscar.sh ups shutdown --dry-run</code>.</li>
-            <li>Open <strong>Status of Health (<code>/health</code>)</strong> to verify live read-only UPS telemetry (<code>ONLINE</code>, battery charge %, estimated runtime, and load %) and expand <strong>UPS details &amp; shutdown policy</strong>.</li>
+            <li>Open <strong>Status of Health -&gt; Host &amp; Power (<code>/health?tab=infrastructure</code>)</strong> to verify live read-only UPS telemetry (<code>ONLINE</code>, battery charge %, estimated runtime, and load %) and expand <strong>UPS details &amp; shutdown policy</strong>.</li>
             <li>During a utility outage (<code>ON_BATTERY</code>), OSCAR raises a compact single-row power-loss warning banner across every Viewer page while updating battery charge and runtime live.</li>
             <li>When battery reaches the threshold (<code>LOW_BATTERY</code> / <code>SHUTTING_DOWN</code>), OSCAR escalates to a critical shutdown banner, stops <code>gateway</code> and <code>oscar</code>, flushes PostgreSQL with <code>CHECKPOINT;</code>, stops <code>postgres</code>, and syncs disks cleanly.</li>
         </ol>
@@ -1122,6 +1122,35 @@
           <a href="videos/36-ups-monitoring-and-controlled-shutdown.mp4" aria-label="MP4 Video — Module 36: Configure Native UPS Monitoring, Power-Loss Alerts &amp; Graceful Controlled Shutdown">MP4 Video</a>
           <a href="captions/36-ups-monitoring-and-controlled-shutdown.vtt" aria-label="WebVTT (.vtt) — Module 36: Configure Native UPS Monitoring, Power-Loss Alerts &amp; Graceful Controlled Shutdown">WebVTT (.vtt)</a>
           <a href="captions/36-ups-monitoring-and-controlled-shutdown.srt" aria-label="SubRip (.srt) — Module 36: Configure Native UPS Monitoring, Power-Loss Alerts &amp; Graceful Controlled Shutdown">SubRip (.srt)</a>
+        </div>
+      </article>
+
+      <article class="card" id="37-predictive-subsystem-health" data-track="Track C — OSCAR Viewer Console Operations">
+        <div class="card-head">
+          <span class="badge">37</span>
+          <div>
+            <h2>Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry</h2>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 48s · 3491.8 KiB · 1080p NVENC H.264 30 FPS</p>
+          </div>
+        </div>
+        <p class="summary">Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language Maintenance Issues with Defer/Resolve/Snooze controls, inspect the 14-day Fleet Health Matrix and lane trends, and verify Host Hardware telemetry, Assessment Rules, and privacy-checked Fleet Reliability Exports.</p>
+        <video controls width="1920" height="1080" preload="metadata" playsinline>
+          <source src="videos/37-predictive-subsystem-health.mp4" type="video/mp4" />
+          <track kind="captions" srclang="en" label="English" src="captions/37-predictive-subsystem-health.vtt" default>
+          <track kind="captions" srclang="es" label="Español" src="captions/es/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="fr" label="Français" src="captions/fr/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/37-predictive-subsystem-health.vtt">
+        </video>
+        <ol class="steps">
+            <li>Open <strong>Status of Health (<code>/health</code>)</strong> to inspect the summary posture strip, filter <strong>Live Lanes</strong> with clickable status pills, and jump from any lane's <strong>Maintenance</strong> badge straight to its active issues.</li>
+            <li>In <strong>Maintenance Issues (<code>?tab=issues</code>)</strong>, switch <strong>Group by</strong> (<code>Flat</code>, <code>By Issue Type</code>, or <code>By Lane</code>), expand an issue row to review plain-language root-cause clues and recommended checks, and choose <strong>Defer for Maintenance</strong>, <strong>Snooze</strong>, or <strong>Resolve</strong>.</li>
+            <li>Open <strong>Fleet Matrix (<code>?tab=fleet</code>)</strong> to scan 14-day health across all 50 lanes and inspect per-lane gamma/neutron trends against the site peer median.</li>
+            <li>Open <strong>Host &amp; Power (<code>?tab=infrastructure</code>)</strong> to inspect read-only NVMe/thermal/NIC telemetry, <strong>Historical Rollup Backfill</strong> status, <strong>Assessment Rules &amp; Advisors</strong>, and the zero-PII <strong>Fleet Reliability Export</strong> preview.</li>
+        </ol>
+        <div class="links">
+          <a href="videos/37-predictive-subsystem-health.mp4" aria-label="MP4 Video — Module 37: Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry">MP4 Video</a>
+          <a href="captions/37-predictive-subsystem-health.vtt" aria-label="WebVTT (.vtt) — Module 37: Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry">WebVTT (.vtt)</a>
+          <a href="captions/37-predictive-subsystem-health.srt" aria-label="SubRip (.srt) — Module 37: Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry">SubRip (.srt)</a>
         </div>
       </article>
   </main>

@@ -1,6 +1,6 @@
 # OSCAR How-To Video Guides
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.0.0 (Beignet)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.1.0 (Beignet)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -10,7 +10,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`288` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`296` subtitle files) |
 
 - **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions.
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
@@ -27,14 +27,14 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 06 | [Configure a Lane System & Georeferenced Site Diagram](#06-admin-manual-lane-and-site-diagram) ([MP4](videos/06-admin-manual-lane-and-site-diagram.mp4)) | Track B | 41s | 1078.5 KiB | [VTT](captions/06-admin-manual-lane-and-site-diagram.vtt) · [SRT](captions/06-admin-manual-lane-and-site-diagram.srt) |
 | 07 | [Upload External EML VM-250 Plugin & Enable Per-Lane EML](#07-admin-eml-plugin-setup) ([MP4](videos/07-admin-eml-plugin-setup.mp4)) | Track B | 27s | 1939.6 KiB | [VTT](captions/07-admin-eml-plugin-setup.vtt) · [SRT](captions/07-admin-eml-plugin-setup.srt) |
 | 08 | [Sign In to OSCAR Viewer, Switch Language & Manage Nodes](#08-viewer-signin-language-and-nodes) ([MP4](videos/08-viewer-signin-language-and-nodes.mp4)) | Track C | 31.5s | 3838.2 KiB | [VTT](captions/08-viewer-signin-language-and-nodes.vtt) · [SRT](captions/08-viewer-signin-language-and-nodes.srt) |
-| 09 | [Monitor Live 50-Lane Dashboard & Inspect Alarm Rows](#09-dashboard-monitoring-and-quick-adjudication) ([MP4](videos/09-dashboard-monitoring-and-quick-adjudication.mp4)) | Track C | 29s | 2439.6 KiB | [VTT](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT](captions/09-dashboard-monitoring-and-quick-adjudication.srt) |
+| 09 | [Monitor Live 50-Lane Dashboard & Inspect Alarm Rows](#09-dashboard-monitoring-and-quick-adjudication) ([MP4](videos/09-dashboard-monitoring-and-quick-adjudication.mp4)) | Track C | 29.5s | 2274.1 KiB | [VTT](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT](captions/09-dashboard-monitoring-and-quick-adjudication.srt) |
 | 10 | [Scope Workstation Lanes with Fail-Closed Operational Views](#10-operational-views-scoping) ([MP4](videos/10-operational-views-scoping.mp4)) | Track C | 29s | 1164.3 KiB | [VTT](captions/10-operational-views-scoping.vtt) · [SRT](captions/10-operational-views-scoping.srt) |
 | 11 | [Inspect Live Lane Camera Stream & Gamma/Neutron Waveforms](#11-live-lane-video-and-charts) ([MP4](videos/11-live-lane-video-and-charts.mp4)) | Track C | 62s | 3584.1 KiB | [VTT](captions/11-live-lane-video-and-charts.vtt) · [SRT](captions/11-live-lane-video-and-charts.srt) |
 | 12 | [Filter Event Log by UpSet Categories, Vehicle ID, Adjudication Code & Event UUID](#12-event-log-filtering-and-adjudication-codes) ([MP4](videos/12-event-log-filtering-and-adjudication-codes.mp4)) | Track C | 56.5s | 4116.8 KiB | [VTT](captions/12-event-log-filtering-and-adjudication-codes.vtt) · [SRT](captions/12-event-log-filtering-and-adjudication-codes.srt) |
 | 13 | [Review Retained 5-Frame Media, Daily File Output & Adjudicate](#13-event-details-adjudication-and-daily-file) ([MP4](videos/13-event-details-adjudication-and-daily-file.mp4)) | Track C | 39s | 2159 KiB | [VTT](captions/13-event-details-adjudication-and-daily-file.vtt) · [SRT](captions/13-event-details-adjudication-and-daily-file.srt) |
 | 14 | [Export Signed Alarm QR & Verify Offline on Air-Gapped Transfer](#14-airgapped-alarm-qr-transfer) ([MP4](videos/14-airgapped-alarm-qr-transfer.mp4)) | Track C | 27s | 1628.5 KiB | [VTT](captions/14-airgapped-alarm-qr-transfer.vtt) · [SRT](captions/14-airgapped-alarm-qr-transfer.srt) |
-| 15 | [Monitor RPM/Camera Status of Health & Georeferenced Site Map](#15-status-of-health-and-site-map) ([MP4](videos/15-status-of-health-and-site-map.mp4)) | Track C | 32.5s | 2886 KiB | [VTT](captions/15-status-of-health-and-site-map.vtt) · [SRT](captions/15-status-of-health-and-site-map.srt) |
-| 16 | [Analyze National View Statistics & Generate Multi-Format Reports](#16-national-statistics-and-reports) ([MP4](videos/16-national-statistics-and-reports.mp4)) | Track C | 36s | 842.7 KiB | [VTT](captions/16-national-statistics-and-reports.vtt) · [SRT](captions/16-national-statistics-and-reports.srt) |
+| 15 | [Monitor RPM/Camera Status of Health & Georeferenced Site Map](#15-status-of-health-and-site-map) ([MP4](videos/15-status-of-health-and-site-map.mp4)) | Track C | 29.5s | 2176.5 KiB | [VTT](captions/15-status-of-health-and-site-map.vtt) · [SRT](captions/15-status-of-health-and-site-map.srt) |
+| 16 | [Analyze National View Statistics & Generate Multi-Format Reports](#16-national-statistics-and-reports) ([MP4](videos/16-national-statistics-and-reports.mp4)) | Track C | 34.5s | 900.9 KiB | [VTT](captions/16-national-statistics-and-reports.vtt) · [SRT](captions/16-national-statistics-and-reports.srt) |
 | 17 | [Configure Vehicle OCR, Compare Multi-Pass Transits & Adjudicate](#17-vehicle-ocr-and-adjudication) ([MP4](videos/17-vehicle-ocr-and-adjudication.mp4)) | Track C | 48.5s | 2912.5 KiB | [VTT](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT](captions/17-vehicle-ocr-and-adjudication.srt) |
 | 18 | [Use Flight Recorder, Help (?) & Redacted Support Bundles (UI & CLI)](#18-operator-help-and-support-bundle) ([MP4](videos/18-operator-help-and-support-bundle.mp4)) | Track C | 37.5s | 3237.7 KiB | [VTT](captions/18-operator-help-and-support-bundle.vtt) · [SRT](captions/18-operator-help-and-support-bundle.srt) |
 | 19 | [Manage Users, Bulk QR Invites, Offline Passkeys & Federation Tokens](#19-viewer-users-passkeys-and-access) ([MP4](videos/19-viewer-users-passkeys-and-access.mp4)) | Track C | 39.5s | 3056.4 KiB | [VTT](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT](captions/19-viewer-users-passkeys-and-access.srt) |
@@ -54,7 +54,8 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 | 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
-| 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57s | 2736.4 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
+| 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57.5s | 2216.5 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
+| 37 | [Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 48s | 3491.8 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -162,10 +163,10 @@ Authenticate at the OSCAR TLS gateway login page (with Keep me signed in until I
 
 Monitor real-time 50-lane status tiles and live alarm occupancy rows on the Dashboard, toggle Dashboard Widgets, and launch rapid alarm telemetry and adjudication review.
 
-- **Video:** [Watch `09-dashboard-monitoring-and-quick-adjudication.mp4` (29s, 2439.6 KiB)](videos/09-dashboard-monitoring-and-quick-adjudication.mp4) · [WebVTT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.srt)
+- **Video:** [Watch `09-dashboard-monitoring-and-quick-adjudication.mp4` (29.5s, 2274.1 KiB)](videos/09-dashboard-monitoring-and-quick-adjudication.mp4) · [WebVTT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.srt)
 
-1. Open the OSCAR **Dashboard** (`/`) to monitor real-time **Lane Status** tiles across all 50 portal lanes and use the **Dashboard Widgets** bar to toggle **Lane Status**, **Events Table**, or **Map / Preview**.
-2. Review incoming occupancy and gamma/neutron alarm rows in the live Dashboard event table and open a row's action menu (`⋮` -> **Details**).
+1. Open the OSCAR **Dashboard** (`/`) to monitor the collapsed **Lane Status** exception strip (expandable on demand for all 50 portal tiles) and use **Dashboard Widgets** to toggle **Lane Status**, **Unadjudicated Alarms**, or **Map / Preview**.
+2. Review incoming rows in **Unadjudicated Alarms** (with explicit `Gamma (CPS)` / `Neutron (CPS)` Event Preview traces) and open a row's action menu (`⋮` -> **Details**).
 3. Inspect the populated **Gamma** and **Neutron** count-rate waveforms alongside the **Adjudication Form** on **Event Details**.
 
 <a id="10-operational-views-scoping"></a>
@@ -231,7 +232,7 @@ Export a SHA-256-authenticated Alarm QR image from Event Details, then import an
 
 Track RPM connectivity, camera stream health, detector/tamper faults, and Extended occupancy: Clear status on Status of Health, then open live georeferenced portal lane marker popups on Site Map.
 
-- **Video:** [Watch `15-status-of-health-and-site-map.mp4` (32.5s, 2886 KiB)](videos/15-status-of-health-and-site-map.mp4) · [WebVTT Captions](captions/15-status-of-health-and-site-map.vtt) · [SRT Captions](captions/15-status-of-health-and-site-map.srt)
+- **Video:** [Watch `15-status-of-health-and-site-map.mp4` (29.5s, 2176.5 KiB)](videos/15-status-of-health-and-site-map.mp4) · [WebVTT Captions](captions/15-status-of-health-and-site-map.vtt) · [SRT Captions](captions/15-status-of-health-and-site-map.srt)
 
 1. Open **Status of Health** (`/health`) from the navigation drawer to inspect real-time `Online` RPM/camera pills and detector or tamper fault badges across every lane.
 2. Review lane-level `Extended occupancy: Clear` / `Fault - Extended Occupancy` status (which suppresses gamma-only extended occupancy alarms from the Dashboard and auto-adjudicates them as `Code 9998: Extended Occupancy Gamma Alarm`).
@@ -242,10 +243,10 @@ Track RPM connectivity, camera stream health, detector/tamper faults, and Extend
 
 Review aggregated occupancy and alarm rows on National View, then configure and generate a populated Vehicle Incident Report preview inline with Open and Download controls.
 
-- **Video:** [Watch `16-national-statistics-and-reports.mp4` (36s, 842.7 KiB)](videos/16-national-statistics-and-reports.mp4) · [WebVTT Captions](captions/16-national-statistics-and-reports.vtt) · [SRT Captions](captions/16-national-statistics-and-reports.srt)
+- **Video:** [Watch `16-national-statistics-and-reports.mp4` (34.5s, 900.9 KiB)](videos/16-national-statistics-and-reports.mp4) · [WebVTT Captions](captions/16-national-statistics-and-reports.vtt) · [SRT Captions](captions/16-national-statistics-and-reports.srt)
 
 1. Open **National View** (`/national-view`) to inspect aggregated occupancy totals, gamma/neutron alarm counts, and multi-lane trends.
-2. Navigate to **Report Generator** (`/report`) and choose **Node Selector**, **Report Scope** (`Entire Node`, `Operational View`, or `Specific Lanes`), **Report Type** (`RDS_SITE`, `LANE`, `EVENT`, `ADJUDICATION`, `ADJUDICATION_DETAILS`, or `VEHICLE_INCIDENT`), **Export Format** (`PDF`, `CSV`, `JSON`, or `Excel (.xlsx)`), and **Time Range**.
+2. Navigate to **Report Generator** (`/report`) and choose **Node Selector**, **Report Scope** (`Entire Node`, `Operational View`, or `Specific Lanes`), **Report Type** (`RDS_SITE`, `LANE`, `EVENT`, `ADJUDICATION`, `ADJUDICATION_DETAILS`, `VEHICLE_INCIDENT`, or `SUBSYSTEM_HEALTH`), **Export Format** (`PDF`, `CSV`, `JSON`, or `Excel (.xlsx)`), and **Time Range**.
 3. Enter a normalized **Vehicle ID**, click **Generate Report**, and review the populated inline tabular preview alongside **Open** and **Download** controls.
 
 <a id="17-vehicle-ocr-and-adjudication"></a>
@@ -390,6 +391,18 @@ First-time operator quick start: open Help (?) on OSCAR, launch the isolated Han
 3. Inside the sandbox (amber **TRAINING SANDBOX** banner), click **Training Coach** in the top bar and review the 3 role tracks (22 labs across Operator/Viewer, Shift Supervisor, and Administrator) plus **Role Permissions**.
 4. Select **Lab 1.2 (Health & Faults)** to jump to Status of Health with 1-click practice fault injectors, expand **Plain-Language Key Terms** and **Watch Out** tips, and practice safely without touching operational records.
 
+<a id="37-predictive-subsystem-health"></a>
+### 37. Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry
+
+Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language Maintenance Issues with Defer/Resolve/Snooze controls, inspect the 14-day Fleet Health Matrix and lane trends, and verify Host Hardware telemetry, Assessment Rules, and privacy-checked Fleet Reliability Exports.
+
+- **Video:** [Watch `37-predictive-subsystem-health.mp4` (48s, 3491.8 KiB)](videos/37-predictive-subsystem-health.mp4) · [WebVTT Captions](captions/37-predictive-subsystem-health.vtt) · [SRT Captions](captions/37-predictive-subsystem-health.srt)
+
+1. Open **Status of Health (`/health`)** to inspect the summary posture strip, filter **Live Lanes** with clickable status pills, and jump from any lane's **Maintenance** badge straight to its active issues.
+2. In **Maintenance Issues (`?tab=issues`)**, switch **Group by** (`Flat`, `By Issue Type`, or `By Lane`), expand an issue row to review plain-language root-cause clues and recommended checks, and choose **Defer for Maintenance**, **Snooze**, or **Resolve**.
+3. Open **Fleet Matrix (`?tab=fleet`)** to scan 14-day health across all 50 lanes and inspect per-lane gamma/neutron trends against the site peer median.
+4. Open **Host & Power (`?tab=infrastructure`)** to inspect read-only NVMe/thermal/NIC telemetry, **Historical Rollup Backfill** status, **Assessment Rules & Advisors**, and the zero-PII **Fleet Reliability Export** preview.
+
 ## Track D — End-to-End Regression & Multi-OS Capacity Scaling
 
 <a id="22-regression-suite-setup-and-certification"></a>
@@ -482,9 +495,9 @@ Initialize the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Au
 
 Enable OSCAR's native host UPS monitor (NUT, apcupsd, USB HID sysfs, or Windows Win32_Battery) with read-only container telemetry, dry-run the PostgreSQL CHECKPOINT-protected ordered shutdown sequence, and verify live /health and global power-loss alert banners across OSCAR Viewer.
 
-- **Video:** [Watch `36-ups-monitoring-and-controlled-shutdown.mp4` (57s, 2736.4 KiB)](videos/36-ups-monitoring-and-controlled-shutdown.mp4) · [WebVTT Captions](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT Captions](captions/36-ups-monitoring-and-controlled-shutdown.srt)
+- **Video:** [Watch `36-ups-monitoring-and-controlled-shutdown.mp4` (57.5s, 2216.5 KiB)](videos/36-ups-monitoring-and-controlled-shutdown.mp4) · [WebVTT Captions](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT Captions](captions/36-ups-monitoring-and-controlled-shutdown.srt)
 
 1. Configure host UPS protection with `sudo bash oscar.sh ups configure --driver auto --min-battery-pct 20 --min-runtime-seconds 300` (or `oscar.bat ups configure` on Windows) and verify the ordered drain plan via `oscar.sh ups shutdown --dry-run`.
-2. Open **Status of Health (`/health`)** to verify live read-only UPS telemetry (`ONLINE`, battery charge %, estimated runtime, and load %) and expand **UPS details & shutdown policy**.
+2. Open **Status of Health -> Host & Power (`/health?tab=infrastructure`)** to verify live read-only UPS telemetry (`ONLINE`, battery charge %, estimated runtime, and load %) and expand **UPS details & shutdown policy**.
 3. During a utility outage (`ON_BATTERY`), OSCAR raises a compact single-row power-loss warning banner across every Viewer page while updating battery charge and runtime live.
 4. When battery reaches the threshold (`LOW_BATTERY` / `SHUTTING_DOWN`), OSCAR escalates to a critical shutdown banner, stops `gateway` and `oscar`, flushes PostgreSQL with `CHECKPOINT;`, stops `postgres`, and syncs disks cleanly.

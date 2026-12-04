@@ -1,16 +1,16 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:08.441
-Supervise en tiempo real el Estado de carriles en los
-50 carriles del pórtico y revise los Widgets del Panel.
+00:00:00.040 --> 00:00:08.961
+Supervise la franja compacta de excepciones de Estado de
+Carriles en los 50 carriles e inspeccione los widgets del Panel.
 
 2
-00:00:08.481 --> 00:00:18.071
-Inspeccione filas de Ocupación y alarma en vivo
-en la tabla del Panel y abra Detalles del evento.
+00:00:09.001 --> 00:00:18.941
+Revise las filas activas de ocupación y alarma en la tabla
+del Panel y abra Detalles del Evento desde el menú de fila.
 
 3
-00:00:18.111 --> 00:00:28.132
-Revise las curvas de alarma Gamma/Neutrones y el
-Formulario de Adjudicación en Detalles del evento.
+00:00:18.981 --> 00:00:28.985
+Revise las curvas pobladas de alarma Gamma/Neutrón y los
+controles del Formulario de Adjudicación en Detalles del Evento.

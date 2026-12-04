@@ -1,17 +1,17 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:21.381
+00:00:00.040 --> 00:00:21.405
 Configure host UPS monitoring with oscar.sh ups configure, inspect status, and verify the CHECKPOINT-protected shutdown dry-run.
 
 2
-00:00:23.247 --> 00:00:33.007
-In Status of Health (/health), confirm live read-only UPS status, battery charge, runtime, load, and expandable shutdown policy.
+00:00:22.965 --> 00:00:33.986
+On Status of Health -> Host & Power, confirm live read-only UPS status, battery charge, runtime, load, and expandable shutdown policy.
 
 3
-00:00:34.968 --> 00:00:44.728
+00:00:35.681 --> 00:00:45.440
 During a utility outage (ON_BATTERY), OSCAR displays a compact global power-loss warning bar and live battery drain metrics.
 
 4
-00:00:46.336 --> 00:00:56.096
+00:00:47.125 --> 00:00:56.884
 At the critical battery threshold, OSCAR raises a site-wide red shutdown banner before draining containers and checkpointing PostgreSQL.

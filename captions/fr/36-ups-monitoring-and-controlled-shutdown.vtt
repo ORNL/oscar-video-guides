@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:21.381
-Configurez la supervision UPS avec oscar.sh ups configure,
-vérifiez l'état et simulez l'arrêt protégé par CHECKPOINT.
+00:00:00.040 --> 00:00:21.405
+Configurez la surveillance onduleur (UPS) avec oscar.sh ups
+configure, vérifiez l'état et testez l'arrêt CHECKPOINT en dry-run.
 
 2
-00:00:23.247 --> 00:00:33.007
-Dans État de santé (/health), vérifiez l'état UPS en lecture
-seule, la batterie, l'autonomie et la politique d'arrêt.
+00:00:22.965 --> 00:00:33.986
+Dans État de santé -> Hôte et énergie, vérifiez l'état UPS en
+lecture seule, la charge, l'autonomie et la politique d'arrêt.
 
 3
-00:00:34.968 --> 00:00:44.728
-Lors d'une coupure secteur (ON_BATTERY), OSCAR affiche un bandeau
-global d'alerte électrique et la décharge en temps réel.
+00:00:35.681 --> 00:00:45.440
+Lors d'une coupure secteur (ON_BATTERY), OSCAR affiche un
+bandeau global d'alerte et la décharge batterie en direct.
 
 4
-00:00:46.336 --> 00:00:56.096
-Au seuil critique, OSCAR affiche une alerte rouge globale avant
-d'arrêter les conteneurs et d'exécuter CHECKPOINT PostgreSQL.
+00:00:47.125 --> 00:00:56.884
+Au seuil critique de batterie, OSCAR affiche un bandeau rouge
+global avant d'arrêter les conteneurs et d'exécuter CHECKPOINT.
