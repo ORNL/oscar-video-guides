@@ -2,7 +2,8 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:12.741
-Open Users & Access -> System Update, confirm Production (Stable — Latest) is the default Release Channel, and optionally toggle Development (Pre-release) before checking GitHub.
+Open Users & Access -> System Update, confirm Production (Stable — Latest)
+is the default Release Channel, or toggle Development before checking GitHub.
 
 2
 00:00:12.797 --> 00:00:22.977
