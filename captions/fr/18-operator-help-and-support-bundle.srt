@@ -9,11 +9,11 @@ Ouvrez Manuel et guides vidéo et cliquez sur Exporter le pack de support
 pour télécharger les diagnostics client et serveur expurgés des secrets.
 
 3
-00:00:19,181 --> 00:00:28,482
+00:00:19,181 --> 00:00:28,481
 Lorsque les conteneurs sont arrêtés ou inaccessibles, exécutez sudo
 bash oscar.sh support-bundle ou oscar.bat support-bundle sur l'hôte.
 
 4
-00:00:28,522 --> 00:00:36,916
+00:00:28,521 --> 00:00:36,921
 Inspectez summary.json, client/client-diagnostics.json et redaction-report.json
 côte à côte pour vérifier le masquage automatique [REDACTED] des identifiants.

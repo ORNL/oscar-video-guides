@@ -5,13 +5,17 @@ WEBVTT
 Review the Status of Health posture strip, filter Live Lanes by status, and jump straight to Maintenance Issues.
 
 2
-00:00:10.711 --> 00:00:26.019
+00:00:10.706 --> 00:00:26.866
 In Maintenance Issues, expand plain-language clues, bulk Defer/Snooze/Resolve, or export a signed NMT Handoff QR.
 
 3
-00:00:28.046 --> 00:00:39.067
+00:00:29.327 --> 00:00:40.347
 Open Fleet Matrix to scan 14-day lane health across all 50 lanes and spot recurring or aging detectors at a glance.
 
 4
-00:00:40.114 --> 00:00:49.874
-In Host & Power, inspect read-only NVMe, thermal, and NIC telemetry, Historical Rollup Backfill, and active Assessment Rules.
+00:00:41.114 --> 00:00:51.714
+In Host & Power, inspect read-only NVMe, thermal, and NIC telemetry, Historical Rollup Backfill, and all 20 built-in Assessment Rules.
+
+5
+00:00:54.291 --> 00:01:04.471
+On any lane's Long-Term Health panel, inspect 10-year Seasonal & Year-over-Year gamma baseline and 1 Hz Fano stability trends.

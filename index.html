@@ -153,7 +153,7 @@
           <span class="badge">03</span>
           <div>
             <h2>Verify Parquet Cold-Tier Archives &amp; Single-Snapshot Backup</h2>
-            <p class="meta">Track A — CLI Deployment, Upgrades &amp; Storage Lifecycle · 27s · 588.2 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track A — CLI Deployment, Upgrades &amp; Storage Lifecycle · 27s · 612.3 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Inspect PARQUET_PRIMARY cold-tier generation status across all 25 persisted streams (with dailyFile in live-only journal mode), verify sealed Parquet SHA-256 parity receipts, and run a coordinated single-snapshot CURRENT backup and verification.</p>
@@ -166,9 +166,9 @@
         </video>
         <ol class="steps">
             <li>Run <code>sudo bash oscar.sh archive status</code> (or <code>.\oscar.bat archive status</code>) to inspect <code>PARQUET_PRIMARY</code> staging windows, single-pass sealed generation counts, and parity receipts.</li>
-            <li>Run <code>sudo bash oscar.sh archive verify</code> to validate manifest SHA-256 checksums and row-count parity across immutable Parquet files.</li>
+            <li>Run <code>sudo bash oscar.sh archive verify</code> to validate manifest SHA-256 checksums and row-count parity across immutable Parquet files with parallel sharded workers.</li>
             <li>Ensure <code>single</code> backup mode is configured with a non-overlapping absolute backup directory (<code>--backup-mode single --backup-dir &lt;path&gt;</code>).</li>
-            <li>Run <code>sudo bash oscar.sh backup</code> followed by <code>sudo bash oscar.sh backup-verify</code> to atomically rotate the single <code>CURRENT</code> snapshot matching PostgreSQL 19 <code>PG_VERSION</code>.</li>
+            <li>Run <code>sudo bash oscar.sh backup</code> followed by <code>sudo bash oscar.sh backup-verify</code> to create a parallel <code>pigz</code>-accelerated <code>CURRENT</code> snapshot matching PostgreSQL 19 <code>PG_VERSION</code> and verify it in a single decompression pass.</li>
         </ol>
         <div class="links">
           <a href="videos/03-archive-and-snapshot-backup.mp4" aria-label="MP4 Video — Module 03: Verify Parquet Cold-Tier Archives &amp; Single-Snapshot Backup">MP4 Video</a>
@@ -582,7 +582,7 @@
           <span class="badge">18</span>
           <div>
             <h2>Use Flight Recorder, Help (?) &amp; Redacted Support Bundles (UI &amp; CLI)</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 37.5s · 3237.7 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 37.5s · 3462.5 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Open Help (?) to browse the localized Operator Quick Guide &amp; Glossary, export the built-in 400-event browser Flight Recorder + rolling server logs into oscar-support-&lt;UTC&gt;.zip, run oscar.sh / oscar.bat support-bundle offline, and inspect summary.json and redaction-report.json.</p>
@@ -594,7 +594,7 @@
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/18-operator-help-and-support-bundle.vtt">
         </video>
         <ol class="steps">
-            <li>Click the <strong>Help (<code>?</code>)</strong> button in the OSCAR Viewer top navigation bar to open the localized <strong>OSCAR 4.0.0 Operator Quick Guide &amp; Glossary</strong> (<code>en</code>, <code>es</code>, <code>fr</code>, <code>el</code>).</li>
+            <li>Click the <strong>Help (<code>?</code>)</strong> button in the OSCAR Viewer top navigation bar to open the localized <strong>OSCAR 4.1.3 Operator Quick Guide &amp; Glossary</strong> (<code>en</code>, <code>es</code>, <code>fr</code>, <code>el</code>).</li>
             <li>Open <strong>Manual &amp; Video Guides</strong> and click <strong>Export Support Bundle</strong> to merge the 400-event browser Flight Recorder (<code>client/client-diagnostics.json</code>) with rolling server logs (<code>backend/oscar.log</code>) into <code>oscar-support-&lt;UTC&gt;.zip</code> (automatically falling back to <code>oscar-client-support-&lt;UTC&gt;.zip</code> if the server is offline).</li>
             <li>When containers are stopped or unreachable over HTTPS, run <code>sudo bash oscar.sh support-bundle</code> (Ubuntu 24.04 / 26.04 LTS) or <code>.\oscar.bat support-bundle</code> (Windows 11) on the host to capture <code>oscar-host-support-&lt;UTC&gt;.zip</code>.</li>
             <li>Inspect <code>summary.json</code>, <code>client/client-diagnostics.json</code>, and <code>redaction-report.json</code> side-by-side to review recent events and confirm automatic <code>[REDACTED]</code> credential scrubbing.</li>
@@ -928,7 +928,7 @@
           <span class="badge">30</span>
           <div>
             <h2>Update OSCAR From the GUI &amp; Choose Release Channels (GitHub &amp; Offline .zip)</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 44s · 1329 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 44s · 1328.8 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Open Users &amp; Access -&gt; System Update (/users?tab=update), keep production portals on Production (Stable — Latest) by default or opt into Development (Pre-release) on evaluation nodes, SHA-256-verify releases anonymously with zero GitHub account or token, confirm sibling-directory installation with automatic fail-safe rollback, and stage air-gapped .zip bundles on offline portals.</p>
@@ -1130,10 +1130,10 @@
           <span class="badge">37</span>
           <div>
             <h2>Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 50.5s · 3862.9 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 65s · 6104.6 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, export signed NMT Maintenance Handoff QR/JSON/CSV packages or import closed-loop service receipts, inspect the 14-day Fleet Health Matrix, and verify Host Hardware telemetry and Assessment Rules.</p>
+        <p class="summary">Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, export signed NMT Maintenance Handoff QR/JSON/CSV packages or import closed-loop service receipts, inspect the 14-day Fleet Health Matrix, verify Host Hardware telemetry and all 20 built-in Assessment Rules, and review per-lane 10-year Seasonal &amp; Year-over-Year Stability trends on /lane-view.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/37-predictive-subsystem-health.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/37-predictive-subsystem-health.vtt" default>
@@ -1144,8 +1144,8 @@
         <ol class="steps">
             <li>Open <strong>Status of Health (<code>/health</code>)</strong> to inspect the summary posture strip, filter <strong>Live Lanes</strong> with clickable status pills, and jump from any lane's <strong>Maintenance</strong> badge straight to its active issues.</li>
             <li>In <strong>Maintenance Issues (<code>?tab=issues</code>)</strong>, switch <strong>Group by</strong> (<code>Flat</code>, <code>By Issue Type</code>, or <code>By Lane</code>), expand a plain-language issue row, check rows to bulk <strong>Defer</strong>, <strong>Snooze</strong>, or <strong>Resolve</strong>, or open <strong>Maintenance Handoff (NMT)</strong> to export a signed QR/JSON/CSV worklist or import a closed-loop service receipt.</li>
-            <li>Open <strong>Fleet Matrix (<code>?tab=fleet</code>)</strong> to scan 14-day health across all 50 lanes and inspect per-lane gamma/neutron trends against the site peer median.</li>
-            <li>Open <strong>Host &amp; Power (<code>?tab=infrastructure</code>)</strong> to inspect read-only NVMe/thermal/NIC telemetry, <strong>Historical Rollup Backfill</strong> status, <strong>Assessment Rules &amp; Advisors</strong>, and the zero-PII <strong>Fleet Reliability Export</strong> preview.</li>
+            <li>Open <strong>Fleet Matrix (<code>?tab=fleet</code>)</strong> to scan 14-day health across all 50 lanes, then switch to <strong>Host &amp; Power (<code>?tab=infrastructure</code>)</strong> to inspect read-only NVMe/thermal/NIC telemetry, <strong>Historical Rollup Backfill</strong>, and all <strong>20 built-in Assessment Rules</strong>.</li>
+            <li>Open any lane's <strong>Long-Term Health</strong> panel on <code>/lane-view</code> to review <strong>Seasonal &amp; Year-over-Year Stability</strong>—comparing quiet pre-dawn vs. midday solar-peak gamma baselines and Year-over-Year 1 Hz Fano noise stability across up to 10 years of closed monthly summaries.</li>
         </ol>
         <div class="links">
           <a href="videos/37-predictive-subsystem-health.mp4" aria-label="MP4 Video — Module 37: Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry">MP4 Video</a>
