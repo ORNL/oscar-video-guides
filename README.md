@@ -1,6 +1,6 @@
 # OSCAR How-To Video Guides
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.1.1 (Beignet)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.1.3 (Beignet)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
