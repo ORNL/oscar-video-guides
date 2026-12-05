@@ -4,16 +4,21 @@ Consultez le bandeau État de santé, filtrez les Voies
 en direct par statut et ouvrez Problèmes de maintenance.
 
 2
-00:00:10,711 --> 00:00:26,019
+00:00:10,706 --> 00:00:26,866
 Dans Problèmes de maintenance, dépliez les causes en langage clair, traitez
 en lot (Reporter/Veille/Résoudre) ou exportez un QR signé pour NMT.
 
 3
-00:00:28,046 --> 00:00:39,067
+00:00:29,327 --> 00:00:40,347
 Ouvrez la Matrice de flotte pour examiner la santé des 50 voies sur
 14 jours et repérer d’un coup d’œil les détecteurs vieillissants.
 
 4
-00:00:40,114 --> 00:00:49,874
+00:00:41,114 --> 00:00:51,714
 Dans Hôte et alimentation, vérifiez la télémétrie NVMe, thermique et
-réseau, l’indexation historique et les Règles d’évaluation actives.
+réseau, l’indexation historique et les 20 Règles d’évaluation intégrées.
+
+5
+00:00:54,291 --> 00:01:04,471
+Dans Santé à long terme de chaque voie, examinez les tendances saisonnières
+et annuelles du fond gamma et de stabilité Fano 1 Hz sur 10 ans.

@@ -1,12 +1,12 @@
 1
-00:00:00,040 --> 00:00:08,442
+00:00:00,040 --> 00:00:08,459
 Consulte el estado de generaciones en frío PARQUET_PRIMARY y los recibos de paridad.
 
 2
-00:00:08,482 --> 00:00:16,885
+00:00:08,499 --> 00:00:16,912
 Verifique los resúmenes SHA-256 y la paridad de filas
 en todas las particiones selladas de archivo Parquet.
 
 3
-00:00:16,925 --> 00:00:26,495
+00:00:16,952 --> 00:00:26,560
 Cree una copia de seguridad coordinada de instantánea única CURRENT y ejecute backup-verify.

@@ -9,11 +9,11 @@ Abra Manual y Guías en Video y haga clic en Exportar Paquete de Soporte
 para descargar diagnósticos de cliente y servidor con secretos redactados.
 
 3
-00:00:19,181 --> 00:00:28,482
+00:00:19,181 --> 00:00:28,481
 Cuando los contenedores estén detenidos o inaccesibles, ejecute sudo
 bash oscar.sh support-bundle o oscar.bat support-bundle en el host.
 
 4
-00:00:28,522 --> 00:00:36,916
+00:00:28,521 --> 00:00:36,921
 Inspeccione summary.json, client/client-diagnostics.json y redaction-report.json
 en paralelo para verificar la censura automática [REDACTED] de credenciales.

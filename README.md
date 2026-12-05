@@ -21,7 +21,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | --- | --- | --- | --- | --- | --- |
 | 01 | [Initialize OSCAR Deployment, Admin Credentials & TLS](#01-deployment-init-and-credentials) ([MP4](videos/01-deployment-init-and-credentials.mp4)) | Track A | 27s | 600.1 KiB | [VTT](captions/01-deployment-init-and-credentials.vtt) · [SRT](captions/01-deployment-init-and-credentials.srt) |
 | 02 | [Upgrade OSCAR in a Clean Release Directory (4.0.0+ Continual Path)](#02-clean-directory-upgrade) ([MP4](videos/02-clean-directory-upgrade.mp4)) | Track A | 31s | 557.5 KiB | [VTT](captions/02-clean-directory-upgrade.vtt) · [SRT](captions/02-clean-directory-upgrade.srt) |
-| 03 | [Verify Parquet Cold-Tier Archives & Single-Snapshot Backup](#03-archive-and-snapshot-backup) ([MP4](videos/03-archive-and-snapshot-backup.mp4)) | Track A | 27s | 588.2 KiB | [VTT](captions/03-archive-and-snapshot-backup.vtt) · [SRT](captions/03-archive-and-snapshot-backup.srt) |
+| 03 | [Verify Parquet Cold-Tier Archives & Single-Snapshot Backup](#03-archive-and-snapshot-backup) ([MP4](videos/03-archive-and-snapshot-backup.mp4)) | Track A | 27s | 612.3 KiB | [VTT](captions/03-archive-and-snapshot-backup.vtt) · [SRT](captions/03-archive-and-snapshot-backup.srt) |
 | 04 | [Configure OSCAR Service Retention & Custom Disposition Codes](#04-admin-oscar-service-and-custom-codes) ([MP4](videos/04-admin-oscar-service-and-custom-codes.mp4)) | Track B | 41.5s | 1040.3 KiB | [VTT](captions/04-admin-oscar-service-and-custom-codes.vtt) · [SRT](captions/04-admin-oscar-service-and-custom-codes.srt) |
 | 05 | [Sync Multi-Lane Spreadsheet Configuration (config.csv)](#05-admin-lane-spreadsheet-sync) ([MP4](videos/05-admin-lane-spreadsheet-sync.mp4)) | Track B | 30s | 682.8 KiB | [VTT](captions/05-admin-lane-spreadsheet-sync.vtt) · [SRT](captions/05-admin-lane-spreadsheet-sync.srt) |
 | 06 | [Configure a Lane System & Georeferenced Site Diagram](#06-admin-manual-lane-and-site-diagram) ([MP4](videos/06-admin-manual-lane-and-site-diagram.mp4)) | Track B | 41s | 1078.5 KiB | [VTT](captions/06-admin-manual-lane-and-site-diagram.vtt) · [SRT](captions/06-admin-manual-lane-and-site-diagram.srt) |
@@ -36,7 +36,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 15 | [Monitor RPM/Camera Status of Health & Georeferenced Site Map](#15-status-of-health-and-site-map) ([MP4](videos/15-status-of-health-and-site-map.mp4)) | Track C | 29.5s | 2176.5 KiB | [VTT](captions/15-status-of-health-and-site-map.vtt) · [SRT](captions/15-status-of-health-and-site-map.srt) |
 | 16 | [Analyze National View Statistics & Generate Multi-Format Reports](#16-national-statistics-and-reports) ([MP4](videos/16-national-statistics-and-reports.mp4)) | Track C | 34.5s | 900.9 KiB | [VTT](captions/16-national-statistics-and-reports.vtt) · [SRT](captions/16-national-statistics-and-reports.srt) |
 | 17 | [Configure Vehicle OCR, Compare Multi-Pass Transits & Adjudicate](#17-vehicle-ocr-and-adjudication) ([MP4](videos/17-vehicle-ocr-and-adjudication.mp4)) | Track C | 48.5s | 2912.5 KiB | [VTT](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT](captions/17-vehicle-ocr-and-adjudication.srt) |
-| 18 | [Use Flight Recorder, Help (?) & Redacted Support Bundles (UI & CLI)](#18-operator-help-and-support-bundle) ([MP4](videos/18-operator-help-and-support-bundle.mp4)) | Track C | 37.5s | 3237.7 KiB | [VTT](captions/18-operator-help-and-support-bundle.vtt) · [SRT](captions/18-operator-help-and-support-bundle.srt) |
+| 18 | [Use Flight Recorder, Help (?) & Redacted Support Bundles (UI & CLI)](#18-operator-help-and-support-bundle) ([MP4](videos/18-operator-help-and-support-bundle.mp4)) | Track C | 37.5s | 3462.5 KiB | [VTT](captions/18-operator-help-and-support-bundle.vtt) · [SRT](captions/18-operator-help-and-support-bundle.srt) |
 | 19 | [Manage Users, Bulk QR Invites, Offline Passkeys & Federation Tokens](#19-viewer-users-passkeys-and-access) ([MP4](videos/19-viewer-users-passkeys-and-access.mp4)) | Track C | 39.5s | 3056.4 KiB | [VTT](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT](captions/19-viewer-users-passkeys-and-access.srt) |
 | 20 | [Federate Multi-Site Nodes, Search Vehicles Across Portals & Generate Reports](#20-multi-node-federation-vehicle-search-and-report) ([MP4](videos/20-multi-node-federation-vehicle-search-and-report.mp4)) | Track C | 90s | 4423.5 KiB | [VTT](captions/20-multi-node-federation-vehicle-search-and-report.vtt) · [SRT](captions/20-multi-node-federation-vehicle-search-and-report.srt) |
 | 21 | [Onboard Authentik SSO Passkey Users & Revoke Access Across All Layers](#21-federated-sso-passkey-onboarding-and-revocation) ([MP4](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4)) | Track C | 60.5s | 2558.5 KiB | [VTT](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT](captions/21-federated-sso-passkey-onboarding-and-revocation.srt) |
@@ -48,14 +48,14 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 27 | [Connect Cargo NII (WCO UFF 2.0 & 3.0.0) SMB Shares & Inspect 16-Bit X-Rays](#27-cargo-uff-smb-and-xray-inspection) ([MP4](videos/27-cargo-uff-smb-and-xray-inspection.mp4)) | Track D | 55s | 3599.7 KiB | [VTT](captions/27-cargo-uff-smb-and-xray-inspection.vtt) · [SRT](captions/27-cargo-uff-smb-and-xray-inspection.srt) |
 | 28 | [Master OSCAR in the 22-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.5s | 4170 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
 | 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44s | 2607.8 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
-| 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 44s | 1329 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
+| 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 44s | 1328.8 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
 | 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 67s | 1764.6 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 | 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 | 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57.5s | 2216.5 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
-| 37 | [Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 50.5s | 3862.9 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
+| 37 | [Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 65s | 6104.6 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -88,12 +88,12 @@ Verify a pre-upgrade snapshot, copy only .env, secrets/, and tls/ into a newly e
 
 Inspect PARQUET_PRIMARY cold-tier generation status across all 25 persisted streams (with dailyFile in live-only journal mode), verify sealed Parquet SHA-256 parity receipts, and run a coordinated single-snapshot CURRENT backup and verification.
 
-- **Video:** [Watch `03-archive-and-snapshot-backup.mp4` (27s, 588.2 KiB)](videos/03-archive-and-snapshot-backup.mp4) · [WebVTT Captions](captions/03-archive-and-snapshot-backup.vtt) · [SRT Captions](captions/03-archive-and-snapshot-backup.srt)
+- **Video:** [Watch `03-archive-and-snapshot-backup.mp4` (27s, 612.3 KiB)](videos/03-archive-and-snapshot-backup.mp4) · [WebVTT Captions](captions/03-archive-and-snapshot-backup.vtt) · [SRT Captions](captions/03-archive-and-snapshot-backup.srt)
 
 1. Run `sudo bash oscar.sh archive status` (or `.\oscar.bat archive status`) to inspect `PARQUET_PRIMARY` staging windows, single-pass sealed generation counts, and parity receipts.
-2. Run `sudo bash oscar.sh archive verify` to validate manifest SHA-256 checksums and row-count parity across immutable Parquet files.
+2. Run `sudo bash oscar.sh archive verify` to validate manifest SHA-256 checksums and row-count parity across immutable Parquet files with parallel sharded workers.
 3. Ensure `single` backup mode is configured with a non-overlapping absolute backup directory (`--backup-mode single --backup-dir <path>`).
-4. Run `sudo bash oscar.sh backup` followed by `sudo bash oscar.sh backup-verify` to atomically rotate the single `CURRENT` snapshot matching PostgreSQL 19 `PG_VERSION`.
+4. Run `sudo bash oscar.sh backup` followed by `sudo bash oscar.sh backup-verify` to create a parallel `pigz`-accelerated `CURRENT` snapshot matching PostgreSQL 19 `PG_VERSION` and verify it in a single decompression pass.
 
 ## Track B — SensorHub Admin Configuration
 
@@ -266,9 +266,9 @@ Inspect per-lane Vehicle OCR configuration on an OCR-enabled lane in SensorHub A
 
 Open Help (?) to browse the localized Operator Quick Guide & Glossary, export the built-in 400-event browser Flight Recorder + rolling server logs into oscar-support-<UTC>.zip, run oscar.sh / oscar.bat support-bundle offline, and inspect summary.json and redaction-report.json.
 
-- **Video:** [Watch `18-operator-help-and-support-bundle.mp4` (37.5s, 3237.7 KiB)](videos/18-operator-help-and-support-bundle.mp4) · [WebVTT Captions](captions/18-operator-help-and-support-bundle.vtt) · [SRT Captions](captions/18-operator-help-and-support-bundle.srt)
+- **Video:** [Watch `18-operator-help-and-support-bundle.mp4` (37.5s, 3462.5 KiB)](videos/18-operator-help-and-support-bundle.mp4) · [WebVTT Captions](captions/18-operator-help-and-support-bundle.vtt) · [SRT Captions](captions/18-operator-help-and-support-bundle.srt)
 
-1. Click the **Help (`?`)** button in the OSCAR Viewer top navigation bar to open the localized **OSCAR 4.0.0 Operator Quick Guide & Glossary** (`en`, `es`, `fr`, `el`).
+1. Click the **Help (`?`)** button in the OSCAR Viewer top navigation bar to open the localized **OSCAR 4.1.3 Operator Quick Guide & Glossary** (`en`, `es`, `fr`, `el`).
 2. Open **Manual & Video Guides** and click **Export Support Bundle** to merge the 400-event browser Flight Recorder (`client/client-diagnostics.json`) with rolling server logs (`backend/oscar.log`) into `oscar-support-<UTC>.zip` (automatically falling back to `oscar-client-support-<UTC>.zip` if the server is offline).
 3. When containers are stopped or unreachable over HTTPS, run `sudo bash oscar.sh support-bundle` (Ubuntu 24.04 / 26.04 LTS) or `.\oscar.bat support-bundle` (Windows 11) on the host to capture `oscar-host-support-<UTC>.zip`.
 4. Inspect `summary.json`, `client/client-diagnostics.json`, and `redaction-report.json` side-by-side to review recent events and confirm automatic `[REDACTED]` credential scrubbing.
@@ -349,7 +349,7 @@ Configure per-lane ControlByWeb WebRelay-Quad HTTP/XML control in Status of Heal
 
 Open Users & Access -> System Update (/users?tab=update), keep production portals on Production (Stable — Latest) by default or opt into Development (Pre-release) on evaluation nodes, SHA-256-verify releases anonymously with zero GitHub account or token, confirm sibling-directory installation with automatic fail-safe rollback, and stage air-gapped .zip bundles on offline portals.
 
-- **Video:** [Watch `30-zero-login-github-system-update.mp4` (44s, 1329 KiB)](videos/30-zero-login-github-system-update.mp4) · [WebVTT Captions](captions/30-zero-login-github-system-update.vtt) · [SRT Captions](captions/30-zero-login-github-system-update.srt)
+- **Video:** [Watch `30-zero-login-github-system-update.mp4` (44s, 1328.8 KiB)](videos/30-zero-login-github-system-update.mp4) · [WebVTT Captions](captions/30-zero-login-github-system-update.vtt) · [SRT Captions](captions/30-zero-login-github-system-update.srt)
 
 1. Open **Users & Access -> System Update** (`/users?tab=update`) to verify `Zero GitHub Login Required`, `Host Update Agent: Active`, and the **Release Channel** toggle defaulting to **Production (Stable — Latest)**.
 2. Optionally toggle **Development (Pre-release — Opt-in)** on evaluation/staging nodes to discover pre-releases (`v4.0.0-dev.*`) alongside stable releases, or return to **Production (Stable — Latest)** at any time, then click **Check GitHub Releases**.
@@ -394,14 +394,14 @@ First-time operator quick start: open Help (?) on OSCAR, launch the isolated Han
 <a id="37-predictive-subsystem-health"></a>
 ### 37. Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry
 
-Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, export signed NMT Maintenance Handoff QR/JSON/CSV packages or import closed-loop service receipts, inspect the 14-day Fleet Health Matrix, and verify Host Hardware telemetry and Assessment Rules.
+Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, export signed NMT Maintenance Handoff QR/JSON/CSV packages or import closed-loop service receipts, inspect the 14-day Fleet Health Matrix, verify Host Hardware telemetry and all 20 built-in Assessment Rules, and review per-lane 10-year Seasonal & Year-over-Year Stability trends on /lane-view.
 
-- **Video:** [Watch `37-predictive-subsystem-health.mp4` (50.5s, 3862.9 KiB)](videos/37-predictive-subsystem-health.mp4) · [WebVTT Captions](captions/37-predictive-subsystem-health.vtt) · [SRT Captions](captions/37-predictive-subsystem-health.srt)
+- **Video:** [Watch `37-predictive-subsystem-health.mp4` (65s, 6104.6 KiB)](videos/37-predictive-subsystem-health.mp4) · [WebVTT Captions](captions/37-predictive-subsystem-health.vtt) · [SRT Captions](captions/37-predictive-subsystem-health.srt)
 
 1. Open **Status of Health (`/health`)** to inspect the summary posture strip, filter **Live Lanes** with clickable status pills, and jump from any lane's **Maintenance** badge straight to its active issues.
 2. In **Maintenance Issues (`?tab=issues`)**, switch **Group by** (`Flat`, `By Issue Type`, or `By Lane`), expand a plain-language issue row, check rows to bulk **Defer**, **Snooze**, or **Resolve**, or open **Maintenance Handoff (NMT)** to export a signed QR/JSON/CSV worklist or import a closed-loop service receipt.
-3. Open **Fleet Matrix (`?tab=fleet`)** to scan 14-day health across all 50 lanes and inspect per-lane gamma/neutron trends against the site peer median.
-4. Open **Host & Power (`?tab=infrastructure`)** to inspect read-only NVMe/thermal/NIC telemetry, **Historical Rollup Backfill** status, **Assessment Rules & Advisors**, and the zero-PII **Fleet Reliability Export** preview.
+3. Open **Fleet Matrix (`?tab=fleet`)** to scan 14-day health across all 50 lanes, then switch to **Host & Power (`?tab=infrastructure`)** to inspect read-only NVMe/thermal/NIC telemetry, **Historical Rollup Backfill**, and all **20 built-in Assessment Rules**.
+4. Open any lane's **Long-Term Health** panel on `/lane-view` to review **Seasonal & Year-over-Year Stability**—comparing quiet pre-dawn vs. midday solar-peak gamma baselines and Year-over-Year 1 Hz Fano noise stability across up to 10 years of closed monthly summaries.
 
 ## Track D — End-to-End Regression & Multi-OS Capacity Scaling
 
