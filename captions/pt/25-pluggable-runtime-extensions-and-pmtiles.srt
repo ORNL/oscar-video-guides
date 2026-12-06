@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:10,800
+Abra Extensões de Execução (/extensions), veja os padrões OCR,
+envie plate-rules.json regional e confirme CUSTOM OVERRIDE.
+
+2
+00:00:10,840 --> 00:00:24,133
+Vá para Mapas Offline (.pmtiles), nomeie a camada como
+Regional Port Corridor e envie o arquivo PMTiles v3.
+
+3
+00:00:24,173 --> 00:00:36,213
+Abra o Mapa (/map) e selecione Offline: Regional Port Corridor
+para ver estradas, hidrovias e todas as 50 faixas offline.
+
+4
+00:00:36,253 --> 00:00:47,445
+Volte a Extensões (/extensions) e clique em Reset to Shipped
+Default para restaurar SHIPPED DEFAULT ACTIVE.

@@ -1,0 +1,13 @@
+1
+00:00:00,040 --> 00:00:09,241
+Expanda Services no SensorHub Admin e selecione OSCAR Service.
+
+2
+00:00:09,281 --> 00:00:22,678
+Inspecione os padrões de Video Retention Config e
+Storage Pressure Retention Config.
+
+3
+00:00:22,718 --> 00:00:40,976
+Abra Custom Disposition Codes, adicione uma entrada
+personalizada e clique em Apply Changes e Save.

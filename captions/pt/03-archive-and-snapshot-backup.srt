@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:08,459
+Verifique o status de geração da camada fria
+PARQUET_PRIMARY e os recibos de paridade.
+
+2
+00:00:08,499 --> 00:00:16,912
+Valide os resumos SHA-256 e a paridade de linhas nas partições
+Parquet seladas usando trabalhadores em paralelo.
+
+3
+00:00:16,952 --> 00:00:26,560
+Crie um backup de snapshot único CURRENT acelerado por pigz
+e execute backup-verify em passagem única.

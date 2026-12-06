@@ -1,0 +1,31 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.801
+Revise a barra de Estado de Saúde, filtre Faixas Ativas por
+status e vá diretamente para Problemas de Manutenção.
+
+2
+00:00:13.461 --> 00:00:22.461
+Em Problemas de Manutenção, veja selos Pós-Manutenção e
+deltas antes/depois, ou aplique ações de Triagem em Lote.
+
+3
+00:00:23.182 --> 00:00:32.103
+Exporte pacotes assinados NMT de Manutenção em QR, JSON ou
+CSV e importe recibos de serviço offline em circuito fechado.
+
+4
+00:00:34.021 --> 00:00:45.041
+Abra a Matriz da Frota para examinar 14 dias de saúde das
+50 faixas e identificar detectores recorrentes ou desgastados.
+
+5
+00:00:46.741 --> 00:00:56.921
+Em Host, Energia e Regras, inspecione NVMe, temperatura e NIC,
+preenchimento histórico e todas as 20 Regras de Avaliação.
+
+6
+00:00:59.960 --> 00:01:10.140
+No painel Saúde de Longo Prazo da faixa, veja tendências de
+10 anos de linha de base gama e estabilidade Fano de 1 Hz.

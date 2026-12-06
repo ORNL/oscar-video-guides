@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.800
+No West Gate Portal, abra Usuários e Acesso -> Tokens de
+Federação e emita um token oscar_fed_ de escopo restrito.
+
+2
+00:00:09.840 --> 00:00:20.403
+No Central HQ Node, abra Servidores em modo Token (HTTPS 443),
+cole o token e conecte o West Gate Portal.
+
+3
+00:00:20.443 --> 00:00:55.563
+Pesquise o contêiner HAMU 131337-0 e clique em Compare Passes
+para comparar passagens, recortes OCR e curvas dos portais.
+
+4
+00:00:55.603 --> 00:01:29.333
+No Gerador de Relatórios, ative incluir passagens federadas
+e gere relatórios unificados JSON e PDF de Incidente Veicular.

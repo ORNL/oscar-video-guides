@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:08,442
+Проверьте поле EML Plugin Path и кнопку Upload
+в разделе Services -> OSCAR Service.
+
+2
+00:00:08,482 --> 00:00:16,942
+Откройте локализованную вкладку README и прокрутите до
+раздела авторазбора EML и Code 9999.
+
+3
+00:00:16,982 --> 00:00:26,399
+Перейдите в Sensors -> Lane01 -> Lane Options, чтобы
+проверить EML Configuration и Enable EML Analysis.

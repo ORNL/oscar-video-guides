@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:09,206
+Extraia o próximo arquivo de versão 4.0.0+ em um diretório
+irmão limpo sem sobrescrever arquivos antigos.
+
+2
+00:00:09,246 --> 00:00:19,678
+Copie apenas .env, secrets/ e tls/ da implantação 4.0.0+
+ativa para o diretório next/oscar-4.0.1/.
+
+3
+00:00:19,718 --> 00:00:30,373
+Execute sudo bash oscar.sh upgrade para aplicar o piso >= 4.0.0,
+validar o PGDATA versionado e recriar os contêineres.

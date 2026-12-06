@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:12,561
+ریپو ORNL/oscar-regression کلون کریں، npm ci اور
+install:browser چلائیں، پھر 246 ٹیسٹوں کے لیے check و test۔
+
+2
+00:00:12,601 --> 00:00:22,323
+فائل .env میں ہدف، ایمولیٹر، لین میپنگ اور DISPOSABLE-STORAGE
+ترتیب دیں؛ اپ گریڈ کے بعد rebind-active-release.sh چلائیں۔
+
+3
+00:00:22,363 --> 00:00:32,082
+سویٹ smoke، full، restore-drill یا ui-endurance چلائیں،
+یا مخصوص ماڈیولز کے لیے --scenario استعمال کریں۔
+
+4
+00:00:32,122 --> 00:00:41,851
+فولڈر results/<run-id>/ میں summary.md، CSV رپورٹس اور
+evidence/ اسکرین شاٹس جانچیں؛ کوڈ 0 کا مطلب صفر غلطی ہے۔

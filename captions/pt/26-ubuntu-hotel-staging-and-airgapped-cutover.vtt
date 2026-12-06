@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:11.522
+Fora do local: identifique portas Ethernet físicas pelo link
+e pré-configure a sub-rede estática sem derrubar o SSH.
+
+2
+00:00:11.562 --> 00:00:22.282
+Expanda a raiz LVM padrão de 100 GiB do Ubuntu 24.04 por
+todo o SSD NVMe e inicialize o OSCAR 3.11.8 totalmente offline.
+
+3
+00:00:22.322 --> 00:00:33.043
+No rack do portal: aplique o perfil Netplan estático pronto
+e varra enp2s0 para localizar RPMs e câmeras RTSP.

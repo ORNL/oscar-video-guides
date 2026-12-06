@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:21,532
+Selecione Lane01 no Painel para abrir Detalhes da Faixa
+(/lane-view) ao vivo e transmitir telemetria contínua.
+
+2
+00:00:21,572 --> 00:00:53,012
+Acompanhe o vídeo da câmera junto às curvas TOTALS e depois
+inspecione GAMMA DETECTORS e NEUTRON DETECTORS.
+
+3
+00:00:53,052 --> 00:01:01,413
+Analise a tabela de ocupação da faixa abaixo dos gráficos
+ao vivo para revisar os eventos recentes da faixa.

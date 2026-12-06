@@ -1,0 +1,15 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.241
+在 SensorHub Admin 中展开 Services 并选择 OSCAR Service。
+
+2
+00:00:09.281 --> 00:00:22.678
+查看 Video Retention Config 和 Storage Pressure
+Retention Config 的默认保留策略。
+
+3
+00:00:22.718 --> 00:00:40.976
+打开 Custom Disposition Codes，添加自定义处置条目，
+然后点击 Apply Changes 和 Save。

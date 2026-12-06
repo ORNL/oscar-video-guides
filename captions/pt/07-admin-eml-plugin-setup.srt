@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:08,442
+Inspecione EML Plugin Path e o controle Upload em
+Services -> OSCAR Service.
+
+2
+00:00:08,482 --> 00:00:16,942
+Abra a aba README traduzida e role até a seção de
+adjudicação automática EML e Code 9999.
+
+3
+00:00:16,982 --> 00:00:26,399
+Vá para Sensors -> Lane01 -> Lane Options para confirmar
+EML Configuration e Enable EML Analysis.

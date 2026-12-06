@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.920
+Verifique se a Visão Operacional east-gate restringe os
+blocos do Painel apenas às 10 faixas do Portão Leste.
+
+2
+00:00:09.960 --> 00:00:19.169
+Navegue até Estado de Saúde (/health?view=east-gate) e
+confirme o escopo da Visão Operacional para 10 faixas.
+
+3
+00:00:19.209 --> 00:00:28.369
+Confirme que a proteção fail-closed bloqueia o carregamento
+de faixas ao solicitar uma chave de visão não atribuída.

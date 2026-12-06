@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:12,561
+克隆 ORNL/oscar-regression，运行 npm ci 和
+npm run install:browser，再执行 check 与 test 验证 246 项单测。
+
+2
+00:00:12,601 --> 00:00:22,323
+在 .env 中配置目标、模拟器、通道映射和可丢弃存储确认，
+升级后使用 rebind-active-release.sh 重新绑定。
+
+3
+00:00:22,363 --> 00:00:32,082
+运行 smoke、full、restore-drill 或 ui-endurance，
+或通过 --scenario 定向执行回归套件中的单个模块。
+
+4
+00:00:32,122 --> 00:00:41,851
+检查 results/<run-id>/ 下的 summary.md、CSV 报告
+和 evidence/ 截图；退出码 0 表示零错误校验。

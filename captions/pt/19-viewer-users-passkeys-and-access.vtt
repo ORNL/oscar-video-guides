@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:08.442
+Revise o status de sessão persistente, Passkeys offline e a
+separação entre senha local e SSO Zero-Trust.
+
+2
+00:00:08.482 --> 00:00:17.782
+Abra Usuários e Perfis, clique em Bulk Enroll (CSV / Paste)
+e envie uma lista de operadores e visualizadores.
+
+3
+00:00:17.822 --> 00:00:26.182
+Inspecione o pacote gerado de Mensagens Iniciais e
+Códigos QR de Configuração em 1 Toque.
+
+4
+00:00:26.222 --> 00:00:39.005
+Emita um Token de Serviço de Federação restrito e abra
+Servidores (/servers?auth=bearer) no modo Token de Federação.

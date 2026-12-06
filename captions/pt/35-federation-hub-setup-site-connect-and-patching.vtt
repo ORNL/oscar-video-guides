@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:25.363
+Inicialize o Hub uma vez com oscar-hub.sh init e conecte
+cada local OSCAR executando remote-access enable.
+
+2
+00:00:26.164 --> 00:00:35.925
+Abra o Centro de Controle (https://hub.example.org/) para
+monitorar locais WireGuard, criar túneis e ver dados de SSO.
+
+3
+00:00:36.332 --> 00:00:48.782
+Em Usuários e Convites, clique em + Invite User / Tester para
+atribuir função e gerar o e-mail de Passkey + Vídeo #34.
+
+4
+00:00:48.977 --> 00:00:59.157
+Em Atualizações e Backups, verifique a saúde, aplique updates
+ORNL com proteção contra quebras e execute backups atômicos.
+
+5
+00:00:59.493 --> 00:01:10.093
+Em Usuários e Acesso (/users), abra o Console do Hub em
+1 clique ou valide os cabeçalhos SSO do Túnel Zero-Trust.

@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:13,013
+检查 Lane01 的 General（Extended Occupancy Threshold）、
+Fixed Location 和 Lane Options 选项卡。
+
+2
+00:00:13,053 --> 00:00:31,205
+打开 Services -> OSCAR Service -> Site Diagram Config，
+填写左下角和右上角地理边界坐标。
+
+3
+00:00:31,245 --> 00:00:40,405
+点击 Apply Changes 和 Save，发布带地理坐标的
+通道标记与站点地图边界。

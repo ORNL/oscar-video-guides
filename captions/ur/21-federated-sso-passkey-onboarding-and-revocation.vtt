@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:23.166
+ڈائریکٹری Authentik Directory -> Users میں ای میل کے ساتھ
+demo.operator بنائیں اور oscar-operators گروپ تفویض کریں۔
+
+2
+00:00:23.206 --> 00:00:47.487
+صارف کا Overview ٹیب کھولیں اور ایک بار قابلِ استعمال 1-ٹچ
+SSO Passkey لنک کے لیے Create recovery link کلک کریں۔
+
+3
+00:00:47.527 --> 00:00:59.965
+فوری Caddy Forward-Auth رسائی منسوخ کرنے کے لیے Authentik
+سے demo.operator حذف کریں اور /users پر صفائی کی تصدیق کریں۔

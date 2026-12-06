@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:11.481
+Abra a GUI do Autoinstall USB Creator, selecione um pendrive
+USB de 64 GiB e verifique os caminhos ISO e pacote offline.
+
+2
+00:00:11.521 --> 00:00:27.574
+Pré-configure a senha admin PBKDF2 e lanes.csv com auto-init
+no primeiro boot, digite ERASE-USB e gere o USB verificado.
+
+3
+00:00:27.739 --> 00:00:38.339
+Execute --list-drives no terminal para confirmar que discos
+NVMe internos e OSCAR_BACKUP seguem protegidos antes da CLI.
+
+4
+00:00:38.379 --> 00:01:06.451
+Execute a CLI com --oscar-admin-password-file, --lanes-file e
+--auto-init-oscar para provisionamento bare-metal Dual-LTS.

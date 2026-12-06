@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.380
+Clique em Export Alarm QR em Detalhes do Evento para gerar
+e baixar a imagem PNG do QR assinada com SHA-256.
+
+2
+00:00:09.420 --> 00:00:17.781
+Abra Transferência de Alarme (/alarm-transfer) e importe
+a imagem PNG do QR de alarme exportada.
+
+3
+00:00:17.821 --> 00:00:26.181
+Verifique o aviso de integridade SHA-256 e as curvas
+Gama/Nêutron reconstruídas totalmente offline.

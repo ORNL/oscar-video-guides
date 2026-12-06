@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:08,961
+Monitore a faixa compacta de Status das Faixas nas 50 faixas
+do portal e inspecione os Widgets do Painel.
+
+2
+00:00:09,001 --> 00:00:18,941
+Analise linhas vivas de ocupação e alarme na grade do Painel
+e abra Detalhes do Evento pelas ações da linha.
+
+3
+00:00:18,981 --> 00:00:28,985
+Revise as formas de onda de alarme Gama/Nêutron carregadas
+e os controles do Formulário de Adjudicação.

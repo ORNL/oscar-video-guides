@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:13.190
+Pesquise no Registro de Eventos por ID de Veículo normalizado
+e abra a Comparação de Passagens Múltiplas.
+
+2
+00:00:13.230 --> 00:00:29.271
+Expanda Coocorrência de Categorias de Alarme (UpSet) e filtre
+o Registro de Eventos por uma categoria principal populada.
+
+3
+00:00:29.311 --> 00:00:44.259
+Clique em ADVANCED FILTERS e ADD CONDITION para filtrar no
+servidor por faixa, data, ID do Veículo e adjudicação.
+
+4
+00:00:44.299 --> 00:00:55.763
+Digite um identificador em Event UUID e clique em FIND EVENT
+para abrir o registro exato em Detalhes do Evento.

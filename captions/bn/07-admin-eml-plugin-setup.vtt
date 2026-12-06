@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:08.442
+Services -> OSCAR Service-এ EML Plugin Path এবং
+Upload কন্ট্রোল পরীক্ষা করুন।
+
+2
+00:00:08.482 --> 00:00:16.942
+স্থানীয়কৃত README ট্যাব খুলুন এবং EML ও Code 9999
+স্বয়ংক্রিয় মূল্যায়ন অংশে স্ক্রল করুন।
+
+3
+00:00:16.982 --> 00:00:26.399
+EML Configuration এবং Enable EML Analysis নিশ্চিত করতে
+Sensors -> Lane01 -> Lane Options-এ যান।

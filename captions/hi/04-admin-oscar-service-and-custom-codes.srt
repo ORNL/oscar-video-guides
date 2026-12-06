@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:09,241
+SensorHub Admin में Services का विस्तार करें
+और OSCAR Service चुनें।
+
+2
+00:00:09,281 --> 00:00:22,678
+Video Retention Config और Storage Pressure
+Retention Config के डिफ़ॉल्ट मानों की समीक्षा करें।
+
+3
+00:00:22,718 --> 00:00:40,976
+Custom Disposition Codes खोलें, कस्टम प्रविष्टि जोड़ें,
+और Apply Changes तथा Save पर क्लिक करें।

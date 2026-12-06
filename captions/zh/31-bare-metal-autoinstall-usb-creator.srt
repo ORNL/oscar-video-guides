@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:11,481
+打开独立的 Autoinstall USB Creator 图形界面，选择
+64 GiB 可移动 U 盘，确认自动检测的 ISO 与离线包路径。
+
+2
+00:00:11,521 --> 00:00:27,574
+预置 PBKDF2 OSCAR 管理员密码、lanes.csv 及首次启动
+自动初始化，输入 ERASE-USB 并构建已校验的安装 U 盘。
+
+3
+00:00:27,739 --> 00:00:38,339
+在终端运行 --list-drives，确认内置 NVMe 系统盘与
+OSCAR_BACKUP 盘受保护，再启动 TUI 或 CLI。
+
+4
+00:00:38,379 --> 00:01:06,451
+使用 --oscar-admin-password-file、--lanes-file 和
+--auto-init-oscar 运行非交互式 CLI 实现双 LTS 裸机一键预装。

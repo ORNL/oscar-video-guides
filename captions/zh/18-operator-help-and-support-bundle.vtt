@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.800
+点击顶部栏的帮助（?），浏览控制台页面、
+报告与导出以及关键术语说明。
+
+2
+00:00:09.840 --> 00:00:19.141
+打开手册与视频指南，点击 Export Support Bundle
+下载已自动脱敏的客户端与服务端诊断包。
+
+3
+00:00:19.181 --> 00:00:28.481
+当容器停止或无法访问时，在宿主机上运行
+sudo bash oscar.sh support-bundle 或 oscar.bat support-bundle。
+
+4
+00:00:28.521 --> 00:00:36.921
+并排检查 summary.json、client/client-diagnostics.json 和
+redaction-report.json，验证凭据已自动替换为 [REDACTED]。

@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:09,780
+在 OSCAR Service 中找到 Spreadsheet Config Path
+以及 Upload 和 Download 控件。
+
+2
+00:00:09,820 --> 00:00:19,223
+点击 Apply Changes 和 Save，以同步电子表格中的
+通道配置和 OperationalViews。
+
+3
+00:00:19,263 --> 00:00:29,128
+展开 Sensors，确认导入的 Lane01 至 Lane50 模块
+均已注册并处于活动状态。

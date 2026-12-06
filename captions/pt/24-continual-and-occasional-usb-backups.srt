@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:11,241
+Abra Backups USB (/usb-backups) para inspecionar o SSD NVMe
+USB 3.x NTFS conectado, capacidade, WAL LSN e pacotes.
+
+2
+00:00:11,281 --> 00:00:21,561
+Clique em Sync Incremental Snapshot Now para backup delta
+com 0.0 s de parada e baixe backup-key.txt para custódia.
+
+3
+00:00:21,601 --> 00:00:32,273
+Configure Sincronização Contínua em Segundo Plano ou
+Sincronização Ocasional sob Demanda e salve.
+
+4
+00:00:32,313 --> 00:00:42,594
+Clique em Ejetar Unidade USB com Segurança e confirme o
+aviso verde SAFE TO UNPLUG antes de desconectar.

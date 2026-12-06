@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:23.166
+在 Authentik Directory -> Users 中创建带邮箱的
+demo.operator，并分配至 oscar-operators 组。
+
+2
+00:00:23.206 --> 00:00:47.487
+打开用户 Overview 选项卡，点击 Create recovery link
+生成一次性一键 SSO Passkey 注册链接。
+
+3
+00:00:47.527 --> 00:00:59.965
+在 Authentik 中删除 demo.operator 以立即吊销 Caddy
+前向认证零信任访问，随后在 /users 确认名单已清空。

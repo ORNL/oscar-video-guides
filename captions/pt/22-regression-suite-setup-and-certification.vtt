@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:12.561
+Clone ORNL/oscar-regression, execute npm ci e install:browser,
+depois npm run check e npm test para validar 246 testes.
+
+2
+00:00:12.601 --> 00:00:22.323
+Configure .env com alvo, emulador, mapeamento e confirmação
+DISPOSABLE-STORAGE; use rebind-active-release.sh após upgrades.
+
+3
+00:00:22.363 --> 00:00:32.082
+Execute smoke, full, restore-drill ou ui-endurance, ou passe
+--scenario para testar módulos individuais da suíte.
+
+4
+00:00:32.122 --> 00:00:41.851
+Inspecione summary.md, CSVs e capturas evidence/ em
+results/<run-id>/; o código 0 exige zero falhas.

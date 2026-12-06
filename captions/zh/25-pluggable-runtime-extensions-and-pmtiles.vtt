@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:10.800
+打开运行时扩展（/extensions），检查内置 OCR 默认包，
+上传 Unicode 区域 plate-rules.json 覆盖并验证 CUSTOM OVERRIDE。
+
+2
+00:00:10.840 --> 00:00:24.133
+切换到离线地图（.pmtiles），将图层命名为
+Regional Port Corridor，并上传 PMTiles v3 区域归档。
+
+3
+00:00:24.173 --> 00:00:36.213
+打开地图（/map）并选择 Offline: Regional Port Corridor，
+离线渲染区域道路、水系及全部 50 个通道标记。
+
+4
+00:00:36.253 --> 00:00:47.445
+返回运行时扩展（/extensions），点击 Reset to Shipped Default
+以恢复 SHIPPED DEFAULT ACTIVE 状态。
