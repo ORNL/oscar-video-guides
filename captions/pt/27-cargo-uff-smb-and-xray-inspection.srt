@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:19,589
+Ative Cargo NII (WCO UFF) em Extensões (/extensions),
+teste o compartilhamento SMBv3 e indexe 160 pacotes .uff.
+
+2
+00:00:19,629 --> 00:00:31,233
+Abra Detalhes do Evento (/event-details), acesse Browse Cargo
+UFF e confirme a correspondência difusa ISO 6346 em EGHU3972694.
+
+3
+00:00:31,273 --> 00:00:43,821
+Inspecione um pacote UFF 3.0.0 High-Z suspeito com Janela/Nível
+de 16 bits, cor HEMD Z_eff e curva RPM sincronizada.
+
+4
+00:00:43,861 --> 00:00:54,421
+Clique em Link to Adjudication para vincular .uffref.json no
+NAS sem download, o PDF do manifesto e o espectro N42.

@@ -1,0 +1,24 @@
+1
+00:00:00,040 --> 00:00:09,800
+Abra Extensões de Execução e escolha Manutenção Preditiva
+para inspecionar as 20 regras no Editor Visual de Regras.
+
+2
+00:00:09,840 --> 00:00:21,501
+Pesquise regras, alterne chaves ou ajuste limites numéricos
+com validação ao vivo antes de salvar o pacote delta.
+
+3
+00:00:24,158 --> 00:00:35,178
+Em Estado de Saúde -> Host, Energia e Regras, confirme o
+Console Zero-SSH Conectado sem acesso a docker.sock.
+
+4
+00:00:36,681 --> 00:00:45,182
+Expanda operações permitidas — testes de UPS, validação de
+arquivos e retenções legais — diretamente pelo navegador.
+
+5
+00:00:46,667 --> 00:00:56,427
+Inspecione Tarefas Recentes do Host para auditar execuções
+de host-check, arquivo e telemetria com autor e resumo.

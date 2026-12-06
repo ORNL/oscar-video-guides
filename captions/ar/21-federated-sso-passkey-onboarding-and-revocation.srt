@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:23,166
+في Authentik Directory -> Users أنشئ المستخدم demo.operator
+مع بريد إلكتروني وألحقه بمجموعة oscar-operators.
+
+2
+00:00:23,206 --> 00:00:47,487
+افتح تبويب Overview للمستخدم وانقر Create recovery link
+لإنشاء رابط تسجيل SSO Passkey أحادي الاستخدام.
+
+3
+00:00:47,527 --> 00:00:59,965
+احذف demo.operator في Authentik لإلغاء وصول Caddy
+عديم الثقة فوراً، ثم تحقق من نظافة القائمة في /users.

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:10.800
+افتح إضافات التشغيل (/extensions) لفحص إعدادات OCR
+ورفع ملف plate-rules.json إقليمي وتأكيد CUSTOM OVERRIDE.
+
+2
+00:00:10.840 --> 00:00:24.133
+انتقل إلى الخرائط دون اتصال (.pmtiles) وسمّ الطبقة
+Regional Port Corridor ثم ارفع أرشيف PMTiles v3.
+
+3
+00:00:24.173 --> 00:00:36.213
+افتح الخريطة (/map) واختر Offline: Regional Port Corridor
+لعرض الطرق والممرات المائية وعلامات الـ 50 مساراً دون اتصال.
+
+4
+00:00:36.253 --> 00:00:47.445
+عُد إلى إضافات التشغيل (/extensions) وانقر Reset to Shipped
+Default لاستعادة الحالة SHIPPED DEFAULT ACTIVE.

@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:09,382
+Selecione uma faixa com OCR (Lane45–Lane50) no SensorHub
+Admin e abra Vehicle OCR para confirmar Enable Vehicle OCR.
+
+2
+00:00:09,422 --> 00:00:19,983
+Abra Detalhes do Evento no OSCAR Viewer para ver sugestões
+OCR ISO 6346, preenchimento automático e Histórico de Passagens.
+
+3
+00:00:20,023 --> 00:00:31,946
+Clique em COMPARE PASSES e LOAD RADIATION TRACES para
+comparar passagens, recortes OCR e curvas sobrepostas.
+
+4
+00:00:31,986 --> 00:00:47,634
+Selecione o código de Adjudicação e o status de Inspeção
+Secundária, depois confirme o envio somente anexação.

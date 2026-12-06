@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:21.405
+Configure o UPS do host com oscar.sh ups configure, verifique
+o status e valide o teste de desligamento com CHECKPOINT.
+
+2
+00:00:22.965 --> 00:00:33.986
+Em Estado de Saúde -> Host e Energia, confirme o status UPS
+somente leitura, carga, autonomia e política de desligamento.
+
+3
+00:00:35.681 --> 00:00:45.440
+Em queda de energia (ON_BATTERY), o OSCAR exibe uma barra
+global compacta de alerta e métricas vivas de descarga.
+
+4
+00:00:47.125 --> 00:00:56.884
+No nível crítico de bateria, o OSCAR exibe alerta vermelho
+antes de drenar contêineres e salvar CHECKPOINT no PostgreSQL.

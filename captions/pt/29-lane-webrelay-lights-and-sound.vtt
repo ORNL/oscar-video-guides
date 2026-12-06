@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.380
+Em Estado de Saúde (/health), destaque Luzes e Som na Lane01
+e abra o diálogo de controle WebRelay-Quad.
+
+2
+00:00:09.420 --> 00:00:19.923
+Teste a conectividade HTTP/XML ControlByWeb (198.51.100.21),
+ative AUTO EML e salve para armar as bobinas R1 e R2.
+
+3
+00:00:19.963 --> 00:00:31.783
+Dispare pulsos temporizados em Gama Vermelho+Sirene (R3=ACTIVE)
+e Nêutron Azul (R4=ACTIVE), depois clique em Silenciar.
+
+4
+00:00:31.823 --> 00:00:43.223
+Confirme WebRelay (AUTO) · Online em Estado de Saúde e abra
+o Tour Guiado para revisão segura e detalhes de :8444.

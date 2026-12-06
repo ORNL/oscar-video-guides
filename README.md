@@ -1,6 +1,6 @@
 # OSCAR How-To Video Guides
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.2.0 (Ramen)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.2.0 (Ramen)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -10,10 +10,28 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`320` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) [`captions/`](captions/) `.vtt` & `.srt` (`880` subtitle files) |
 
-- **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions.
+- **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions across all 11 languages (use the header **Caption Language** selector, `?lang=<code>`, or the native video CC menu).
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
+
+## Supported Caption Languages (11)
+
+All 40 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks covering all 6 official UN languages and the Top 10 world languages by speakers. Browsers render every `<track>` natively with full Unicode, CJK, Indic, Cyrillic, and right-to-left (`RTL`) shaping without re-encoding or duplicating `.mp4` video streams.
+
+| Code | Language | Direction | Caption Directory | Files |
+| --- | --- | --- | --- | --- |
+| `en` | English | LTR | [`captions/`](captions/) | 40 `.vtt` + 40 `.srt` |
+| `es` | Español | LTR | [`captions/es/`](captions/es/) | 40 `.vtt` + 40 `.srt` |
+| `fr` | Français | LTR | [`captions/fr/`](captions/fr/) | 40 `.vtt` + 40 `.srt` |
+| `el` | Ελληνικά | LTR | [`captions/el/`](captions/el/) | 40 `.vtt` + 40 `.srt` |
+| `zh` | 中文 (Simplified Chinese) | LTR | [`captions/zh/`](captions/zh/) | 40 `.vtt` + 40 `.srt` |
+| `hi` | हिन्दी (Hindi) | LTR | [`captions/hi/`](captions/hi/) | 40 `.vtt` + 40 `.srt` |
+| `ar` | العربية (Arabic) | RTL | [`captions/ar/`](captions/ar/) | 40 `.vtt` + 40 `.srt` |
+| `bn` | বাংলা (Bengali) | LTR | [`captions/bn/`](captions/bn/) | 40 `.vtt` + 40 `.srt` |
+| `pt` | Português (Portuguese) | LTR | [`captions/pt/`](captions/pt/) | 40 `.vtt` + 40 `.srt` |
+| `ru` | Русский (Russian) | LTR | [`captions/ru/`](captions/ru/) | 40 `.vtt` + 40 `.srt` |
+| `ur` | اردو (Urdu) | RTL | [`captions/ur/`](captions/ur/) | 40 `.vtt` + 40 `.srt` |
 
 ## Module Index
 

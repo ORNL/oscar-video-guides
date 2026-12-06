@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:09,780
+Localize Spreadsheet Config Path e os botões Upload e
+Download dentro de OSCAR Service.
+
+2
+00:00:09,820 --> 00:00:19,223
+Clique em Apply Changes e Save para sincronizar as faixas
+da planilha e as definições de OperationalViews.
+
+3
+00:00:19,263 --> 00:00:29,128
+Expanda Sensors para confirmar que os módulos importados
+de Lane01 a Lane50 estão registrados e ativos.

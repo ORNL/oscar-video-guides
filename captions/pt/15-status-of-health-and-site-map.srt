@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:08,539
+Inspecione os selos Online de RPM/câmera e o status
+Extended occupancy: Clear na Lane01 em Estado de Saúde.
+
+2
+00:00:08,579 --> 00:00:18,298
+Acesse o Mapa do Local (/map) e verifique os blocos do mapa
+e todos os 50 marcadores georreferenciados das faixas.
+
+3
+00:00:18,338 --> 00:00:28,749
+Clique em um marcador de faixa para abrir o pop-up ao vivo
+e inspecione as camadas e controles de zoom do mapa.

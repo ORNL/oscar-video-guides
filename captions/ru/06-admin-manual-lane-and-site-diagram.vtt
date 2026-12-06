@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:13.013
+Проверьте вкладки General (Extended Occupancy Threshold),
+Fixed Location и Lane Options для полосы Lane01.
+
+2
+00:00:13.053 --> 00:00:31.205
+Откройте Services -> OSCAR Service -> Site Diagram Config
+и заполните координаты нижней левой и верхней правой границ.
+
+3
+00:00:31.245 --> 00:00:40.405
+Нажмите Apply Changes и Save для публикации геомаркеров
+полос и границ схемы объекта.

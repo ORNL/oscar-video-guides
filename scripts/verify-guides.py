@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate NVENC H.264 workflow video guides, 4-language (en, es, fr, el) captions, HTML5 tracks, and hygiene invariants."""
+"""Validate NVENC H.264 workflow video guides, 11-language (en, es, fr, el, zh, hi, ar, bn, pt, ru, ur) captions, HTML5 tracks, and hygiene invariants."""
 
 from __future__ import annotations
 
@@ -14,12 +14,30 @@ LOCALIZED_LANGS: tuple[tuple[str, str], ...] = (
     ("es", "Español"),
     ("fr", "Français"),
     ("el", "Ελληνικά"),
+    ("zh", "中文"),
+    ("hi", "हिन्दी"),
+    ("ar", "العربية"),
+    ("bn", "বাংলা"),
+    ("pt", "Português"),
+    ("ru", "Русский"),
+    ("ur", "اردو"),
 )
+
+REQUIRED_SCRIPT_PATTERNS: dict[str, re.Pattern[str]] = {
+    "el": re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]"),
+    "zh": re.compile(r"[\u4e00-\u9fff]"),
+    "hi": re.compile(r"[\u0900-\u097f]"),
+    "ar": re.compile(r"[\u0600-\u06ff]"),
+    "bn": re.compile(r"[\u0980-\u09ff]"),
+    "ru": re.compile(r"[\u0400-\u04ff]"),
+    "ur": re.compile(r"[\u0600-\u06ff]"),
+}
 
 FORBIDDEN_PATTERNS: tuple[re.Pattern[str], ...] = (
     re.compile(r"\b192\.168\.\d{1,3}\.\d{1,3}\b"),
     re.compile(r"\b10\.\d{1,3}\.\d{1,3}\.\d{1,3}\b"),
     re.compile(r"\b172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}\b"),
+    re.compile(r"\.ts\.net\b", re.IGNORECASE),
     re.compile(r"\braven\b", re.IGNORECASE),
     re.compile(r"\bharrisnt\.com\b", re.IGNORECASE),
     re.compile(r"\bnimo(?:-MME3L)?\b", re.IGNORECASE),
@@ -229,6 +247,11 @@ def verify_captions_for_stem(stem: str, captions_dir: Path) -> list[str]:
                 errors.append(
                     f"captions/{lang_code}/{stem}: cue #{idx} is untranslated (identical to English)"
                 )
+            script_re = REQUIRED_SCRIPT_PATTERNS.get(lang_code)
+            if script_re is not None and not script_re.search(lv_flat):
+                errors.append(
+                    f"captions/{lang_code}/{stem}: cue #{idx} missing expected {lang_code} script characters"
+                )
             for ln in lv_lines:
                 if len(ln) > 95:
                     errors.append(
@@ -392,9 +415,11 @@ def main() -> int:
             print(f"FAIL: {err}", file=sys.stderr)
         return 1
 
+    total_langs = 1 + len(LOCALIZED_LANGS)
+    lang_list = ", ".join(["en", *(code for code, _ in LOCALIZED_LANGS)])
     print(
-        f"PASS: Verified {len(mp4_files)} NVENC H.264 MP4 guide(s) + 4-language (en, es, fr, el) "
-        f"WebVTT/SRT captions ({len(mp4_files) * 8} subtitle files), total video size "
+        f"PASS: Verified {len(mp4_files)} NVENC H.264 MP4 guide(s) + {total_langs}-language ({lang_list}) "
+        f"WebVTT/SRT captions ({len(mp4_files) * total_langs * 2} subtitle files), total video size "
         f"{total_bytes / (1024 * 1024):.2f} MiB."
     )
     return 0

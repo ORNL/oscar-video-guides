@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:08.442
+在 Services -> OSCAR Service 中查看
+EML Plugin Path 和 Upload 控件。
+
+2
+00:00:08.482 --> 00:00:16.942
+打开本地化 README 选项卡，滚动到 EML 与
+Code 9999 自动研判说明章节。
+
+3
+00:00:16.982 --> 00:00:26.399
+切换到 Sensors -> Lane01 -> Lane Options，
+确认 EML Configuration 和 Enable EML Analysis。

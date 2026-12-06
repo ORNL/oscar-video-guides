@@ -1,0 +1,14 @@
+1
+00:00:00,040 --> 00:00:23,166
+No Authentik Directory -> Users, crie demo.operator com
+endereço de e-mail e atribua ao grupo oscar-operators.
+
+2
+00:00:23,206 --> 00:00:47,487
+Abra a aba Overview do usuário e clique em Create recovery
+link para gerar um URL único de cadastro SSO Passkey.
+
+3
+00:00:47,527 --> 00:00:59,965
+Exclua demo.operator no Authentik para revogar o acesso
+Caddy Forward-Auth na hora e confirme /users limpo no OSCAR.

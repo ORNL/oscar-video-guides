@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.241
+Раскройте раздел Services в SensorHub Admin
+и выберите OSCAR Service.
+
+2
+00:00:09.281 --> 00:00:22.678
+Проверьте параметры по умолчанию в Video Retention Config
+и Storage Pressure Retention Config.
+
+3
+00:00:22.718 --> 00:00:40.976
+Откройте Custom Disposition Codes, добавьте пользовательский
+код решения и нажмите Apply Changes и Save.

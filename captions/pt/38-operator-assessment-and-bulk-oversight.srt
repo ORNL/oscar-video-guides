@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:10,640
+Abra Supervisão de Operadores na Visão Nacional e escolha o
+período para auditar latência, lotes e travas de Nêutron.
+
+2
+00:00:11,100 --> 00:00:20,861
+Ordene e filtre o Painel por Operador para inspecionar contas
+ativas, históricas e EML, tempo de análise e alertas.
+
+3
+00:00:21,383 --> 00:00:30,723
+Revise Lotes Recentes e Rajadas Rápidas buscando selos de
+confirmação de Nêutron e contexto de falhas ou clima.
+
+4
+00:00:33,706 --> 00:00:43,466
+Use Exportar Relatório para gerar pacotes de Avaliação de
+Operadores em PDF, CSV, JSON ou Excel com prévia embutida.

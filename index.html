@@ -82,12 +82,59 @@
     .links { display: flex; gap: 16px; font-size: 13px; }
     .links a { color: var(--accent); text-decoration: none; }
     .links a:hover { text-decoration: underline; }
+    .caption-bar {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .caption-bar label {
+      font-weight: 600;
+      color: var(--text);
+    }
+    .caption-bar select {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid #374151;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font: inherit;
+      cursor: pointer;
+    }
+    .caption-bar select:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    video::cue {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    }
   </style>
 </head>
 <body>
   <header>
     <h1>OSCAR 4.2.0 (Ramen) How-To Video Guides</h1>
-    <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 4-language (English, Español, Français, Ελληνικά) closed captions and sequential step references.</p>
+    <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 11-language (English, Español, Français, Ελληνικά, 中文, हिन्दी, العربية, বাংলা, Português, Русский, اردو) closed captions and sequential step references.</p>
+    <div class="caption-bar">
+      <label for="caption-lang-select">Caption Language:</label>
+      <select id="caption-lang-select" aria-label="Default caption language for all videos">
+        <option value="en" selected>English (en)</option>
+        <option value="es">Español (es)</option>
+        <option value="fr">Français (fr)</option>
+        <option value="el">Ελληνικά (el)</option>
+        <option value="zh">中文 (zh)</option>
+        <option value="hi">हिन्दी (hi)</option>
+        <option value="ar">العربية (ar · RTL)</option>
+        <option value="bn">বাংলা (bn)</option>
+        <option value="pt">Português (pt)</option>
+        <option value="ru">Русский (ru)</option>
+        <option value="ur">اردو (ur · RTL)</option>
+        <option value="off">Off</option>
+      </select>
+      <span id="caption-bar-hint">All 11 caption tracks are also selectable directly inside each video player's CC menu.</span>
+    </div>
   </header>
   <main>
       <article class="card" id="01-deployment-init-and-credentials" data-track="Track A — CLI Deployment, Upgrades &amp; Storage Lifecycle">
@@ -105,6 +152,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/01-deployment-init-and-credentials.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/01-deployment-init-and-credentials.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/01-deployment-init-and-credentials.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/01-deployment-init-and-credentials.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/01-deployment-init-and-credentials.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/01-deployment-init-and-credentials.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/01-deployment-init-and-credentials.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/01-deployment-init-and-credentials.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/01-deployment-init-and-credentials.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/01-deployment-init-and-credentials.vtt">
         </video>
         <ol class="steps">
             <li>Extract <code>oscar-4.0.0.zip</code> into a clean release directory on Ubuntu Server 24.04 / 26.04 LTS or Windows 11 and change into <code>oscar-4.0.0/</code>.</li>
@@ -134,6 +188,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/02-clean-directory-upgrade.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/02-clean-directory-upgrade.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/02-clean-directory-upgrade.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/02-clean-directory-upgrade.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/02-clean-directory-upgrade.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/02-clean-directory-upgrade.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/02-clean-directory-upgrade.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/02-clean-directory-upgrade.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/02-clean-directory-upgrade.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/02-clean-directory-upgrade.vtt">
         </video>
         <ol class="steps">
             <li>When <code>single</code> backup mode is enabled, run <code>sudo bash oscar.sh backup</code> and <code>sudo bash oscar.sh backup-verify</code> from the active release directory before upgrading.</li>
@@ -163,6 +224,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/03-archive-and-snapshot-backup.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/03-archive-and-snapshot-backup.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/03-archive-and-snapshot-backup.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/03-archive-and-snapshot-backup.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/03-archive-and-snapshot-backup.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/03-archive-and-snapshot-backup.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/03-archive-and-snapshot-backup.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/03-archive-and-snapshot-backup.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/03-archive-and-snapshot-backup.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/03-archive-and-snapshot-backup.vtt">
         </video>
         <ol class="steps">
             <li>Run <code>sudo bash oscar.sh archive status</code> (or <code>.\oscar.bat archive status</code>) to inspect <code>PARQUET_PRIMARY</code> staging windows, single-pass sealed generation counts, and parity receipts.</li>
@@ -192,6 +260,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/04-admin-oscar-service-and-custom-codes.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/04-admin-oscar-service-and-custom-codes.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/04-admin-oscar-service-and-custom-codes.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/04-admin-oscar-service-and-custom-codes.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/04-admin-oscar-service-and-custom-codes.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/04-admin-oscar-service-and-custom-codes.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/04-admin-oscar-service-and-custom-codes.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/04-admin-oscar-service-and-custom-codes.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/04-admin-oscar-service-and-custom-codes.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/04-admin-oscar-service-and-custom-codes.vtt">
         </video>
         <ol class="steps">
             <li>Open <code>https://oscar.local/sensorhub/admin</code>, expand <strong>Services</strong>, and select <strong>OSCAR Service</strong>.</li>
@@ -221,6 +296,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/05-admin-lane-spreadsheet-sync.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/05-admin-lane-spreadsheet-sync.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/05-admin-lane-spreadsheet-sync.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/05-admin-lane-spreadsheet-sync.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/05-admin-lane-spreadsheet-sync.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/05-admin-lane-spreadsheet-sync.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/05-admin-lane-spreadsheet-sync.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/05-admin-lane-spreadsheet-sync.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/05-admin-lane-spreadsheet-sync.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/05-admin-lane-spreadsheet-sync.vtt">
         </video>
         <ol class="steps">
             <li>Navigate to <strong>Services -&gt; OSCAR Service</strong> in SensorHub Admin (<code>https://oscar.local/sensorhub/admin</code>).</li>
@@ -250,6 +332,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/06-admin-manual-lane-and-site-diagram.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/06-admin-manual-lane-and-site-diagram.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/06-admin-manual-lane-and-site-diagram.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/06-admin-manual-lane-and-site-diagram.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/06-admin-manual-lane-and-site-diagram.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/06-admin-manual-lane-and-site-diagram.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/06-admin-manual-lane-and-site-diagram.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/06-admin-manual-lane-and-site-diagram.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/06-admin-manual-lane-and-site-diagram.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/06-admin-manual-lane-and-site-diagram.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Sensors</strong> in SensorHub Admin and select <strong>Lane01</strong>.</li>
@@ -279,6 +368,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/07-admin-eml-plugin-setup.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/07-admin-eml-plugin-setup.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/07-admin-eml-plugin-setup.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/07-admin-eml-plugin-setup.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/07-admin-eml-plugin-setup.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/07-admin-eml-plugin-setup.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/07-admin-eml-plugin-setup.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/07-admin-eml-plugin-setup.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/07-admin-eml-plugin-setup.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/07-admin-eml-plugin-setup.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Services -&gt; OSCAR Service</strong> in SensorHub Admin (<code>https://oscar.local/sensorhub/admin</code>).</li>
@@ -308,6 +404,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/08-viewer-signin-language-and-nodes.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/08-viewer-signin-language-and-nodes.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/08-viewer-signin-language-and-nodes.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/08-viewer-signin-language-and-nodes.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/08-viewer-signin-language-and-nodes.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/08-viewer-signin-language-and-nodes.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/08-viewer-signin-language-and-nodes.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/08-viewer-signin-language-and-nodes.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/08-viewer-signin-language-and-nodes.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/08-viewer-signin-language-and-nodes.vtt">
         </video>
         <ol class="steps">
             <li>Open <code>https://oscar.local</code>, enter the operator <strong>Username</strong> and <strong>Password</strong> (with <strong>Keep me signed in until I log out</strong> enabled, or click <strong>Sign in with a passkey</strong>), and click <strong>Sign in</strong>.</li>
@@ -336,6 +439,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/09-dashboard-monitoring-and-quick-adjudication.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/09-dashboard-monitoring-and-quick-adjudication.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/09-dashboard-monitoring-and-quick-adjudication.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/09-dashboard-monitoring-and-quick-adjudication.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/09-dashboard-monitoring-and-quick-adjudication.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/09-dashboard-monitoring-and-quick-adjudication.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/09-dashboard-monitoring-and-quick-adjudication.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/09-dashboard-monitoring-and-quick-adjudication.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/09-dashboard-monitoring-and-quick-adjudication.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/09-dashboard-monitoring-and-quick-adjudication.vtt">
         </video>
         <ol class="steps">
             <li>Open the OSCAR <strong>Dashboard</strong> (<code>/</code>) to monitor the collapsed <strong>Lane Status</strong> exception strip (expandable on demand for all 50 portal tiles) and use <strong>Dashboard Widgets</strong> to toggle <strong>Lane Status</strong>, <strong>Unadjudicated Alarms</strong>, or <strong>Map / Preview</strong>.</li>
@@ -364,6 +474,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/10-operational-views-scoping.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/10-operational-views-scoping.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/10-operational-views-scoping.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/10-operational-views-scoping.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/10-operational-views-scoping.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/10-operational-views-scoping.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/10-operational-views-scoping.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/10-operational-views-scoping.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/10-operational-views-scoping.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/10-operational-views-scoping.vtt">
         </video>
         <ol class="steps">
             <li>Open a workstation-scoped URL such as <code>https://oscar.local/?view=east-gate</code> and confirm the <strong><code>east-gate (10)</code></strong> scoped view indicator restricts visible lanes.</li>
@@ -392,6 +509,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/11-live-lane-video-and-charts.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/11-live-lane-video-and-charts.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/11-live-lane-video-and-charts.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/11-live-lane-video-and-charts.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/11-live-lane-video-and-charts.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/11-live-lane-video-and-charts.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/11-live-lane-video-and-charts.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/11-live-lane-video-and-charts.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/11-live-lane-video-and-charts.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/11-live-lane-video-and-charts.vtt">
         </video>
         <ol class="steps">
             <li>Click <strong>Lane01</strong> under <strong>Lane Status</strong> on the Dashboard (<code>/</code>) to open <strong>Lane Details</strong> (<code>/lane-view</code>) and let live camera video and 5 Hz count-rate streams populate.</li>
@@ -420,6 +544,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/12-event-log-filtering-and-adjudication-codes.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/12-event-log-filtering-and-adjudication-codes.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/12-event-log-filtering-and-adjudication-codes.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/12-event-log-filtering-and-adjudication-codes.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/12-event-log-filtering-and-adjudication-codes.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/12-event-log-filtering-and-adjudication-codes.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/12-event-log-filtering-and-adjudication-codes.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/12-event-log-filtering-and-adjudication-codes.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/12-event-log-filtering-and-adjudication-codes.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/12-event-log-filtering-and-adjudication-codes.vtt">
         </video>
         <ol class="steps">
             <li>Navigate to <strong>Event Log</strong> (<code>/event-log</code>), enter a container or plate identifier in the <strong>Vehicle / Container ID</strong> search bar (ignoring case, spaces, and hyphens), click <strong>SEARCH VEHICLE</strong>, and click <strong>COMPARE PASSES (<code>N</code>)</strong> to inspect correlated transits.</li>
@@ -449,6 +580,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/13-event-details-adjudication-and-daily-file.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/13-event-details-adjudication-and-daily-file.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/13-event-details-adjudication-and-daily-file.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/13-event-details-adjudication-and-daily-file.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/13-event-details-adjudication-and-daily-file.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/13-event-details-adjudication-and-daily-file.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/13-event-details-adjudication-and-daily-file.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/13-event-details-adjudication-and-daily-file.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/13-event-details-adjudication-and-daily-file.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/13-event-details-adjudication-and-daily-file.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Event Details</strong> (<code>/event-details?eventId=&lt;id&gt;</code>), verify the <strong>Event UUID</strong> header bar, and step through the five retained camera JPEG thumbnails (<code>First</code>, <code>Middle</code>, <code>Last</code>) under <strong>Retained camera evidence</strong>.</li>
@@ -478,6 +616,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/14-airgapped-alarm-qr-transfer.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/14-airgapped-alarm-qr-transfer.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/14-airgapped-alarm-qr-transfer.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/14-airgapped-alarm-qr-transfer.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/14-airgapped-alarm-qr-transfer.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/14-airgapped-alarm-qr-transfer.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/14-airgapped-alarm-qr-transfer.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/14-airgapped-alarm-qr-transfer.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/14-airgapped-alarm-qr-transfer.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/14-airgapped-alarm-qr-transfer.vtt">
         </video>
         <ol class="steps">
             <li>On <strong>Event Details</strong>, click <strong>Export Alarm QR</strong> to generate the <code>OSCAR-ALARM:1:</code> signed transfer payload and QR symbol.</li>
@@ -507,6 +652,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/15-status-of-health-and-site-map.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/15-status-of-health-and-site-map.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/15-status-of-health-and-site-map.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/15-status-of-health-and-site-map.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/15-status-of-health-and-site-map.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/15-status-of-health-and-site-map.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/15-status-of-health-and-site-map.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/15-status-of-health-and-site-map.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/15-status-of-health-and-site-map.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/15-status-of-health-and-site-map.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Status of Health</strong> (<code>/health</code>) from the navigation drawer to inspect real-time <code>Online</code> RPM/camera pills and detector or tamper fault badges across every lane.</li>
@@ -535,6 +687,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/16-national-statistics-and-reports.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/16-national-statistics-and-reports.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/16-national-statistics-and-reports.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/16-national-statistics-and-reports.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/16-national-statistics-and-reports.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/16-national-statistics-and-reports.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/16-national-statistics-and-reports.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/16-national-statistics-and-reports.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/16-national-statistics-and-reports.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/16-national-statistics-and-reports.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>National View</strong> (<code>/national-view</code>) to inspect aggregated occupancy totals, gamma/neutron alarm counts, and multi-lane trends.</li>
@@ -563,6 +722,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/17-vehicle-ocr-and-adjudication.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/17-vehicle-ocr-and-adjudication.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/17-vehicle-ocr-and-adjudication.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/17-vehicle-ocr-and-adjudication.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/17-vehicle-ocr-and-adjudication.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/17-vehicle-ocr-and-adjudication.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/17-vehicle-ocr-and-adjudication.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/17-vehicle-ocr-and-adjudication.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/17-vehicle-ocr-and-adjudication.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/17-vehicle-ocr-and-adjudication.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Sensors -&gt; Lane50 -&gt; Vehicle OCR</strong> in SensorHub Admin (<code>https://oscar.local/sensorhub/admin</code>) to review <strong>Enable Vehicle OCR</strong>, <strong>Alarms Only</strong>, <strong>Frames Per Clip</strong>, and confidence thresholds.</li>
@@ -592,6 +758,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/18-operator-help-and-support-bundle.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/18-operator-help-and-support-bundle.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/18-operator-help-and-support-bundle.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/18-operator-help-and-support-bundle.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/18-operator-help-and-support-bundle.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/18-operator-help-and-support-bundle.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/18-operator-help-and-support-bundle.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/18-operator-help-and-support-bundle.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/18-operator-help-and-support-bundle.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/18-operator-help-and-support-bundle.vtt">
         </video>
         <ol class="steps">
             <li>Click the <strong>Help (<code>?</code>)</strong> button in the OSCAR Viewer top navigation bar to open the localized <strong>OSCAR 4.1.3 Operator Quick Guide &amp; Glossary</strong> (<code>en</code>, <code>es</code>, <code>fr</code>, <code>el</code>).</li>
@@ -621,6 +794,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/19-viewer-users-passkeys-and-access.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/19-viewer-users-passkeys-and-access.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/19-viewer-users-passkeys-and-access.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/19-viewer-users-passkeys-and-access.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/19-viewer-users-passkeys-and-access.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/19-viewer-users-passkeys-and-access.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/19-viewer-users-passkeys-and-access.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/19-viewer-users-passkeys-and-access.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/19-viewer-users-passkeys-and-access.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/19-viewer-users-passkeys-and-access.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Users &amp; Access</strong> (<code>/users</code>) from the navigation drawer to inspect persistent session status (<code>Stays signed in until you click Log Out</code>), register offline <strong>Passkeys / YubiKeys</strong>, or update a local OSCAR password (separate from Authentik Zero-Trust SSO credentials).</li>
@@ -650,6 +830,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/20-multi-node-federation-vehicle-search-and-report.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/20-multi-node-federation-vehicle-search-and-report.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/20-multi-node-federation-vehicle-search-and-report.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/20-multi-node-federation-vehicle-search-and-report.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/20-multi-node-federation-vehicle-search-and-report.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/20-multi-node-federation-vehicle-search-and-report.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/20-multi-node-federation-vehicle-search-and-report.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/20-multi-node-federation-vehicle-search-and-report.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/20-multi-node-federation-vehicle-search-and-report.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/20-multi-node-federation-vehicle-search-and-report.vtt">
         </video>
         <ol class="steps">
             <li>On the remote OSCAR portal (<strong>West Gate Portal</strong>), open <strong>Users &amp; Access (<code>/users</code>) -&gt; Federation Tokens</strong>, enter a descriptive node label, select <code>Viewer</code> or <code>Operator</code>, and click <strong>Create Federation Token</strong> to mint a revocable <code>oscar_fed_...</code> bearer credential.</li>
@@ -679,6 +866,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/21-federated-sso-passkey-onboarding-and-revocation.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/21-federated-sso-passkey-onboarding-and-revocation.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/21-federated-sso-passkey-onboarding-and-revocation.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/21-federated-sso-passkey-onboarding-and-revocation.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/21-federated-sso-passkey-onboarding-and-revocation.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/21-federated-sso-passkey-onboarding-and-revocation.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/21-federated-sso-passkey-onboarding-and-revocation.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/21-federated-sso-passkey-onboarding-and-revocation.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/21-federated-sso-passkey-onboarding-and-revocation.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/21-federated-sso-passkey-onboarding-and-revocation.vtt">
         </video>
         <ol class="steps">
             <li>In <strong>Authentik Admin (<code>https://auth.hub.example.org/if/admin/</code>) -&gt; Directory -&gt; Users</strong>, click <strong>Create</strong>, enter the username, display name, and email address, and add the user to <code>oscar-admins</code>, <code>oscar-operators</code>, or <code>oscar-viewers</code>.</li>
@@ -707,6 +901,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/22-regression-suite-setup-and-certification.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/22-regression-suite-setup-and-certification.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/22-regression-suite-setup-and-certification.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/22-regression-suite-setup-and-certification.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/22-regression-suite-setup-and-certification.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/22-regression-suite-setup-and-certification.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/22-regression-suite-setup-and-certification.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/22-regression-suite-setup-and-certification.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/22-regression-suite-setup-and-certification.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/22-regression-suite-setup-and-certification.vtt">
         </video>
         <ol class="steps">
             <li>Clone [<code>ORNL/oscar-regression</code>](https://github.com/ORNL/oscar-regression), run <code>npm ci</code> and <code>npm run install:browser</code>, and verify TypeScript compilation and all 246 offline unit tests with <code>npm run check &amp;&amp; npm test</code>.</li>
@@ -736,6 +937,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
         </video>
         <ol class="steps">
             <li>On Windows 11 x86-64 (Administrator PowerShell 5.1), run <code>.\oscar.bat host-check</code> and <code>.\oscar.bat prepare-host</code> to enable High Performance AC power, disable sleep/USB suspend, and write bounded <code>%USERPROFILE%\.wslconfig</code> limits.</li>
@@ -764,6 +972,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/24-continual-and-occasional-usb-backups.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/24-continual-and-occasional-usb-backups.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/24-continual-and-occasional-usb-backups.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/24-continual-and-occasional-usb-backups.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/24-continual-and-occasional-usb-backups.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/24-continual-and-occasional-usb-backups.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/24-continual-and-occasional-usb-backups.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/24-continual-and-occasional-usb-backups.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/24-continual-and-occasional-usb-backups.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/24-continual-and-occasional-usb-backups.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>USB Backups (<code>/usb-backups</code>)</strong> from the left navigation drawer to inspect the attached external USB 3.x NVMe SSD (<code>ATTACHED &amp; ONLINE</code>), carrier capacity, PostgreSQL WAL LSN, and deduplicated Parquet/media pack counts.</li>
@@ -793,6 +1008,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/25-pluggable-runtime-extensions-and-pmtiles.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/25-pluggable-runtime-extensions-and-pmtiles.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/25-pluggable-runtime-extensions-and-pmtiles.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/25-pluggable-runtime-extensions-and-pmtiles.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/25-pluggable-runtime-extensions-and-pmtiles.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/25-pluggable-runtime-extensions-and-pmtiles.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/25-pluggable-runtime-extensions-and-pmtiles.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/25-pluggable-runtime-extensions-and-pmtiles.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/25-pluggable-runtime-extensions-and-pmtiles.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/25-pluggable-runtime-extensions-and-pmtiles.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Runtime Extensions (<code>/extensions</code>)</strong> from the left navigation drawer to review the upgrade-safe extension domains (<code>OCR Models &amp; Engines</code>, <code>Offline Maps (.pmtiles)</code>, <code>Spectroscopy / Nuclide ID</code>, <code>Trusted CA Certificates</code>, <code>Adjudication Policy Packs</code>, <code>EML Alarm Assessment</code>, and <code>Cargo NII (WCO UFF)</code>).</li>
@@ -822,6 +1044,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt">
         </video>
         <ol class="steps">
             <li>Off-site (hotel or staging bench), extract <code>oscar-4.0.0-ubuntu-x86_64-offline-full.zip</code>, verify bundle checksums (<code>sudo bash verify-bundle.sh</code>), and run <code>sudo bash oscar.sh identify-nics --watch</code> while plugging a patch cord into the target NIC to confirm its Linux interface name (<code>enp2s0</code>).</li>
@@ -851,6 +1080,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/27-cargo-uff-smb-and-xray-inspection.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/27-cargo-uff-smb-and-xray-inspection.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/27-cargo-uff-smb-and-xray-inspection.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/27-cargo-uff-smb-and-xray-inspection.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/27-cargo-uff-smb-and-xray-inspection.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/27-cargo-uff-smb-and-xray-inspection.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/27-cargo-uff-smb-and-xray-inspection.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/27-cargo-uff-smb-and-xray-inspection.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/27-cargo-uff-smb-and-xray-inspection.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/27-cargo-uff-smb-and-xray-inspection.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Runtime Extensions</strong> (<code>/extensions</code>), select <strong>Cargo NII (WCO UFF)</strong>, configure the read-only SMBv2/SMBv3 share (<code>\\nas.port.local\oscar-uff</code>), click <strong>TEST CONNECTION</strong>, and click <strong>SAVE &amp; INDEX</strong> to index <code>160</code> <code>.uff</code> packages in place.</li>
@@ -880,6 +1116,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/28-hands-on-training-sandbox.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/28-hands-on-training-sandbox.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/28-hands-on-training-sandbox.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/28-hands-on-training-sandbox.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/28-hands-on-training-sandbox.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/28-hands-on-training-sandbox.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/28-hands-on-training-sandbox.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/28-hands-on-training-sandbox.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/28-hands-on-training-sandbox.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/28-hands-on-training-sandbox.vtt">
         </video>
         <ol class="steps">
             <li>Start the isolated sandbox (<code>sudo bash oscar.sh sandbox start</code> or <code>Help (?) -&gt; Launch Hands-On Training Sandbox</code>), open <code>:8444</code>, and confirm the <strong>TRAINING SANDBOX</strong> badge plus the 22-lab <strong>Guided Academy</strong> dock with Role Permissions scope, native progress bar, Common Pitfalls, and Plain-Language Key Terms.</li>
@@ -909,6 +1152,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/29-lane-webrelay-lights-and-sound.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/29-lane-webrelay-lights-and-sound.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/29-lane-webrelay-lights-and-sound.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/29-lane-webrelay-lights-and-sound.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/29-lane-webrelay-lights-and-sound.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/29-lane-webrelay-lights-and-sound.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/29-lane-webrelay-lights-and-sound.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/29-lane-webrelay-lights-and-sound.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/29-lane-webrelay-lights-and-sound.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/29-lane-webrelay-lights-and-sound.vtt">
         </video>
         <ol class="steps">
             <li>Sign in as an <strong>Administrator</strong>, open <strong>Status of Health (<code>/health</code>)</strong>, and click <strong>Lights &amp; Sound</strong> on <strong>Lane01</strong> to open the native <code>&lt;dialog&gt;</code> WebRelay-Quad control modal.</li>
@@ -938,6 +1188,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/30-zero-login-github-system-update.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/30-zero-login-github-system-update.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/30-zero-login-github-system-update.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/30-zero-login-github-system-update.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/30-zero-login-github-system-update.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/30-zero-login-github-system-update.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/30-zero-login-github-system-update.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/30-zero-login-github-system-update.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/30-zero-login-github-system-update.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/30-zero-login-github-system-update.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Users &amp; Access -&gt; System Update</strong> (<code>/users?tab=update</code>) to verify <code>Zero GitHub Login Required</code>, <code>Host Update Agent: Active</code>, and the <strong>Release Channel</strong> toggle defaulting to <strong>Production (Stable — Latest)</strong>.</li>
@@ -967,6 +1224,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/31-bare-metal-autoinstall-usb-creator.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/31-bare-metal-autoinstall-usb-creator.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/31-bare-metal-autoinstall-usb-creator.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/31-bare-metal-autoinstall-usb-creator.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/31-bare-metal-autoinstall-usb-creator.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/31-bare-metal-autoinstall-usb-creator.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/31-bare-metal-autoinstall-usb-creator.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/31-bare-metal-autoinstall-usb-creator.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/31-bare-metal-autoinstall-usb-creator.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/31-bare-metal-autoinstall-usb-creator.vtt">
         </video>
         <ol class="steps">
             <li>Download the compact standalone <code>oscar-4.0.0-autoinstall-usb-creator.zip</code> alongside <code>ubuntu-24.04.5-live-server-amd64.iso</code> (or <code>ubuntu-26.04-live-server-amd64.iso</code>) and <code>oscar-4.0.0-ubuntu-x86_64-offline-full.zip</code> without unpacking the offline bundle.</li>
@@ -996,6 +1260,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/32-custom-widget-dashboards.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/32-custom-widget-dashboards.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/32-custom-widget-dashboards.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/32-custom-widget-dashboards.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/32-custom-widget-dashboards.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/32-custom-widget-dashboards.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/32-custom-widget-dashboards.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/32-custom-widget-dashboards.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/32-custom-widget-dashboards.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/32-custom-widget-dashboards.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Custom Dashboards</strong> (<code>/dashboards</code>) from the navigation drawer and launch a starter template such as <strong>Multi-Lane Wallboard</strong> or <strong>Alarm &amp; Map Overview</strong>.</li>
@@ -1025,6 +1296,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/33-mobile-radiation-detectors.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/33-mobile-radiation-detectors.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/33-mobile-radiation-detectors.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/33-mobile-radiation-detectors.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/33-mobile-radiation-detectors.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/33-mobile-radiation-detectors.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/33-mobile-radiation-detectors.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/33-mobile-radiation-detectors.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/33-mobile-radiation-detectors.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/33-mobile-radiation-detectors.vtt">
         </video>
         <ol class="steps">
             <li>In <strong>SensorHub Admin</strong> (<code>/sensorhub/admin</code>), add a <strong>Mobile Detector System</strong> (<code>PatrolRS350</code>), select <strong>RS-350 Backpack</strong> (or <strong>Kromek D5</strong>), enter the detector TCP host and port, and click <strong>Apply Changes</strong> + <strong>Start</strong>.</li>
@@ -1053,6 +1331,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/34-start-training-sandbox-and-academy.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/34-start-training-sandbox-and-academy.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/34-start-training-sandbox-and-academy.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/34-start-training-sandbox-and-academy.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/34-start-training-sandbox-and-academy.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/34-start-training-sandbox-and-academy.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/34-start-training-sandbox-and-academy.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/34-start-training-sandbox-and-academy.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/34-start-training-sandbox-and-academy.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/34-start-training-sandbox-and-academy.vtt">
         </video>
         <ol class="steps">
             <li>Sign in to OSCAR and click <strong>Help (<code>?</code>)</strong> in the top navigation bar, then select <strong>Manual &amp; Video Guides</strong> to find the <strong>Hands-On Training Sandbox (<code>:8444</code>)</strong> card.</li>
@@ -1082,6 +1367,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/35-federation-hub-setup-site-connect-and-patching.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/35-federation-hub-setup-site-connect-and-patching.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/35-federation-hub-setup-site-connect-and-patching.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/35-federation-hub-setup-site-connect-and-patching.vtt">
         </video>
         <ol class="steps">
             <li>Bootstrap the Hub once with <code>sudo ./oscar-hub.sh init --domain hub.example.org</code> and enroll each OSCAR site with <code>oscar.sh remote-access enable</code> using a single-use WireGuard key.</li>
@@ -1111,6 +1403,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/36-ups-monitoring-and-controlled-shutdown.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/36-ups-monitoring-and-controlled-shutdown.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/36-ups-monitoring-and-controlled-shutdown.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/36-ups-monitoring-and-controlled-shutdown.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/36-ups-monitoring-and-controlled-shutdown.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/36-ups-monitoring-and-controlled-shutdown.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/36-ups-monitoring-and-controlled-shutdown.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/36-ups-monitoring-and-controlled-shutdown.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/36-ups-monitoring-and-controlled-shutdown.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/36-ups-monitoring-and-controlled-shutdown.vtt">
         </video>
         <ol class="steps">
             <li>Configure host UPS protection with <code>sudo bash oscar.sh ups configure --driver auto --min-battery-pct 20 --min-runtime-seconds 300</code> (or <code>oscar.bat ups configure</code> on Windows) and verify the ordered drain plan via <code>oscar.sh ups shutdown --dry-run</code>.</li>
@@ -1140,6 +1439,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/37-predictive-subsystem-health.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/37-predictive-subsystem-health.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/37-predictive-subsystem-health.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/37-predictive-subsystem-health.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Status of Health (<code>/health</code>)</strong> to inspect the summary posture strip, filter <strong>Live Lanes</strong> with clickable status pills, and jump from any lane's <strong>Maintenance</strong> badge straight to its active issues.</li>
@@ -1169,6 +1475,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/38-operator-assessment-and-bulk-oversight.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/38-operator-assessment-and-bulk-oversight.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/38-operator-assessment-and-bulk-oversight.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>National (<code>/national-view</code>)</strong> and select the administrator <strong>Operator Oversight</strong> tab (<code>?tab=oversight</code>, also available under <strong>Users &amp; Access</strong>), then choose an evaluation window (<code>7d</code>, <code>30d</code>, <code>90d</code>, <code>1y</code>, or <code>All Time</code>).</li>
@@ -1198,6 +1511,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>National (<code>/national-view</code>)</strong> and select <strong>Operational Analytics (<code>?tab=analytics</code>)</strong>, then switch across <code>30d</code>, <code>90d</code>, <code>1y</code>, <code>5y</code>, and <code>10y</code> horizons built directly from persisted hourly rollups.</li>
@@ -1227,6 +1547,13 @@
           <track kind="captions" srclang="es" label="Español" src="captions/es/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
           <track kind="captions" srclang="fr" label="Français" src="captions/fr/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
           <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
         </video>
         <ol class="steps">
             <li>Open <strong>Runtime Extensions (<code>/extensions</code>)</strong> and select <strong>Predictive Maintenance</strong> to inspect all <strong>20 built-in rules</strong> inside the <strong>Visual Predictive Maintenance Rule &amp; Threshold Editor</strong>.</li>
@@ -1241,5 +1568,60 @@
         </div>
       </article>
   </main>
+  <script>
+    (function () {
+      const SUPPORTED = new Set(["en", "es", "fr", "el", "zh", "hi", "ar", "bn", "pt", "ru", "ur", "off"]);
+      const STORAGE_KEY = "oscar-video-caption-lang";
+      const selectEl = document.getElementById("caption-lang-select");
+      if (!selectEl) return;
+
+      function applyCaptionLanguage(lang) {
+        const chosen = SUPPORTED.has(lang) ? lang : "en";
+        selectEl.value = chosen;
+        document.querySelectorAll("article.card").forEach((card) => {
+          const slug = card.id;
+          const video = card.querySelector("video");
+          if (video && video.textTracks) {
+            for (let i = 0; i < video.textTracks.length; i += 1) {
+              const track = video.textTracks[i];
+              track.mode = chosen !== "off" && track.language === chosen ? "showing" : "disabled";
+            }
+          }
+          if (slug) {
+            const prefix = chosen === "en" || chosen === "off" ? "captions/" : "captions/" + chosen + "/";
+            const vttLink = card.querySelector('.links a[href$=".vtt"]');
+            const srtLink = card.querySelector('.links a[href$=".srt"]');
+            if (vttLink) vttLink.setAttribute("href", prefix + slug + ".vtt");
+            if (srtLink) srtLink.setAttribute("href", prefix + slug + ".srt");
+          }
+        });
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const queryLang = (params.get("lang") || "").trim().toLowerCase().split("-")[0];
+      let initialLang = "en";
+      if (SUPPORTED.has(queryLang)) {
+        initialLang = queryLang;
+      } else {
+        try {
+          const stored = window.localStorage.getItem(STORAGE_KEY);
+          if (stored && SUPPORTED.has(stored)) initialLang = stored;
+        } catch (_err) {}
+      }
+
+      applyCaptionLanguage(initialLang);
+      document.querySelectorAll("video").forEach((video) => {
+        video.addEventListener("loadedmetadata", () => applyCaptionLanguage(selectEl.value));
+      });
+
+      selectEl.addEventListener("change", () => {
+        const nextLang = selectEl.value;
+        applyCaptionLanguage(nextLang);
+        try {
+          window.localStorage.setItem(STORAGE_KEY, nextLang);
+        } catch (_err) {}
+      });
+    })();
+  </script>
 </body>
 </html>

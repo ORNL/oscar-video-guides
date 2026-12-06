@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:10,641
+Confirme o selo TRAINING SANDBOX (:8444), revise Permissões
+e progresso, e abra o Lab 1.5 com Termos-Chave expansíveis.
+
+2
+00:00:10,681 --> 00:01:18,430
+Clique em Injetar NORM Distribuído (Code 9999) na DemoLane01
+e aguarde a auto-adjudicação EML marcar Lab 1.5 verificado.
+
+3
+00:01:18,470 --> 00:01:29,451
+Alterne para Trilha 3 — Administrador (9 labs), abra SensorHub
+Admin dividido e inspecione Services -> OSCAR Service.
+
+4
+00:01:29,491 --> 00:01:39,632
+Revise o Lab 3.9 sobre Canais de Versão e ciclo de 10 anos,
+e exporte o PDF de Conclusão de Treinamento com marca d'água.

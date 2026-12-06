@@ -1,0 +1,16 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:23.166
+В Authentik Directory -> Users создайте demo.operator
+с адресом эл. почты и добавьте в группу oscar-operators.
+
+2
+00:00:23.206 --> 00:00:47.487
+Откройте вкладку Overview и нажмите Create recovery link,
+чтобы создать одноразовую ссылку регистрации SSO Passkey.
+
+3
+00:00:47.527 --> 00:00:59.965
+Удалите demo.operator в Authentik для мгновенного отзыва
+доступа Caddy Forward-Auth и проверьте /users в OSCAR.
