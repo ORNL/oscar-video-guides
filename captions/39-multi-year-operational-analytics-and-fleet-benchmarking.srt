@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:10,640
+Open Operational Analytics in National View and select 10y to load 120 months of traffic, alarm rates, and uptime SLAs.
+
+2
+00:00:11,162 --> 00:00:20,923
+Inspect the 24×7 Shift-Staffing Heatmap and Per-Lane Uptime SLA table to pinpoint peak traffic hours and lane availability.
+
+3
+00:00:21,725 --> 00:00:31,486
+Switch to Fleet Benchmark, include this site's voluntary export, and add offline peer JSON files for air-gapped comparison.
+
+4
+00:00:32,349 --> 00:00:41,270
+Verify the zero-PII Privacy Redaction Gate, then compare per-1,000-hour reliability across portal models and mobile firmware.
+
+5
+00:00:41,777 --> 00:00:50,696
+Scroll down to compare climate-band reliability, pseudonymous site cohorts, and the live Federated Site Reliability Roll-Up.

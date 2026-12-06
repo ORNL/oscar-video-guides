@@ -1,6 +1,6 @@
 # OSCAR How-To Video Guides
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.1.3 (Beignet)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.2.0 (Ramen)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 4-language (`en`, `es`, `fr`, `el`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -10,7 +10,7 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`296` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 4-language (`en`, `es`, `fr`, `el`) [`captions/`](captions/) `.vtt` & `.srt` (`320` subtitle files) |
 
 - **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions.
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
@@ -48,14 +48,17 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | 27 | [Connect Cargo NII (WCO UFF 2.0 & 3.0.0) SMB Shares & Inspect 16-Bit X-Rays](#27-cargo-uff-smb-and-xray-inspection) ([MP4](videos/27-cargo-uff-smb-and-xray-inspection.mp4)) | Track D | 55s | 3599.7 KiB | [VTT](captions/27-cargo-uff-smb-and-xray-inspection.vtt) · [SRT](captions/27-cargo-uff-smb-and-xray-inspection.srt) |
 | 28 | [Master OSCAR in the 22-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.5s | 4170 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
 | 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44s | 2607.8 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
-| 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 44s | 1328.8 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
+| 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 44s | 1328.7 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
 | 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 67s | 1764.6 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 | 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 | 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57.5s | 2216.5 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
-| 37 | [Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 65s | 6104.6 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
+| 37 | [Triage Predictive Subsystem Health, Post-Maintenance Verification & Fleet Matrix](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 71s | 5693.2 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
+| 38 | [Audit Operator Assessment, Bulk Adjudication Guardrails & Oversight Reports](#38-operator-assessment-and-bulk-oversight) ([MP4](videos/38-operator-assessment-and-bulk-oversight.mp4)) | Track C | 44s | 2385.1 KiB | [VTT](captions/38-operator-assessment-and-bulk-oversight.vtt) · [SRT](captions/38-operator-assessment-and-bulk-oversight.srt) |
+| 39 | [Analyze Multi-Year Operational Analytics, Uptime SLAs & Cross-Site Fleet Benchmarks](#39-multi-year-operational-analytics-and-fleet-benchmarking) ([MP4](videos/39-multi-year-operational-analytics-and-fleet-benchmarking.mp4)) | Track C | 51.5s | 2939 KiB | [VTT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt) · [SRT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.srt) |
+| 40 | [Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration](#40-visual-diagnostic-rule-editor-and-host-admin-console) ([MP4](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4)) | Track C | 57s | 3197.6 KiB | [VTT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -349,7 +352,7 @@ Configure per-lane ControlByWeb WebRelay-Quad HTTP/XML control in Status of Heal
 
 Open Users & Access -> System Update (/users?tab=update), keep production portals on Production (Stable — Latest) by default or opt into Development (Pre-release) on evaluation nodes, SHA-256-verify releases anonymously with zero GitHub account or token, confirm sibling-directory installation with automatic fail-safe rollback, and stage air-gapped .zip bundles on offline portals.
 
-- **Video:** [Watch `30-zero-login-github-system-update.mp4` (44s, 1328.8 KiB)](videos/30-zero-login-github-system-update.mp4) · [WebVTT Captions](captions/30-zero-login-github-system-update.vtt) · [SRT Captions](captions/30-zero-login-github-system-update.srt)
+- **Video:** [Watch `30-zero-login-github-system-update.mp4` (44s, 1328.7 KiB)](videos/30-zero-login-github-system-update.mp4) · [WebVTT Captions](captions/30-zero-login-github-system-update.vtt) · [SRT Captions](captions/30-zero-login-github-system-update.srt)
 
 1. Open **Users & Access -> System Update** (`/users?tab=update`) to verify `Zero GitHub Login Required`, `Host Update Agent: Active`, and the **Release Channel** toggle defaulting to **Production (Stable — Latest)**.
 2. Optionally toggle **Development (Pre-release — Opt-in)** on evaluation/staging nodes to discover pre-releases (`v4.0.0-dev.*`) alongside stable releases, or return to **Production (Stable — Latest)** at any time, then click **Check GitHub Releases**.
@@ -392,16 +395,52 @@ First-time operator quick start: open Help (?) on OSCAR, launch the isolated Han
 4. Select **Lab 1.2 (Health & Faults)** to jump to Status of Health with 1-click practice fault injectors, expand **Plain-Language Key Terms** and **Watch Out** tips, and practice safely without touching operational records.
 
 <a id="37-predictive-subsystem-health"></a>
-### 37. Triage Predictive Subsystem Health, Fleet Matrix & Host Telemetry
+### 37. Triage Predictive Subsystem Health, Post-Maintenance Verification & Fleet Matrix
 
-Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, export signed NMT Maintenance Handoff QR/JSON/CSV packages or import closed-loop service receipts, inspect the 14-day Fleet Health Matrix, verify Host Hardware telemetry and all 20 built-in Assessment Rules, and review per-lane 10-year Seasonal & Year-over-Year Stability trends on /lane-view.
+Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, inspect automated 7-day Post-Maintenance Before/After Verification outcome chips and metric deltas, export signed NMT Maintenance Handoff QR/JSON/CSV packages, scan the 14-day Fleet Health Matrix, verify Host Hardware telemetry and all 20 built-in Assessment Rules, and review per-lane 10-year Seasonal & Year-over-Year Stability trends on /lane-view.
 
-- **Video:** [Watch `37-predictive-subsystem-health.mp4` (65s, 6104.6 KiB)](videos/37-predictive-subsystem-health.mp4) · [WebVTT Captions](captions/37-predictive-subsystem-health.vtt) · [SRT Captions](captions/37-predictive-subsystem-health.srt)
+- **Video:** [Watch `37-predictive-subsystem-health.mp4` (71s, 5693.2 KiB)](videos/37-predictive-subsystem-health.mp4) · [WebVTT Captions](captions/37-predictive-subsystem-health.vtt) · [SRT Captions](captions/37-predictive-subsystem-health.srt)
 
 1. Open **Status of Health (`/health`)** to inspect the summary posture strip, filter **Live Lanes** with clickable status pills, and jump from any lane's **Maintenance** badge straight to its active issues.
-2. In **Maintenance Issues (`?tab=issues`)**, switch **Group by** (`Flat`, `By Issue Type`, or `By Lane`), expand a plain-language issue row, check rows to bulk **Defer**, **Snooze**, or **Resolve**, or open **Maintenance Handoff (NMT)** to export a signed QR/JSON/CSV worklist or import a closed-loop service receipt.
-3. Open **Fleet Matrix (`?tab=fleet`)** to scan 14-day health across all 50 lanes, then switch to **Host & Power (`?tab=infrastructure`)** to inspect read-only NVMe/thermal/NIC telemetry, **Historical Rollup Backfill**, and all **20 built-in Assessment Rules**.
+2. In **Maintenance Issues (`?tab=issues`)**, expand a plain-language issue row to review **Post-Maintenance Verification** outcome chips (`Verified Improved`, `Pending`) and **Before vs. After** metric deltas, check rows to bulk **Defer**, **Snooze**, or **Resolve**, or open **Maintenance Handoff (NMT)** to export a signed QR/JSON/CSV worklist.
+3. Open **Fleet Matrix (`?tab=fleet`)** to scan 14-day health across all 50 lanes, then switch to **Host, Power & Rules (`?tab=infrastructure`)** to inspect read-only NVMe/thermal/NIC telemetry, **Historical Rollup Backfill**, and all **20 built-in Assessment Rules**.
 4. Open any lane's **Long-Term Health** panel on `/lane-view` to review **Seasonal & Year-over-Year Stability**—comparing quiet pre-dawn vs. midday solar-peak gamma baselines and Year-over-Year 1 Hz Fano noise stability across up to 10 years of closed monthly summaries.
+
+<a id="38-operator-assessment-and-bulk-oversight"></a>
+### 38. Audit Operator Assessment, Bulk Adjudication Guardrails & Oversight Reports
+
+Use OSCAR's administrator-only Operator Oversight console (/national-view?tab=oversight and /users?tab=oversight) to audit per-operator triage latency, dwell times, bulk-adjudication ratios, rapid-burst clusters, Neutron bulk-clearance guardrails, monthly rollup backfill status, and streaming OPERATOR_ASSESSMENT audit reports in PDF, CSV, JSON, and Excel.
+
+- **Video:** [Watch `38-operator-assessment-and-bulk-oversight.mp4` (44s, 2385.1 KiB)](videos/38-operator-assessment-and-bulk-oversight.mp4) · [WebVTT Captions](captions/38-operator-assessment-and-bulk-oversight.vtt) · [SRT Captions](captions/38-operator-assessment-and-bulk-oversight.srt)
+
+1. Open **National (`/national-view`)** and select the administrator **Operator Oversight** tab (`?tab=oversight`, also available under **Users & Access**), then choose an evaluation window (`7d`, `30d`, `90d`, `1y`, or `All Time`).
+2. Inspect the top KPI strip and **Per-Operator Scorecard** to audit active, historical, and automated (`EML`) accounts, P50/P90 triage latency, mean dwell time, bulk ratios, and attention flags (`Neutron Bulk Clearance`, `Rapid Burst`, `High Latency`).
+3. Scroll to **Recent Bulk & Rapid-Burst Batches** to verify multi-lane bulk justification trails, Neutron bulk confirmation badges, and overlapping fault or weather context tags.
+4. Click **Export Report (`/report`)** to launch the streaming **Operator Assessment & Oversight (`OPERATOR_ASSESSMENT`)** report generator and export audit packages in **PDF**, **CSV**, **JSON**, or **Excel (`.xlsx`)**.
+
+<a id="39-multi-year-operational-analytics-and-fleet-benchmarking"></a>
+### 39. Analyze Multi-Year Operational Analytics, Uptime SLAs & Cross-Site Fleet Benchmarks
+
+Use OSCAR's Operational Analytics (?tab=analytics) and Fleet Benchmark (?tab=benchmark) tabs in National View (/national-view) to inspect sub-50 ms 10-year traffic and alarm-rate trends, 24×7 shift-staffing heatmaps, per-lane RPM and camera uptime SLAs, privacy-gated offline multi-site reliability aggregation, and live federated site reliability roll-ups.
+
+- **Video:** [Watch `39-multi-year-operational-analytics-and-fleet-benchmarking.mp4` (51.5s, 2939 KiB)](videos/39-multi-year-operational-analytics-and-fleet-benchmarking.mp4) · [WebVTT Captions](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt) · [SRT Captions](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.srt)
+
+1. Open **National (`/national-view`)** and select **Operational Analytics (`?tab=analytics`)**, then switch across `30d`, `90d`, `1y`, `5y`, and `10y` horizons built directly from persisted hourly rollups.
+2. Review the four KPI SLA scorecards (`Occupancies & Alarm Rate`, `RPM Uptime SLA`, `Camera Uptime SLA`, `Speed Compliance`), the 120-month **Occupancy & Alarm Rate Trend** chart, the **24×7 Shift-Staffing Heatmap**, and the sortable **Per-Lane Uptime SLA** table.
+3. Switch to **Fleet Benchmark (`?tab=benchmark`)** and click **Include This Site's Voluntary Export** or upload peer `oscar-fleet-reliability-*.json` packages to pass the zero-PII **Privacy Redaction Gate**.
+4. Compare normalized per-1,000-hour reliability across **Portal Equipment Models**, **Mobile Models & Firmware**, **Climate Bands**, **Pseudonymous Site Comparisons**, and the **Federated Live Site Reliability Roll-Up**.
+
+<a id="40-visual-diagnostic-rule-editor-and-host-admin-console"></a>
+### 40. Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration
+
+Use OSCAR's Visual Predictive Maintenance Rule & Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded numeric parameters across all 20 built-in diagnostic rules without hand-editing JSON, then open the detached Zero-SSH Host Administration Console (/health?tab=infrastructure) to confirm zero-docker.sock security, inspect allowlisted host operations, and audit recent task history.
+
+- **Video:** [Watch `40-visual-diagnostic-rule-editor-and-host-admin-console.mp4` (57s, 3197.6 KiB)](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4) · [WebVTT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt)
+
+1. Open **Runtime Extensions (`/extensions`)** and select **Predictive Maintenance** to inspect all **20 built-in rules** inside the **Visual Predictive Maintenance Rule & Threshold Editor**.
+2. Search or filter rules (`All`, `Modified`, `Disabled`), adjust enable toggles or bounded `[min, max]` numeric thresholds with live validation, and click **Save Rules** (or **Reset All to Defaults**) to store an upgrade-safe delta-only pack.
+3. Open **Status of Health -> Host, Power & Rules (`/health?tab=infrastructure`)** and locate the **Zero-SSH Host Administration Console** to confirm the **Connected** bridge badge and zero-`docker.sock` architecture indicator.
+4. Expand allowlisted host operations (`UPS Power Policy`, `Cold-Tier Archive & Legal Holds`, `Host Readiness & Logs`, `Sensor-LAN Discovery`, `Zero-Trust Hub & CAS Proxy`) and open **Recent Host-Admin Tasks** to audit completed actions.
 
 ## Track D — End-to-End Regression & Multi-OS Capacity Scaling
 

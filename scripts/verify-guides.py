@@ -9,7 +9,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-EXPECTED_GUIDE_COUNT = 37
+EXPECTED_GUIDE_COUNT = 40
 LOCALIZED_LANGS: tuple[tuple[str, str], ...] = (
     ("es", "Español"),
     ("fr", "Français"),

@@ -2,25 +2,30 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:09.801
-Consultez le bandeau État de santé, filtrez les Voies
-en direct par statut et ouvrez Problèmes de maintenance.
+Consultez le bandeau État de santé, filtrez les Voies en direct
+par statut et ouvrez Problèmes de maintenance.
 
 2
-00:00:10.706 --> 00:00:26.866
-Dans Problèmes de maintenance, dépliez les causes en langage clair, traitez
-en lot (Reporter/Veille/Résoudre) ou exportez un QR signé pour NMT.
+00:00:13.461 --> 00:00:22.461
+Dans Problèmes de maintenance, vérifiez les badges de Vérification
+post-maintenance et les écarts avant/après, ou traitez en lot.
 
 3
-00:00:29.327 --> 00:00:40.347
-Ouvrez la Matrice de flotte pour examiner la santé des 50 voies sur
-14 jours et repérer d’un coup d’œil les détecteurs vieillissants.
+00:00:23.182 --> 00:00:32.103
+Exportez des dossiers QR, JSON ou CSV signés de Transfert NMT
+et importez des reçus d’intervention hors ligne.
 
 4
-00:00:41.114 --> 00:00:51.714
-Dans Hôte et alimentation, vérifiez la télémétrie NVMe, thermique et
-réseau, l’indexation historique et les 20 Règles d’évaluation intégrées.
+00:00:34.021 --> 00:00:45.041
+Ouvrez la Matrice de flotte pour examiner 14 jours de santé sur
+les 50 voies et repérer les détecteurs vieillissants.
 
 5
-00:00:54.291 --> 00:01:04.471
-Dans Santé à long terme de chaque voie, examinez les tendances saisonnières
-et annuelles du fond gamma et de stabilité Fano 1 Hz sur 10 ans.
+00:00:46.741 --> 00:00:56.921
+Dans Hôte, alimentation et règles, inspectez NVMe, thermiques et
+NIC, l’indexation historique et les 20 Règles d’évaluation.
+
+6
+00:00:59.960 --> 00:01:10.140
+Dans Santé à long terme d’une voie, examinez les tendances sur
+10 ans du fond gamma et de la stabilité Fano 1 Hz.

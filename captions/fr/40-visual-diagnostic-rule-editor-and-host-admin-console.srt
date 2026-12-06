@@ -1,0 +1,24 @@
+1
+00:00:00,040 --> 00:00:09,800
+Ouvrez Extensions d’exécution puis Maintenance prédictive pour
+afficher les 20 règles intégrées dans l’Éditeur visuel.
+
+2
+00:00:09,840 --> 00:00:21,501
+Recherchez des règles, activez les interrupteurs ou ajustez les
+seuils bornés avec validation directe avant d’enregistrer.
+
+3
+00:00:24,158 --> 00:00:35,178
+Dans État de santé -> Hôte, alimentation et règles, vérifiez que
+la Console hôte sans SSH est Connectée sans docker.sock.
+
+4
+00:00:36,681 --> 00:00:45,182
+Dépliez les actions autorisées — test UPS, vérification d’archive
+et gels légaux — directement depuis le navigateur.
+
+5
+00:00:46,667 --> 00:00:56,427
+Consultez Tâches d’administration hôte récentes pour auditer les
+contrôles hôte, archives et relevés avec acteur et résumé.

@@ -1,0 +1,15 @@
+1
+00:00:00,040 --> 00:00:10,640
+Open Operator Oversight in National View and select a time range to audit triage latency, bulk ratios, and Neutron guardrails.
+
+2
+00:00:11,100 --> 00:00:20,861
+Sort and filter the Per-Operator Scorecard to inspect active, historical, and EML accounts, dwell times, and attention flags.
+
+3
+00:00:21,383 --> 00:00:30,723
+Review Recent Bulk & Rapid-Burst Batches for Neutron bulk confirmation badges and overlapping fault or weather context.
+
+4
+00:00:33,706 --> 00:00:43,466
+Use Export Report to generate streaming Operator Assessment packages in PDF, CSV, JSON, or Excel with inline preview.

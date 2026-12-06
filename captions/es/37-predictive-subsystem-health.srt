@@ -1,24 +1,29 @@
 1
 00:00:00,040 --> 00:00:09,801
-Revise la franja de Estado de salud, filtre Carriles en
-vivo por estado y salte a Incidencias de mantenimiento.
+Revise la franja de Estado de salud, filtre Carriles en vivo
+por estado y salte directo a Incidencias de mantenimiento.
 
 2
-00:00:10,706 --> 00:00:26,866
-En Incidencias de mantenimiento, despliegue pistas claras, aplique
-Posponer/Silenciar/Resolver en lote o exporte un QR firmado para NMT.
+00:00:13,461 --> 00:00:22,461
+En Incidencias de mantenimiento, revise etiquetas de Verificación
+posmantenimiento y deltas antes/después, o aplique acciones en lote.
 
 3
-00:00:29,327 --> 00:00:40,347
+00:00:23,182 --> 00:00:32,103
+Exporte paquetes firmados QR, JSON o CSV de Entrega a NMT
+e importe recibos de servicio sin conexión.
+
+4
+00:00:34,021 --> 00:00:45,041
 Abra la Matriz de flota para explorar 14 días de salud en los
 50 carriles e identificar detectores con fallos recurrentes.
 
-4
-00:00:41,114 --> 00:00:51,714
-En Servidor y energía, consulte la telemetría NVMe, térmica y de red,
-la indexación histórica y las 20 Reglas de evaluación integradas.
-
 5
-00:00:54,291 --> 00:01:04,471
-En Salud a largo plazo de cualquier carril, revise las tendencias
-estacionales e interanuales de fondo gamma y factor Fano 1 Hz (10 años).
+00:00:46,741 --> 00:00:56,921
+En Servidor, energía y reglas, revise telemetría NVMe, térmica y
+NIC, la indexación histórica y las 20 Reglas de evaluación.
+
+6
+00:00:59,960 --> 00:01:10,140
+En Salud a largo plazo de cualquier carril, revise tendencias
+estacionales e interanuales de fondo gamma y factor Fano 1 Hz.

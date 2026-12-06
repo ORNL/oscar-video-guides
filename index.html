@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OSCAR 4.1.3 (Beignet) How-To Video Guides</title>
+  <title>OSCAR 4.2.0 (Ramen) How-To Video Guides</title>
   <style>
     :root {
       color-scheme: dark;
@@ -86,7 +86,7 @@
 </head>
 <body>
   <header>
-    <h1>OSCAR 4.1.3 (Beignet) How-To Video Guides</h1>
+    <h1>OSCAR 4.2.0 (Ramen) How-To Video Guides</h1>
     <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 4-language (English, Español, Français, Ελληνικά) closed captions and sequential step references.</p>
   </header>
   <main>
@@ -928,7 +928,7 @@
           <span class="badge">30</span>
           <div>
             <h2>Update OSCAR From the GUI &amp; Choose Release Channels (GitHub &amp; Offline .zip)</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 44s · 1328.8 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 44s · 1328.7 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Open Users &amp; Access -&gt; System Update (/users?tab=update), keep production portals on Production (Stable — Latest) by default or opt into Development (Pre-release) on evaluation nodes, SHA-256-verify releases anonymously with zero GitHub account or token, confirm sibling-directory installation with automatic fail-safe rollback, and stage air-gapped .zip bundles on offline portals.</p>
@@ -1129,11 +1129,11 @@
         <div class="card-head">
           <span class="badge">37</span>
           <div>
-            <h2>Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 65s · 6104.6 KiB · 1080p NVENC H.264 30 FPS</p>
+            <h2>Triage Predictive Subsystem Health, Post-Maintenance Verification &amp; Fleet Matrix</h2>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 71s · 5693.2 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, export signed NMT Maintenance Handoff QR/JSON/CSV packages or import closed-loop service receipts, inspect the 14-day Fleet Health Matrix, verify Host Hardware telemetry and all 20 built-in Assessment Rules, and review per-lane 10-year Seasonal &amp; Year-over-Year Stability trends on /lane-view.</p>
+        <p class="summary">Use OSCAR's 4-tab Status of Health console (/health) to filter Live Lanes, triage plain-language localized Maintenance Issues individually or in bulk, inspect automated 7-day Post-Maintenance Before/After Verification outcome chips and metric deltas, export signed NMT Maintenance Handoff QR/JSON/CSV packages, scan the 14-day Fleet Health Matrix, verify Host Hardware telemetry and all 20 built-in Assessment Rules, and review per-lane 10-year Seasonal &amp; Year-over-Year Stability trends on /lane-view.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/37-predictive-subsystem-health.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/37-predictive-subsystem-health.vtt" default>
@@ -1143,14 +1143,101 @@
         </video>
         <ol class="steps">
             <li>Open <strong>Status of Health (<code>/health</code>)</strong> to inspect the summary posture strip, filter <strong>Live Lanes</strong> with clickable status pills, and jump from any lane's <strong>Maintenance</strong> badge straight to its active issues.</li>
-            <li>In <strong>Maintenance Issues (<code>?tab=issues</code>)</strong>, switch <strong>Group by</strong> (<code>Flat</code>, <code>By Issue Type</code>, or <code>By Lane</code>), expand a plain-language issue row, check rows to bulk <strong>Defer</strong>, <strong>Snooze</strong>, or <strong>Resolve</strong>, or open <strong>Maintenance Handoff (NMT)</strong> to export a signed QR/JSON/CSV worklist or import a closed-loop service receipt.</li>
-            <li>Open <strong>Fleet Matrix (<code>?tab=fleet</code>)</strong> to scan 14-day health across all 50 lanes, then switch to <strong>Host &amp; Power (<code>?tab=infrastructure</code>)</strong> to inspect read-only NVMe/thermal/NIC telemetry, <strong>Historical Rollup Backfill</strong>, and all <strong>20 built-in Assessment Rules</strong>.</li>
+            <li>In <strong>Maintenance Issues (<code>?tab=issues</code>)</strong>, expand a plain-language issue row to review <strong>Post-Maintenance Verification</strong> outcome chips (<code>Verified Improved</code>, <code>Pending</code>) and <strong>Before vs. After</strong> metric deltas, check rows to bulk <strong>Defer</strong>, <strong>Snooze</strong>, or <strong>Resolve</strong>, or open <strong>Maintenance Handoff (NMT)</strong> to export a signed QR/JSON/CSV worklist.</li>
+            <li>Open <strong>Fleet Matrix (<code>?tab=fleet</code>)</strong> to scan 14-day health across all 50 lanes, then switch to <strong>Host, Power &amp; Rules (<code>?tab=infrastructure</code>)</strong> to inspect read-only NVMe/thermal/NIC telemetry, <strong>Historical Rollup Backfill</strong>, and all <strong>20 built-in Assessment Rules</strong>.</li>
             <li>Open any lane's <strong>Long-Term Health</strong> panel on <code>/lane-view</code> to review <strong>Seasonal &amp; Year-over-Year Stability</strong>—comparing quiet pre-dawn vs. midday solar-peak gamma baselines and Year-over-Year 1 Hz Fano noise stability across up to 10 years of closed monthly summaries.</li>
         </ol>
         <div class="links">
-          <a href="videos/37-predictive-subsystem-health.mp4" aria-label="MP4 Video — Module 37: Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry">MP4 Video</a>
-          <a href="captions/37-predictive-subsystem-health.vtt" aria-label="WebVTT (.vtt) — Module 37: Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry">WebVTT (.vtt)</a>
-          <a href="captions/37-predictive-subsystem-health.srt" aria-label="SubRip (.srt) — Module 37: Triage Predictive Subsystem Health, Fleet Matrix &amp; Host Telemetry">SubRip (.srt)</a>
+          <a href="videos/37-predictive-subsystem-health.mp4" aria-label="MP4 Video — Module 37: Triage Predictive Subsystem Health, Post-Maintenance Verification &amp; Fleet Matrix">MP4 Video</a>
+          <a href="captions/37-predictive-subsystem-health.vtt" aria-label="WebVTT (.vtt) — Module 37: Triage Predictive Subsystem Health, Post-Maintenance Verification &amp; Fleet Matrix">WebVTT (.vtt)</a>
+          <a href="captions/37-predictive-subsystem-health.srt" aria-label="SubRip (.srt) — Module 37: Triage Predictive Subsystem Health, Post-Maintenance Verification &amp; Fleet Matrix">SubRip (.srt)</a>
+        </div>
+      </article>
+
+      <article class="card" id="38-operator-assessment-and-bulk-oversight" data-track="Track C — OSCAR Viewer Console Operations">
+        <div class="card-head">
+          <span class="badge">38</span>
+          <div>
+            <h2>Audit Operator Assessment, Bulk Adjudication Guardrails &amp; Oversight Reports</h2>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 44s · 2385.1 KiB · 1080p NVENC H.264 30 FPS</p>
+          </div>
+        </div>
+        <p class="summary">Use OSCAR's administrator-only Operator Oversight console (/national-view?tab=oversight and /users?tab=oversight) to audit per-operator triage latency, dwell times, bulk-adjudication ratios, rapid-burst clusters, Neutron bulk-clearance guardrails, monthly rollup backfill status, and streaming OPERATOR_ASSESSMENT audit reports in PDF, CSV, JSON, and Excel.</p>
+        <video controls width="1920" height="1080" preload="metadata" playsinline>
+          <source src="videos/38-operator-assessment-and-bulk-oversight.mp4" type="video/mp4" />
+          <track kind="captions" srclang="en" label="English" src="captions/38-operator-assessment-and-bulk-oversight.vtt" default>
+          <track kind="captions" srclang="es" label="Español" src="captions/es/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="fr" label="Français" src="captions/fr/38-operator-assessment-and-bulk-oversight.vtt">
+          <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/38-operator-assessment-and-bulk-oversight.vtt">
+        </video>
+        <ol class="steps">
+            <li>Open <strong>National (<code>/national-view</code>)</strong> and select the administrator <strong>Operator Oversight</strong> tab (<code>?tab=oversight</code>, also available under <strong>Users &amp; Access</strong>), then choose an evaluation window (<code>7d</code>, <code>30d</code>, <code>90d</code>, <code>1y</code>, or <code>All Time</code>).</li>
+            <li>Inspect the top KPI strip and <strong>Per-Operator Scorecard</strong> to audit active, historical, and automated (<code>EML</code>) accounts, P50/P90 triage latency, mean dwell time, bulk ratios, and attention flags (<code>Neutron Bulk Clearance</code>, <code>Rapid Burst</code>, <code>High Latency</code>).</li>
+            <li>Scroll to <strong>Recent Bulk &amp; Rapid-Burst Batches</strong> to verify multi-lane bulk justification trails, Neutron bulk confirmation badges, and overlapping fault or weather context tags.</li>
+            <li>Click <strong>Export Report (<code>/report</code>)</strong> to launch the streaming <strong>Operator Assessment &amp; Oversight (<code>OPERATOR_ASSESSMENT</code>)</strong> report generator and export audit packages in <strong>PDF</strong>, <strong>CSV</strong>, <strong>JSON</strong>, or <strong>Excel (<code>.xlsx</code>)</strong>.</li>
+        </ol>
+        <div class="links">
+          <a href="videos/38-operator-assessment-and-bulk-oversight.mp4" aria-label="MP4 Video — Module 38: Audit Operator Assessment, Bulk Adjudication Guardrails &amp; Oversight Reports">MP4 Video</a>
+          <a href="captions/38-operator-assessment-and-bulk-oversight.vtt" aria-label="WebVTT (.vtt) — Module 38: Audit Operator Assessment, Bulk Adjudication Guardrails &amp; Oversight Reports">WebVTT (.vtt)</a>
+          <a href="captions/38-operator-assessment-and-bulk-oversight.srt" aria-label="SubRip (.srt) — Module 38: Audit Operator Assessment, Bulk Adjudication Guardrails &amp; Oversight Reports">SubRip (.srt)</a>
+        </div>
+      </article>
+
+      <article class="card" id="39-multi-year-operational-analytics-and-fleet-benchmarking" data-track="Track C — OSCAR Viewer Console Operations">
+        <div class="card-head">
+          <span class="badge">39</span>
+          <div>
+            <h2>Analyze Multi-Year Operational Analytics, Uptime SLAs &amp; Cross-Site Fleet Benchmarks</h2>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 51.5s · 2939 KiB · 1080p NVENC H.264 30 FPS</p>
+          </div>
+        </div>
+        <p class="summary">Use OSCAR's Operational Analytics (?tab=analytics) and Fleet Benchmark (?tab=benchmark) tabs in National View (/national-view) to inspect sub-50 ms 10-year traffic and alarm-rate trends, 24×7 shift-staffing heatmaps, per-lane RPM and camera uptime SLAs, privacy-gated offline multi-site reliability aggregation, and live federated site reliability roll-ups.</p>
+        <video controls width="1920" height="1080" preload="metadata" playsinline>
+          <source src="videos/39-multi-year-operational-analytics-and-fleet-benchmarking.mp4" type="video/mp4" />
+          <track kind="captions" srclang="en" label="English" src="captions/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt" default>
+          <track kind="captions" srclang="es" label="Español" src="captions/es/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="fr" label="Français" src="captions/fr/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+          <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt">
+        </video>
+        <ol class="steps">
+            <li>Open <strong>National (<code>/national-view</code>)</strong> and select <strong>Operational Analytics (<code>?tab=analytics</code>)</strong>, then switch across <code>30d</code>, <code>90d</code>, <code>1y</code>, <code>5y</code>, and <code>10y</code> horizons built directly from persisted hourly rollups.</li>
+            <li>Review the four KPI SLA scorecards (<code>Occupancies &amp; Alarm Rate</code>, <code>RPM Uptime SLA</code>, <code>Camera Uptime SLA</code>, <code>Speed Compliance</code>), the 120-month <strong>Occupancy &amp; Alarm Rate Trend</strong> chart, the <strong>24×7 Shift-Staffing Heatmap</strong>, and the sortable <strong>Per-Lane Uptime SLA</strong> table.</li>
+            <li>Switch to <strong>Fleet Benchmark (<code>?tab=benchmark</code>)</strong> and click <strong>Include This Site's Voluntary Export</strong> or upload peer <code>oscar-fleet-reliability-*.json</code> packages to pass the zero-PII <strong>Privacy Redaction Gate</strong>.</li>
+            <li>Compare normalized per-1,000-hour reliability across <strong>Portal Equipment Models</strong>, <strong>Mobile Models &amp; Firmware</strong>, <strong>Climate Bands</strong>, <strong>Pseudonymous Site Comparisons</strong>, and the <strong>Federated Live Site Reliability Roll-Up</strong>.</li>
+        </ol>
+        <div class="links">
+          <a href="videos/39-multi-year-operational-analytics-and-fleet-benchmarking.mp4" aria-label="MP4 Video — Module 39: Analyze Multi-Year Operational Analytics, Uptime SLAs &amp; Cross-Site Fleet Benchmarks">MP4 Video</a>
+          <a href="captions/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt" aria-label="WebVTT (.vtt) — Module 39: Analyze Multi-Year Operational Analytics, Uptime SLAs &amp; Cross-Site Fleet Benchmarks">WebVTT (.vtt)</a>
+          <a href="captions/39-multi-year-operational-analytics-and-fleet-benchmarking.srt" aria-label="SubRip (.srt) — Module 39: Analyze Multi-Year Operational Analytics, Uptime SLAs &amp; Cross-Site Fleet Benchmarks">SubRip (.srt)</a>
+        </div>
+      </article>
+
+      <article class="card" id="40-visual-diagnostic-rule-editor-and-host-admin-console" data-track="Track C — OSCAR Viewer Console Operations">
+        <div class="card-head">
+          <span class="badge">40</span>
+          <div>
+            <h2>Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration</h2>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 57s · 3197.6 KiB · 1080p NVENC H.264 30 FPS</p>
+          </div>
+        </div>
+        <p class="summary">Use OSCAR's Visual Predictive Maintenance Rule &amp; Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded numeric parameters across all 20 built-in diagnostic rules without hand-editing JSON, then open the detached Zero-SSH Host Administration Console (/health?tab=infrastructure) to confirm zero-docker.sock security, inspect allowlisted host operations, and audit recent task history.</p>
+        <video controls width="1920" height="1080" preload="metadata" playsinline>
+          <source src="videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4" type="video/mp4" />
+          <track kind="captions" srclang="en" label="English" src="captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt" default>
+          <track kind="captions" srclang="es" label="Español" src="captions/es/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="fr" label="Français" src="captions/fr/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+          <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt">
+        </video>
+        <ol class="steps">
+            <li>Open <strong>Runtime Extensions (<code>/extensions</code>)</strong> and select <strong>Predictive Maintenance</strong> to inspect all <strong>20 built-in rules</strong> inside the <strong>Visual Predictive Maintenance Rule &amp; Threshold Editor</strong>.</li>
+            <li>Search or filter rules (<code>All</code>, <code>Modified</code>, <code>Disabled</code>), adjust enable toggles or bounded <code>[min, max]</code> numeric thresholds with live validation, and click <strong>Save Rules</strong> (or <strong>Reset All to Defaults</strong>) to store an upgrade-safe delta-only pack.</li>
+            <li>Open <strong>Status of Health -&gt; Host, Power &amp; Rules (<code>/health?tab=infrastructure</code>)</strong> and locate the <strong>Zero-SSH Host Administration Console</strong> to confirm the <strong>Connected</strong> bridge badge and zero-<code>docker.sock</code> architecture indicator.</li>
+            <li>Expand allowlisted host operations (<code>UPS Power Policy</code>, <code>Cold-Tier Archive &amp; Legal Holds</code>, <code>Host Readiness &amp; Logs</code>, <code>Sensor-LAN Discovery</code>, <code>Zero-Trust Hub &amp; CAS Proxy</code>) and open <strong>Recent Host-Admin Tasks</strong> to audit completed actions.</li>
+        </ol>
+        <div class="links">
+          <a href="videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4" aria-label="MP4 Video — Module 40: Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration">MP4 Video</a>
+          <a href="captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt" aria-label="WebVTT (.vtt) — Module 40: Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration">WebVTT (.vtt)</a>
+          <a href="captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt" aria-label="SubRip (.srt) — Module 40: Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration">SubRip (.srt)</a>
         </div>
       </article>
   </main>

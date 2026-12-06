@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:10,640
+Ouvrez Suivi des opérateurs dans Vue nationale et choisissez une
+période pour auditer latence, taux groupés et garde-fous neutrons.
+
+2
+00:00:11,100 --> 00:00:20,861
+Triez et filtrez le Tableau de bord par opérateur pour examiner
+comptes actifs, historiques et EML, temps d’étude et alertes.
+
+3
+00:00:21,383 --> 00:00:30,723
+Consultez Lots groupés et rafales récentes pour vérifier les badges
+neutrons groupés et le contexte de défaut ou météo.
+
+4
+00:00:33,706 --> 00:00:43,466
+Cliquez sur Exporter le rapport pour générer l’Évaluation des
+opérateurs en PDF, CSV, JSON ou Excel avec aperçu intégré.

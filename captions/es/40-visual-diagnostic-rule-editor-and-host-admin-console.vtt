@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.800
+Abra Extensiones de ejecución y elija Mantenimiento predictivo
+para ver las 20 reglas integradas en el Editor visual de reglas.
+
+2
+00:00:09.840 --> 00:00:21.501
+Busque reglas, active interruptores o ajuste umbrales acotados
+con validación en vivo antes de guardar el paquete delta.
+
+3
+00:00:24.158 --> 00:00:35.178
+En Estado de salud -> Servidor, energía y reglas, verifique que la
+Consola sin SSH esté Conectada sin acceso a docker.sock.
+
+4
+00:00:36.681 --> 00:00:45.182
+Despliegue tareas permitidas —prueba UPS, verificación de archivo
+y retenciones legales— directamente desde el navegador.
+
+5
+00:00:46.667 --> 00:00:56.427
+Revise Tareas recientes de administración del host para auditar
+ejecuciones de diagnóstico, archivo y telemetría completadas.

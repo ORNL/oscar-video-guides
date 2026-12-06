@@ -1,0 +1,24 @@
+1
+00:00:00,040 --> 00:00:10,640
+Abra Analítica operativa en Vista nacional y elija 10 años para
+cargar 120 meses de tráfico, tasas de alarma y SLA al instante.
+
+2
+00:00:11,162 --> 00:00:20,923
+Examine el Mapa de calor de turnos 24×7 y la tabla de SLA por
+carril para ubicar horas pico y disponibilidad de cada carril.
+
+3
+00:00:21,725 --> 00:00:31,486
+Cambie a Comparativa de flota, incluya la exportación voluntaria
+local y cargue archivos JSON de otros sitios sin conexión.
+
+4
+00:00:32,349 --> 00:00:41,270
+Verifique el control de privacidad sin PII y compare la fiabilidad
+por 1.000 horas entre modelos de pórtico y firmware móvil.
+
+5
+00:00:41,777 --> 00:00:50,696
+Desplácese para comparar bandas climáticas, sitios seudonimizados
+y el Resumen federado en vivo de fiabilidad por sitio.
