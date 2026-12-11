@@ -1,16 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:11.481
-在 Windows 11 + WSL 2 上运行 oscar.bat host-check 与
-prepare-host 调优全天候运行，并用 oscar-remote-access.ps1 接入 TLS 443。
+00:00:00.040 --> 00:00:10.221
+在 Windows 11 运行 oscar.bat prepare-host 与 migrate-wsl 部署原生
+OSCAR-Linux WSL 2，并配置出站 TLS 443 零信任隧道。
 
 2
-00:00:11.521 --> 00:00:26.281
-将 Windows 11 WSL 2 节点控制在 1–8 条通道（如 6 条全量 OCR）
-以避免 Hyper-V TCP 采样堆积；25–50 条 OCR 通道请用 Ubuntu 24.04 裸机。
+00:00:10.261 --> 00:00:20.401
+通过开始菜单或 oscar.bat maintenance-gui 启动 OSCAR Maintenance Utility，
+执行引导补丁、受控重启、VHDX 压缩与排队升级。
 
 3
-00:00:26.321 --> 00:00:54.123
-在 SensorHub Admin 中检查合适规模的 config.csv 路径，
-并验证 Lane50 上的平滑 5 Hz 伽马/中子波形与实时画面。
+00:00:20.441 --> 00:00:33.101
+Windows 11 WSL 2 建议配置 1-8 条 OCR 车道（已验证 6 条）以避免
+Hyper-V TCP 抖动；25-50 条 OCR 车道请部署在 Ubuntu Server 裸机。
+
+4
+00:00:42.540 --> 00:00:52.300
+在合理配额的 Lane50 页面验证平滑的 5 Hz 伽马与中子波形
+以及实时 1080p 摄像头画面。

@@ -1,26 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.800
-Ouvrez Extensions d’exécution puis Maintenance prédictive pour
-afficher les 20 règles intégrées dans l’Éditeur visuel.
+00:00:00.040 --> 00:00:09.802
+Ouvrez Extensions d'exécution puis Maintenance prédictive pour
+inspecter les 20 règles intégrées dans l'éditeur visuel.
 
 2
-00:00:09.840 --> 00:00:21.501
-Recherchez des règles, activez les interrupteurs ou ajustez les
-seuils bornés avec validation directe avant d’enregistrer.
+00:00:09.842 --> 00:00:21.590
+Recherchez des règles, basculez des options ou ajustez les seuils
+bornés avec validation en direct avant d'enregistrer le delta.
 
 3
-00:00:24.158 --> 00:00:35.178
-Dans État de santé -> Hôte, alimentation et règles, vérifiez que
-la Console hôte sans SSH est Connectée sans docker.sock.
+00:00:23.685 --> 00:00:35.125
+Dans État de santé -> Hôte, énergie et règles, vérifiez l'espace
+VHDX utilisé/récupérable et le guide de maintenance Windows.
 
 4
-00:00:36.681 --> 00:00:45.182
-Dépliez les actions autorisées — test UPS, vérification d’archive
-et gels légaux — directement depuis le navigateur.
+00:00:45.199 --> 00:00:56.220
+Ouvrez Préparation, stockage WSL et journaux pour lancer un
+compactage VHDX annulable ou lire les journaux expurgés.
 
 5
-00:00:46.667 --> 00:00:56.427
-Consultez Tâches d’administration hôte récentes pour auditer les
-contrôles hôte, archives et relevés avec acteur et résumé.
+00:00:57.718 --> 00:01:07.899
+Consultez les Tâches récentes d'administration hôte pour auditer
+acteur, état et résumé des contrôles, archives et compactages.

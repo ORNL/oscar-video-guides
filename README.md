@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Active Development Notice:** This repository is part of [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. Features, workflows, and UI elements may evolve between releases; please report issues or feedback via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.3.0 (Ramen)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.4.6 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -62,7 +62,7 @@ All 40 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 20 | [Federate Multi-Site Nodes, Search Vehicles Across Portals & Generate Reports](#20-multi-node-federation-vehicle-search-and-report) ([MP4](videos/20-multi-node-federation-vehicle-search-and-report.mp4)) | Track C | 90s | 4423.5 KiB | [VTT](captions/20-multi-node-federation-vehicle-search-and-report.vtt) · [SRT](captions/20-multi-node-federation-vehicle-search-and-report.srt) |
 | 21 | [Onboard Authentik SSO Passkey Users & Revoke Access Across All Layers](#21-federated-sso-passkey-onboarding-and-revocation) ([MP4](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4)) | Track C | 60.5s | 2558.5 KiB | [VTT](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT](captions/21-federated-sso-passkey-onboarding-and-revocation.srt) |
 | 22 | [Install, Configure & Run the End-to-End OSCAR Regression Suite](#22-regression-suite-setup-and-certification) ([MP4](videos/22-regression-suite-setup-and-certification.mp4)) | Track D | 42.5s | 1748.3 KiB | [VTT](captions/22-regression-suite-setup-and-certification.vtt) · [SRT](captions/22-regression-suite-setup-and-certification.srt) |
-| 23 | [Prepare Windows 11 WSL 2 Hosts & Right-Size 100% Per-Lane OCR](#23-windows-wsl2-host-readiness-and-ocr-scaling) ([MP4](videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4)) | Track D | 55s | 13167.7 KiB | [VTT](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt) · [SRT](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt) |
+| 23 | [Prepare Windows 11 WSL 2 Hosts, Run GUI Maintenance & Right-Size 100% OCR](#23-windows-wsl2-host-readiness-and-ocr-scaling) ([MP4](videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4)) | Track D | 53s | 6057.2 KiB | [VTT](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt) · [SRT](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt) |
 | 24 | [Manage Continual & Occasional USB NVMe Backups & Safe Field Eject](#24-continual-and-occasional-usb-backups) ([MP4](videos/24-continual-and-occasional-usb-backups.mp4)) | Track C | 43.5s | 1570.8 KiB | [VTT](captions/24-continual-and-occasional-usb-backups.vtt) · [SRT](captions/24-continual-and-occasional-usb-backups.srt) |
 | 25 | [Swap Pluggable OCR Packs & Air-Gapped Regional .pmtiles Basemaps](#25-pluggable-runtime-extensions-and-pmtiles) ([MP4](videos/25-pluggable-runtime-extensions-and-pmtiles.mp4)) | Track C | 48s | 2039.9 KiB | [VTT](captions/25-pluggable-runtime-extensions-and-pmtiles.vtt) · [SRT](captions/25-pluggable-runtime-extensions-and-pmtiles.srt) |
 | 26 | [Stage Ubuntu 24.04 Off-Site & Cut Over to Air-Gapped Portal Subnets](#26-ubuntu-hotel-staging-and-airgapped-cutover) ([MP4](videos/26-ubuntu-hotel-staging-and-airgapped-cutover.mp4)) | Track D | 33.5s | 1007.3 KiB | [VTT](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt) · [SRT](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.srt) |
@@ -79,7 +79,7 @@ All 40 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 37 | [Triage Predictive Subsystem Health, Post-Maintenance Verification & Fleet Matrix](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 71s | 5693.2 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
 | 38 | [Audit Operator Assessment, Bulk Adjudication Guardrails & Oversight Reports](#38-operator-assessment-and-bulk-oversight) ([MP4](videos/38-operator-assessment-and-bulk-oversight.mp4)) | Track C | 44s | 2385.1 KiB | [VTT](captions/38-operator-assessment-and-bulk-oversight.vtt) · [SRT](captions/38-operator-assessment-and-bulk-oversight.srt) |
 | 39 | [Analyze Multi-Year Operational Analytics, Uptime SLAs & Cross-Site Fleet Benchmarks](#39-multi-year-operational-analytics-and-fleet-benchmarking) ([MP4](videos/39-multi-year-operational-analytics-and-fleet-benchmarking.mp4)) | Track C | 51.5s | 2939 KiB | [VTT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt) · [SRT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.srt) |
-| 40 | [Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration](#40-visual-diagnostic-rule-editor-and-host-admin-console) ([MP4](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4)) | Track C | 57s | 3197.6 KiB | [VTT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt) |
+| 40 | [Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration](#40-visual-diagnostic-rule-editor-and-host-admin-console) ([MP4](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4)) | Track C | 68.5s | 3358.9 KiB | [VTT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -454,14 +454,14 @@ Use OSCAR's Operational Analytics (?tab=analytics) and Fleet Benchmark (?tab=ben
 <a id="40-visual-diagnostic-rule-editor-and-host-admin-console"></a>
 ### 40. Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration
 
-Use OSCAR's Visual Predictive Maintenance Rule & Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded numeric parameters across all 20 built-in diagnostic rules without hand-editing JSON, then open the detached Zero-SSH Host Administration Console (/health?tab=infrastructure) to confirm zero-docker.sock security, inspect allowlisted host operations, and audit recent task history.
+Use OSCAR's Visual Predictive Maintenance Rule & Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded numeric parameters across all 20 built-in diagnostic rules without hand-editing JSON, then open Status of Health -> Host, Power & Rules (/health?tab=infrastructure) to inspect live Windows WSL VHDX storage slack and Maintenance Guidance, open cancelable VHDX compaction and redacted System Logs in the Zero-SSH Host Administration Console, and audit recent task history.
 
-- **Video:** [Watch `40-visual-diagnostic-rule-editor-and-host-admin-console.mp4` (57s, 3197.6 KiB)](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4) · [WebVTT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt)
+- **Video:** [Watch `40-visual-diagnostic-rule-editor-and-host-admin-console.mp4` (68.5s, 3358.9 KiB)](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4) · [WebVTT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt)
 
 1. Open **Runtime Extensions (`/extensions`)** and select **Predictive Maintenance** to inspect all **20 built-in rules** inside the **Visual Predictive Maintenance Rule & Threshold Editor**.
 2. Search or filter rules (`All`, `Modified`, `Disabled`), adjust enable toggles or bounded `[min, max]` numeric thresholds with live validation, and click **Save Rules** (or **Reset All to Defaults**) to store an upgrade-safe delta-only pack.
-3. Open **Status of Health -> Host, Power & Rules (`/health?tab=infrastructure`)** and locate the **Zero-SSH Host Administration Console** to confirm the **Connected** bridge badge and zero-`docker.sock` architecture indicator.
-4. Expand allowlisted host operations (`UPS Power Policy`, `Cold-Tier Archive & Legal Holds`, `Host Readiness & Logs`, `Sensor-LAN Discovery`, `Zero-Trust Hub & CAS Proxy`) and open **Recent Host-Admin Tasks** to audit completed actions.
+3. Open **Status of Health -> Host, Power & Rules (`/health?tab=infrastructure`)** to inspect **Host Hardware & Storage Health** (including live Windows `wsl-native` VHDX `ext4` used vs. reclaimable slack, inode %, and **Windows Host Maintenance Guidance** when guest patching or restarts are due).
+4. In the **Zero-SSH Host Administration Console**, verify **Connected** zero-`docker.sock` status, expand **Host Readiness, Hardware Telemetry & Redacted Container Logs** to review cancelable **Compact WSL Virtual Disk...** guardrails and redacted container logs, and audit **Recent Host-Admin Tasks**.
 
 ## Track D — End-to-End Regression & Multi-OS Capacity Scaling
 
@@ -478,15 +478,16 @@ Install ORNL/oscar-regression, run all 246 offline unit tests, configure .env ca
 4. Review `results/<UTC-timestamp>-<runner>/summary.md`, `functional-results.csv`, `performance.csv`, `storage-performance.csv`, `errors.csv`, and `evidence/` screenshots (`exit 0` requires `0` incorrect checks).
 
 <a id="23-windows-wsl2-host-readiness-and-ocr-scaling"></a>
-### 23. Prepare Windows 11 WSL 2 Hosts & Right-Size 100% Per-Lane OCR
+### 23. Prepare Windows 11 WSL 2 Hosts, Run GUI Maintenance & Right-Size 100% OCR
 
-Prepare unattended 24/7 Windows 11 + WSL 2 hosts with oscar.bat prepare-host, attach outbound Zero-Trust tunnels, and size 100% Container & License Plate OCR cleanly (6 OCR lanes on Windows 11 WSL 2 vs. 50 OCR lanes on Ubuntu Server 24.04 bare-metal) without 5 Hz RPM sample bunching.
+Prepare unattended 24/7 Windows 11 hosts with native OSCAR-Linux WSL 2 (zero Docker Desktop), run guided maintenance and queued upgrades through the dedicated-admin OSCAR Maintenance Utility (with multi-admin S4U Broker support), and size 100% Container & License Plate OCR cleanly (1–8 lanes on Windows WSL 2 vs. 25–50 lanes on Ubuntu Server bare-metal).
 
-- **Video:** [Watch `23-windows-wsl2-host-readiness-and-ocr-scaling.mp4` (55s, 13167.7 KiB)](videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4) · [WebVTT Captions](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt) · [SRT Captions](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt)
+- **Video:** [Watch `23-windows-wsl2-host-readiness-and-ocr-scaling.mp4` (53s, 6057.2 KiB)](videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4) · [WebVTT Captions](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt) · [SRT Captions](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt)
 
-1. On Windows 11 x86-64 (Administrator PowerShell 5.1), run `.\oscar.bat host-check` and `.\oscar.bat prepare-host` to enable High Performance AC power, disable sleep/USB suspend, and write bounded `%USERPROFILE%\.wslconfig` limits.
-2. Attach firewalled portals outbound over TLS `443` via `.\oscar-remote-access.ps1 configure` (Windows) or `sudo bash oscar-remote-access.sh configure` (Ubuntu).
-3. When enabling `100%` per-lane Container & License Plate OCR (`ocrConfig.enabled = true`), size Windows 11 + WSL 2 deployments to `1–8` lanes (`6` lanes validated) for smooth `200 ms` (`5 Hz`) radiation plots, and deploy `25–50` OCR lanes on Ubuntu Server 24.04 bare-metal.
+1. On Windows 11 x86-64 (Administrator PowerShell 5.1), run `.\oscar.bat host-check`, `.\oscar.bat prepare-host`, and `.\oscar.bat migrate-wsl` to provision dedicated non-sparse `OSCAR-Linux` WSL 2 with native Docker Engine (no Docker Desktop) and connect outbound TLS `443` via `.\oscar-remote-access.ps1 configure`.
+2. Launch **OSCAR Maintenance Utility** from the All-Users Start Menu (UAC elevation) or `.\oscar.bat maintenance-gui` to patch the `OSCAR-Linux` guest OS, perform controlled restarts, compact the VHDX safely, run offline bundle upgrades with `WAITING_FOR_BACKUP` queuing, or export Support Bundles (including multi-admin `S4U` Broker execution via `OSCAR-Maintenance-Worker`).
+3. When enabling `100%` per-lane Container & License Plate OCR (`ocrConfig.enabled = true`), size Windows 11 WSL 2 deployments to `1–8` lanes (`6` lanes validated) for smooth `200 ms` (`5 Hz`) radiation plots, and deploy `25–50` OCR lanes on Ubuntu Server 24.04/26.04 LTS bare-metal.
+4. Verify smooth `5 Hz` Gamma and Neutron waveforms alongside live `1080p` camera video on a right-sized lane.
 
 <a id="26-ubuntu-hotel-staging-and-airgapped-cutover"></a>
 ### 26. Stage Ubuntu 24.04 Off-Site & Cut Over to Air-Gapped Portal Subnets

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OSCAR 4.2.0 (Ramen) How-To Video Guides</title>
+  <title>OSCAR 4.4.6 (Gelato) How-To Video Guides</title>
   <style>
     :root {
       color-scheme: dark;
@@ -115,7 +115,7 @@
 </head>
 <body>
   <header>
-    <h1>OSCAR 4.2.0 (Ramen) How-To Video Guides</h1>
+    <h1>OSCAR 4.4.6 (Gelato) How-To Video Guides</h1>
     <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 11-language (English, Español, Français, Ελληνικά, 中文, हिन्दी, العربية, বাংলা, Português, Русский, اردو) closed captions and sequential step references.</p>
     <div class="caption-bar">
       <label for="caption-lang-select">Caption Language:</label>
@@ -926,11 +926,11 @@
         <div class="card-head">
           <span class="badge">23</span>
           <div>
-            <h2>Prepare Windows 11 WSL 2 Hosts &amp; Right-Size 100% Per-Lane OCR</h2>
-            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 55s · 13167.7 KiB · 1080p NVENC H.264 30 FPS</p>
+            <h2>Prepare Windows 11 WSL 2 Hosts, Run GUI Maintenance &amp; Right-Size 100% OCR</h2>
+            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 53s · 6057.2 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Prepare unattended 24/7 Windows 11 + WSL 2 hosts with oscar.bat prepare-host, attach outbound Zero-Trust tunnels, and size 100% Container &amp; License Plate OCR cleanly (6 OCR lanes on Windows 11 WSL 2 vs. 50 OCR lanes on Ubuntu Server 24.04 bare-metal) without 5 Hz RPM sample bunching.</p>
+        <p class="summary">Prepare unattended 24/7 Windows 11 hosts with native OSCAR-Linux WSL 2 (zero Docker Desktop), run guided maintenance and queued upgrades through the dedicated-admin OSCAR Maintenance Utility (with multi-admin S4U Broker support), and size 100% Container &amp; License Plate OCR cleanly (1–8 lanes on Windows WSL 2 vs. 25–50 lanes on Ubuntu Server bare-metal).</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt" default>
@@ -946,14 +946,15 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
         </video>
         <ol class="steps">
-            <li>On Windows 11 x86-64 (Administrator PowerShell 5.1), run <code>.\oscar.bat host-check</code> and <code>.\oscar.bat prepare-host</code> to enable High Performance AC power, disable sleep/USB suspend, and write bounded <code>%USERPROFILE%\.wslconfig</code> limits.</li>
-            <li>Attach firewalled portals outbound over TLS <code>443</code> via <code>.\oscar-remote-access.ps1 configure</code> (Windows) or <code>sudo bash oscar-remote-access.sh configure</code> (Ubuntu).</li>
-            <li>When enabling <code>100%</code> per-lane Container &amp; License Plate OCR (<code>ocrConfig.enabled = true</code>), size Windows 11 + WSL 2 deployments to <code>1–8</code> lanes (<code>6</code> lanes validated) for smooth <code>200 ms</code> (<code>5 Hz</code>) radiation plots, and deploy <code>25–50</code> OCR lanes on Ubuntu Server 24.04 bare-metal.</li>
+            <li>On Windows 11 x86-64 (Administrator PowerShell 5.1), run <code>.\oscar.bat host-check</code>, <code>.\oscar.bat prepare-host</code>, and <code>.\oscar.bat migrate-wsl</code> to provision dedicated non-sparse <code>OSCAR-Linux</code> WSL 2 with native Docker Engine (no Docker Desktop) and connect outbound TLS <code>443</code> via <code>.\oscar-remote-access.ps1 configure</code>.</li>
+            <li>Launch <strong>OSCAR Maintenance Utility</strong> from the All-Users Start Menu (UAC elevation) or <code>.\oscar.bat maintenance-gui</code> to patch the <code>OSCAR-Linux</code> guest OS, perform controlled restarts, compact the VHDX safely, run offline bundle upgrades with <code>WAITING_FOR_BACKUP</code> queuing, or export Support Bundles (including multi-admin <code>S4U</code> Broker execution via <code>OSCAR-Maintenance-Worker</code>).</li>
+            <li>When enabling <code>100%</code> per-lane Container &amp; License Plate OCR (<code>ocrConfig.enabled = true</code>), size Windows 11 WSL 2 deployments to <code>1–8</code> lanes (<code>6</code> lanes validated) for smooth <code>200 ms</code> (<code>5 Hz</code>) radiation plots, and deploy <code>25–50</code> OCR lanes on Ubuntu Server 24.04/26.04 LTS bare-metal.</li>
+            <li>Verify smooth <code>5 Hz</code> Gamma and Neutron waveforms alongside live <code>1080p</code> camera video on a right-sized lane.</li>
         </ol>
         <div class="links">
-          <a href="videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4" aria-label="MP4 Video — Module 23: Prepare Windows 11 WSL 2 Hosts &amp; Right-Size 100% Per-Lane OCR">MP4 Video</a>
-          <a href="captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt" aria-label="WebVTT (.vtt) — Module 23: Prepare Windows 11 WSL 2 Hosts &amp; Right-Size 100% Per-Lane OCR">WebVTT (.vtt)</a>
-          <a href="captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt" aria-label="SubRip (.srt) — Module 23: Prepare Windows 11 WSL 2 Hosts &amp; Right-Size 100% Per-Lane OCR">SubRip (.srt)</a>
+          <a href="videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4" aria-label="MP4 Video — Module 23: Prepare Windows 11 WSL 2 Hosts, Run GUI Maintenance &amp; Right-Size 100% OCR">MP4 Video</a>
+          <a href="captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt" aria-label="WebVTT (.vtt) — Module 23: Prepare Windows 11 WSL 2 Hosts, Run GUI Maintenance &amp; Right-Size 100% OCR">WebVTT (.vtt)</a>
+          <a href="captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt" aria-label="SubRip (.srt) — Module 23: Prepare Windows 11 WSL 2 Hosts, Run GUI Maintenance &amp; Right-Size 100% OCR">SubRip (.srt)</a>
         </div>
       </article>
 
@@ -1537,10 +1538,10 @@
           <span class="badge">40</span>
           <div>
             <h2>Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 57s · 3197.6 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 68.5s · 3358.9 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Use OSCAR's Visual Predictive Maintenance Rule &amp; Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded numeric parameters across all 20 built-in diagnostic rules without hand-editing JSON, then open the detached Zero-SSH Host Administration Console (/health?tab=infrastructure) to confirm zero-docker.sock security, inspect allowlisted host operations, and audit recent task history.</p>
+        <p class="summary">Use OSCAR's Visual Predictive Maintenance Rule &amp; Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded numeric parameters across all 20 built-in diagnostic rules without hand-editing JSON, then open Status of Health -&gt; Host, Power &amp; Rules (/health?tab=infrastructure) to inspect live Windows WSL VHDX storage slack and Maintenance Guidance, open cancelable VHDX compaction and redacted System Logs in the Zero-SSH Host Administration Console, and audit recent task history.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt" default>
@@ -1558,8 +1559,8 @@
         <ol class="steps">
             <li>Open <strong>Runtime Extensions (<code>/extensions</code>)</strong> and select <strong>Predictive Maintenance</strong> to inspect all <strong>20 built-in rules</strong> inside the <strong>Visual Predictive Maintenance Rule &amp; Threshold Editor</strong>.</li>
             <li>Search or filter rules (<code>All</code>, <code>Modified</code>, <code>Disabled</code>), adjust enable toggles or bounded <code>[min, max]</code> numeric thresholds with live validation, and click <strong>Save Rules</strong> (or <strong>Reset All to Defaults</strong>) to store an upgrade-safe delta-only pack.</li>
-            <li>Open <strong>Status of Health -&gt; Host, Power &amp; Rules (<code>/health?tab=infrastructure</code>)</strong> and locate the <strong>Zero-SSH Host Administration Console</strong> to confirm the <strong>Connected</strong> bridge badge and zero-<code>docker.sock</code> architecture indicator.</li>
-            <li>Expand allowlisted host operations (<code>UPS Power Policy</code>, <code>Cold-Tier Archive &amp; Legal Holds</code>, <code>Host Readiness &amp; Logs</code>, <code>Sensor-LAN Discovery</code>, <code>Zero-Trust Hub &amp; CAS Proxy</code>) and open <strong>Recent Host-Admin Tasks</strong> to audit completed actions.</li>
+            <li>Open <strong>Status of Health -&gt; Host, Power &amp; Rules (<code>/health?tab=infrastructure</code>)</strong> to inspect <strong>Host Hardware &amp; Storage Health</strong> (including live Windows <code>wsl-native</code> VHDX <code>ext4</code> used vs. reclaimable slack, inode %, and <strong>Windows Host Maintenance Guidance</strong> when guest patching or restarts are due).</li>
+            <li>In the <strong>Zero-SSH Host Administration Console</strong>, verify <strong>Connected</strong> zero-<code>docker.sock</code> status, expand <strong>Host Readiness, Hardware Telemetry &amp; Redacted Container Logs</strong> to review cancelable <strong>Compact WSL Virtual Disk...</strong> guardrails and redacted container logs, and audit <strong>Recent Host-Admin Tasks</strong>.</li>
         </ol>
         <div class="links">
           <a href="videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4" aria-label="MP4 Video — Module 40: Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration">MP4 Video</a>
