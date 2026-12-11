@@ -1,24 +1,24 @@
 1
-00:00:00,040 --> 00:00:09,800
-Abra Extensões de Execução e escolha Manutenção Preditiva
-para inspecionar as 20 regras no Editor Visual de Regras.
+00:00:00,040 --> 00:00:09,802
+Abra Extensões em execução e selecione Manutenção preditiva para
+inspecionar todas as 20 regras integradas no Editor visual.
 
 2
-00:00:09,840 --> 00:00:21,501
-Pesquise regras, alterne chaves ou ajuste limites numéricos
-com validação ao vivo antes de salvar o pacote delta.
+00:00:09,842 --> 00:00:21,590
+Pesquise regras, alterne chaves ou ajuste limites numéricos com
+validação ao vivo antes de salvar o pacote somente delta.
 
 3
-00:00:24,158 --> 00:00:35,178
-Em Estado de Saúde -> Host, Energia e Regras, confirme o
-Console Zero-SSH Conectado sem acesso a docker.sock.
+00:00:23,685 --> 00:00:35,125
+Em Status de saúde -> Host, energia e regras, inspecione o espaço
+WSL VHDX usado vs. recuperável e a Orientação de manutenção Windows.
 
 4
-00:00:36,681 --> 00:00:45,182
-Expanda operações permitidas — testes de UPS, validação de
-arquivos e retenções legais — diretamente pelo navegador.
+00:00:45,199 --> 00:00:56,220
+Abra Prontidão, armazenamento WSL e logs para revisar compactação
+VHDX cancelável ou consultar logs redigidos dos contêineres.
 
 5
-00:00:46,667 --> 00:00:56,427
-Inspecione Tarefas Recentes do Host para auditar execuções
-de host-check, arquivo e telemetria com autor e resumo.
+00:00:57,718 --> 00:01:07,899
+Inspecione Tarefas recentes do host para auditar ator, estado e
+resumo de host-check, arquivo, compactação e telemetria.

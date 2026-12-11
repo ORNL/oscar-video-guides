@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.800
+00:00:00.040 --> 00:00:09.802
 Open Runtime Extensions and select Predictive Maintenance to inspect all 20 built-in rules in the Visual Rule Editor.
 
 2
-00:00:09.840 --> 00:00:21.501
+00:00:09.842 --> 00:00:21.590
 Search rules, toggle switches, or tune bounded numeric thresholds with live validation before saving a delta-only pack.
 
 3
-00:00:24.158 --> 00:00:35.178
-In Status of Health -> Host, Power & Rules, verify the Zero-SSH Host Administration Console is Connected with zero docker.sock access.
+00:00:23.685 --> 00:00:35.125
+In Status of Health -> Host, Power & Rules, inspect live WSL VHDX used vs. reclaimable slack and Windows Host Maintenance Guidance.
 
 4
-00:00:36.681 --> 00:00:45.182
-Expand allowlisted host operations—including UPS dry-runs, archive verification, and legal holds—directly from the browser.
+00:00:45.199 --> 00:00:56.220
+Open Host Readiness, WSL Storage & Logs to review VHDX compaction guardrails, queue a cancelable compact, or inspect redacted container logs.
 
 5
-00:00:46.667 --> 00:00:56.427
-Inspect Recent Host-Admin Tasks to audit completed host-check, archive, and telemetry runs with actor, state, and output summary.
+00:00:57.718 --> 00:01:07.899
+Inspect Recent Host-Admin Tasks to audit completed host-check, archive, compaction, and telemetry runs with actor, state, and output summary.

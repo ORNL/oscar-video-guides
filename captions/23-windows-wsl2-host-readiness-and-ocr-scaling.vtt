@@ -1,13 +1,17 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:11.481
-On Windows 11 + WSL 2, run oscar.bat host-check and prepare-host for 24/7 power/WSL tuning, and attach outbound TLS 443 via oscar-remote-access.ps1.
+00:00:00.040 --> 00:00:10.221
+On Windows 11, run oscar.bat prepare-host and migrate-wsl to deploy native OSCAR-Linux WSL 2, and attach outbound TLS 443.
 
 2
-00:00:11.521 --> 00:00:26.281
-Size Windows 11 WSL 2 nodes to 1–8 lanes (such as 6 lanes at 100% OCR) to avoid Hyper-V TCP sample bunching; use Ubuntu 24.04 bare-metal for 25–50 OCR lanes.
+00:00:10.261 --> 00:00:20.401
+Launch OSCAR Maintenance Utility from Start Menu or oscar.bat maintenance-gui for guided patching, guest restarts, VHDX compaction, and upgrades.
 
 3
-00:00:26.321 --> 00:00:54.123
-Review the right-sized config.csv path in SensorHub Admin and verify smooth 5 Hz Gamma and Neutron waveforms with live camera video on Lane50.
+00:00:20.441 --> 00:00:33.101
+Size Windows 11 WSL 2 hosts to 1-8 OCR lanes (6 validated) to avoid Hyper-V TCP bunching; deploy 25-50 OCR lanes on Ubuntu Server bare-metal.
+
+4
+00:00:42.540 --> 00:00:52.300
+Verify smooth 5 Hz Gamma and Neutron waveforms alongside live 1080p camera video on a right-sized Lane50 deployment.
