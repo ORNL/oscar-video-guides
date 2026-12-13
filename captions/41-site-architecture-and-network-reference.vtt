@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.801
+Open /admin/?tab=siteReference to inspect Level 1: Zero-Secret Verified status, site KPIs, and the live SVG Site Topology Diagram.
+
+2
+00:00:09.841 --> 00:00:20.823
+Scroll through Level 2 (Operational Views & gates) and Level 3 (complete sanitized RPM, camera, WebRelay, and Cargo UFF device inventory).
+
+3
+00:00:20.863 --> 00:00:31.869
+Review Level 4 (host infrastructure, port boundary matrix, accounts-by-role) and export print-ready HTML, PDF, or JSON in one click.
+
+4
+00:00:32.137 --> 00:00:41.897
+Run oscar.sh site-reference or oscar.bat site-reference from the host CLI to generate scrubbed JSON and printable HTML packets.

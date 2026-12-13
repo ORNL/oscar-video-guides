@@ -1,16 +1,13 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.801
-Configure PatrolRS350 como Sistema Detector Móvel conectado
-à mochila RS-350 (sem câmeras de portal ou ocupação longa).
+00:00:00.040 --> 00:00:10.641
+Configure o PatrolRS350 na aba Detectores Móveis em /admin/ com conexão RS-350 Backpack (sem câmeras de pórtico ou campos de ocupação estendida).
 
 2
-00:00:10.433 --> 00:00:20.791
-Abra o Mapa (/map) para rastrear o marcador móvel PatrolRS350
-e a trilha GPS ao vivo junto às faixas do portal.
+00:00:11.438 --> 00:00:21.757
+Abra o Mapa (/map) para rastrear o marcador móvel PatrolRS350 e a trilha GPS ao vivo junto às faixas do portal.
 
 3
-00:00:33.562 --> 00:00:47.285
-Abra Visão da Faixa (/lane-view) do PatrolRS350 para ver status
-LIVE, coordenadas GPS, contagens gama/nêutron e espectro 1.024.
+00:00:24.962 --> 00:00:38.717
+Abra Visão da Faixa (/lane-view) do PatrolRS350 para ver status LIVE, coordenadas GPS, contagens gama/nêutron e espectro 1.024.

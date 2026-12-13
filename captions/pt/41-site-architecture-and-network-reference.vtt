@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.801
+Abra /admin/?tab=siteReference para inspecionar o Nível 1: status Sem Segredos Verificado, KPIs do local e diagrama SVG de topologia.
+
+2
+00:00:09.841 --> 00:00:20.823
+Percorra o Nível 2 (Visões Operacionais e portões) e o Nível 3 (inventário sanitizado completo de RPMs, câmeras, WebRelay e Cargo UFF).
+
+3
+00:00:20.863 --> 00:00:31.869
+Revise o Nível 4 (infraestrutura do host, matriz de portas, contas por função) e exporte HTML imprimível, PDF ou JSON em um clique.
+
+4
+00:00:32.137 --> 00:00:41.897
+Execute oscar.sh site-reference ou oscar.bat site-reference na CLI do host para gerar pacotes JSON e HTML sanitizados.

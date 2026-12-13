@@ -2,20 +2,16 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:09.800
-Clique em Ajuda (?) na barra superior e explore Páginas do
-Console, Relatórios e Exportações e Termos Essenciais.
+Clique em Ajuda (?) na barra superior e explore Páginas do Console, Relatórios e Exportações e Termos Essenciais.
 
 2
-00:00:09.840 --> 00:00:19.141
-Abra Manual e Videoguias e clique em Export Support Bundle
-para baixar diagnósticos com segredos redigidos.
+00:00:09.840 --> 00:00:19.981
+Abra Manual e Vídeos para ver /admin/, Exportar Referência do Site e clique em Exportar pacote de suporte.
 
 3
-00:00:19.181 --> 00:00:28.481
-Com contêineres parados ou inacessíveis, execute no host
-sudo bash oscar.sh support-bundle ou oscar.bat support-bundle.
+00:00:20.021 --> 00:00:29.322
+Com contêineres parados ou inacessíveis, execute no host sudo bash oscar.sh support-bundle ou oscar.bat support-bundle.
 
 4
-00:00:28.521 --> 00:00:36.921
-Compare summary.json, client-diagnostics.json e redaction-report.json
-para confirmar a máscara automática [REDACTED].
+00:00:29.362 --> 00:00:37.763
+Compare summary.json, client-diagnostics.json e redaction-report.json para confirmar a máscara automática [REDACTED].

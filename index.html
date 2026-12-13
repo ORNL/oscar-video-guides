@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OSCAR 4.4.9 (Gelato) How-To Video Guides</title>
+  <title>OSCAR 4.5.0 (Gelato) How-To Video Guides</title>
   <style>
     :root {
       color-scheme: dark;
@@ -115,7 +115,7 @@
 </head>
 <body>
   <header>
-    <h1>OSCAR 4.4.9 (Gelato) How-To Video Guides</h1>
+    <h1>OSCAR 4.5.0 (Gelato) How-To Video Guides</h1>
     <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 11-language (English, Español, Français, Ελληνικά, 中文, हिन्दी, العربية, বাংলা, Português, Русский, اردو) closed captions and sequential step references.</p>
     <div class="caption-bar">
       <label for="caption-lang-select">Caption Language:</label>
@@ -245,15 +245,15 @@
         </div>
       </article>
 
-      <article class="card" id="04-admin-oscar-service-and-custom-codes" data-track="Track B — SensorHub Admin Configuration">
+      <article class="card" id="04-admin-oscar-service-and-custom-codes" data-track="Track B — Unified Admin Console Configuration">
         <div class="card-head">
           <span class="badge">04</span>
           <div>
-            <h2>Configure OSCAR Service Retention &amp; Custom Disposition Codes</h2>
-            <p class="meta">Track B — SensorHub Admin Configuration · 41.5s · 1040.3 KiB · 1080p NVENC H.264 30 FPS</p>
+            <h2>Configure OSCAR Service, Custom Codes &amp; Site Reference (/admin)</h2>
+            <p class="meta">Track B — Unified Admin Console Configuration · 34s · 1297.3 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Open Services -&gt; OSCAR Service in SensorHub Admin to review 5-JPEG media retention settings, storage-pressure thresholds, and custom adjudication disposition codes.</p>
+        <p class="summary">Open the unified Next.js Admin Console (/admin/) to configure OSCAR Service media retention, storage guardrails, custom disposition codes, and export the built-in 4-level Zero-Secret Site Architecture &amp; Network Reference.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/04-admin-oscar-service-and-custom-codes.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/04-admin-oscar-service-and-custom-codes.vtt" default>
@@ -269,27 +269,26 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/04-admin-oscar-service-and-custom-codes.vtt">
         </video>
         <ol class="steps">
-            <li>Open <code>https://oscar.local/sensorhub/admin</code>, expand <strong>Services</strong>, and select <strong>OSCAR Service</strong>.</li>
-            <li>Review <strong>Video Retention Config</strong> (<code>Age Before Five-Frame Retention</code>, <code>Video Query Period</code>) and <strong>Storage Pressure Retention Config</strong> (<code>Trigger Usage (%)</code>, <code>Target Usage (%)</code>, <code>OCR Crop Retention</code>).</li>
-            <li>Open <strong>Custom Disposition Codes</strong> and click <strong><code>+</code></strong> to add or update site-specific adjudication code entries alongside built-in codes.</li>
-            <li>Click <strong>Apply Changes</strong> and <strong>Save</strong> in the top toolbar to persist the updated service configuration.</li>
+            <li>Open <code>https://oscar.local/admin/</code> and select the <strong>OSCAR Service</strong> tab.</li>
+            <li>Review <strong>Video Retention Config</strong> (<code>Age Before Five-Frame Retention</code>, <code>Video Query Period</code>), <strong>Storage Pressure Retention Config</strong>, and <strong>Custom Disposition Codes</strong>, then click <strong>Save &amp; Apply</strong>.</li>
+            <li>Open the <strong>Site Reference</strong> tab (<code>/admin/?tab=siteReference</code>) to inspect the 4-level Zero-Secret Site Architecture &amp; Network Reference, auto-generated SVG topology diagram, and 1-click HTML/JSON export.</li>
         </ol>
         <div class="links">
-          <a href="videos/04-admin-oscar-service-and-custom-codes.mp4" aria-label="MP4 Video — Module 04: Configure OSCAR Service Retention &amp; Custom Disposition Codes">MP4 Video</a>
-          <a href="captions/04-admin-oscar-service-and-custom-codes.vtt" aria-label="WebVTT (.vtt) — Module 04: Configure OSCAR Service Retention &amp; Custom Disposition Codes">WebVTT (.vtt)</a>
-          <a href="captions/04-admin-oscar-service-and-custom-codes.srt" aria-label="SubRip (.srt) — Module 04: Configure OSCAR Service Retention &amp; Custom Disposition Codes">SubRip (.srt)</a>
+          <a href="videos/04-admin-oscar-service-and-custom-codes.mp4" aria-label="MP4 Video — Module 04: Configure OSCAR Service, Custom Codes &amp; Site Reference (/admin)">MP4 Video</a>
+          <a href="captions/04-admin-oscar-service-and-custom-codes.vtt" aria-label="WebVTT (.vtt) — Module 04: Configure OSCAR Service, Custom Codes &amp; Site Reference (/admin)">WebVTT (.vtt)</a>
+          <a href="captions/04-admin-oscar-service-and-custom-codes.srt" aria-label="SubRip (.srt) — Module 04: Configure OSCAR Service, Custom Codes &amp; Site Reference (/admin)">SubRip (.srt)</a>
         </div>
       </article>
 
-      <article class="card" id="05-admin-lane-spreadsheet-sync" data-track="Track B — SensorHub Admin Configuration">
+      <article class="card" id="05-admin-lane-spreadsheet-sync" data-track="Track B — Unified Admin Console Configuration">
         <div class="card-head">
           <span class="badge">05</span>
           <div>
             <h2>Sync Multi-Lane Spreadsheet Configuration (config.csv)</h2>
-            <p class="meta">Track B — SensorHub Admin Configuration · 30s · 682.8 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track B — Unified Admin Console Configuration · 31.5s · 1873.2 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Import or download the multi-lane config.csv spreadsheet via Spreadsheet Config Path in OSCAR Service to provision RPM endpoints, RTSP cameras, and OperationalViews assignments in bulk.</p>
+        <p class="summary">Import or download the multi-lane config.csv spreadsheet on the Lanes &amp; CSV tab in the unified Admin Console (/admin/) to provision RPM endpoints, RTSP cameras, and OperationalViews in bulk.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/05-admin-lane-spreadsheet-sync.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/05-admin-lane-spreadsheet-sync.vtt" default>
@@ -305,10 +304,9 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/05-admin-lane-spreadsheet-sync.vtt">
         </video>
         <ol class="steps">
-            <li>Navigate to <strong>Services -&gt; OSCAR Service</strong> in SensorHub Admin (<code>https://oscar.local/sensorhub/admin</code>).</li>
-            <li>Locate <strong>Spreadsheet Config Path</strong> and use <strong>Upload</strong> or <strong>Download</strong> under <strong>General</strong> to import or export the site's multi-lane <code>config.csv</code> spreadsheet (including <code>OperationalViews</code> semicolon-delimited keys such as <code>east-gate;entrance</code>).</li>
-            <li>Click <strong>Apply Changes</strong> and <strong>Save</strong> to synchronize all lane definitions.</li>
-            <li>Expand <strong>Sensors</strong> in the left accordion to confirm imported <code>Lane01</code>–<code>Lane50</code> modules are registered and active.</li>
+            <li>Open the unified Admin Console (<code>https://oscar.local/admin/</code>) on the <strong>Lanes &amp; CSV</strong> tab.</li>
+            <li>Use <strong>Import CSV</strong> or <strong>Export CSV</strong> in the toolbar to upload or download the site's multi-lane <code>config.csv</code> spreadsheet (including <code>OperationalViews</code> keys such as <code>east-gate;entrance</code>).</li>
+            <li>Filter and verify imported <code>Lane01</code>–<code>Lane50</code> rows, live statuses, RPM/camera counts, and assigned views directly in the Lanes table.</li>
         </ol>
         <div class="links">
           <a href="videos/05-admin-lane-spreadsheet-sync.mp4" aria-label="MP4 Video — Module 05: Sync Multi-Lane Spreadsheet Configuration (config.csv)">MP4 Video</a>
@@ -317,15 +315,15 @@
         </div>
       </article>
 
-      <article class="card" id="06-admin-manual-lane-and-site-diagram" data-track="Track B — SensorHub Admin Configuration">
+      <article class="card" id="06-admin-manual-lane-and-site-diagram" data-track="Track B — Unified Admin Console Configuration">
         <div class="card-head">
           <span class="badge">06</span>
           <div>
             <h2>Configure a Lane System &amp; Georeferenced Site Diagram</h2>
-            <p class="meta">Track B — SensorHub Admin Configuration · 41s · 1078.5 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track B — Unified Admin Console Configuration · 39s · 1421.8 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Inspect Lane01 General, Fixed Location, and Lane Options settings under Sensors, populate georeferenced Lower-Left and Upper-Right Site Diagram bounds in OSCAR Service, and save.</p>
+        <p class="summary">Edit Lane01 settings (Extended Occupancy Threshold, Fixed Location, RPM, and RTSP cameras) on the Lanes &amp; CSV tab, then configure georeferenced Site Diagram bounds on the Site Diagram tab in /admin/.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/06-admin-manual-lane-and-site-diagram.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/06-admin-manual-lane-and-site-diagram.vtt" default>
@@ -341,10 +339,9 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/06-admin-manual-lane-and-site-diagram.vtt">
         </video>
         <ol class="steps">
-            <li>Open <strong>Sensors</strong> in SensorHub Admin and select <strong>Lane01</strong>.</li>
-            <li>Review <strong>General</strong> (including <strong>Extended Occupancy Threshold (min)</strong> and <strong>Operational View Keys</strong>), <strong>Fixed Location</strong> (latitude/longitude coordinates), and <strong>Lane Options</strong> (RPM driver address and RTSP camera stream parameters).</li>
-            <li>Switch to <strong>Services -&gt; OSCAR Service -&gt; Site Diagram Config</strong>, click <strong>Add</strong>, and enter georeferenced <strong>Site Lower Left Bound</strong> and <strong>Site Upper Right Bound</strong> coordinates.</li>
-            <li>Click <strong>Apply Changes</strong> and <strong>Save</strong> to publish lane coordinates and site map bounds to the Viewer.</li>
+            <li>Open the unified Admin Console (<code>https://oscar.local/admin/</code>) on <strong>Lanes &amp; CSV</strong> and click <strong>Edit</strong> on <strong>Lane01</strong>.</li>
+            <li>Review <strong>Extended Occupancy Threshold (min)</strong>, <strong>Operational View Keys</strong>, <strong>Fixed Location</strong> coordinates, and RPM/RTSP camera parameters, then click <strong>Save &amp; Apply</strong>.</li>
+            <li>Switch to the <strong>Site Diagram</strong> tab (<code>/admin/?tab=siteDiagram</code>), enter georeferenced Lower-Left and Upper-Right bounding coordinates, and click <strong>Save &amp; Apply</strong>.</li>
         </ol>
         <div class="links">
           <a href="videos/06-admin-manual-lane-and-site-diagram.mp4" aria-label="MP4 Video — Module 06: Configure a Lane System &amp; Georeferenced Site Diagram">MP4 Video</a>
@@ -353,15 +350,15 @@
         </div>
       </article>
 
-      <article class="card" id="07-admin-eml-plugin-setup" data-track="Track B — SensorHub Admin Configuration">
+      <article class="card" id="07-admin-eml-plugin-setup" data-track="Track B — Unified Admin Console Configuration">
         <div class="card-head">
           <span class="badge">07</span>
           <div>
             <h2>Upload External EML VM-250 Plugin &amp; Enable Per-Lane EML</h2>
-            <p class="meta">Track B — SensorHub Admin Configuration · 27s · 1939.6 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track B — Unified Admin Console Configuration · 28.5s · 1892 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Verify or upload a separately licensed EML VM-250 .jar plugin in OSCAR Service, review Code 9999 documentation in the localized README, and confirm per-lane EML enablement under Lane Options.</p>
+        <p class="summary">Upload a separately licensed EML VM-250 .jar plugin in Runtime Extensions (/extensions?tab=eml), confirm live EML status and open the localized Manual drawer in /admin/?tab=service, and verify per-lane EML settings.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/07-admin-eml-plugin-setup.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/07-admin-eml-plugin-setup.vtt" default>
@@ -377,10 +374,9 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/07-admin-eml-plugin-setup.vtt">
         </video>
         <ol class="steps">
-            <li>Open <strong>Services -&gt; OSCAR Service</strong> in SensorHub Admin (<code>https://oscar.local/sensorhub/admin</code>).</li>
-            <li>Locate <strong>EML Plugin Path</strong> and use <strong>Upload</strong> to install the external licensed EML VM-250 <code>.jar</code> runtime into private state storage.</li>
-            <li>Open the <strong>README</strong> tab in OSCAR Service and scroll to the <strong>EML</strong> / <code>Code 9999: EML Non-Threat</code> guidance.</li>
-            <li>Open <strong>Sensors -&gt; Lane01 -&gt; Lane Options</strong> to verify <strong>EML Configuration</strong> (<code>Lane Width (m)</code>, <code>Enable EML Analysis</code>, <code>Is Collimated</code>).</li>
+            <li>Open <strong>Runtime Extensions</strong> (<code>https://oscar.local/extensions?tab=eml</code>) to upload or inspect the licensed external EML VM-250 <code>.jar</code> plugin.</li>
+            <li>Open <strong>Admin Console → OSCAR Service</strong> (<code>/admin/?tab=service</code>) to confirm active EML status and open the localized <strong>Manual / README</strong> drawer for <code>Code 9999</code> guidance.</li>
+            <li>Open <strong>Lanes &amp; CSV → Edit Lane01</strong> to verify per-lane <strong>EML Configuration</strong> (<code>Enable EML Analysis</code>, <code>Lane Width (m)</code>, <code>Is Collimated</code>).</li>
         </ol>
         <div class="links">
           <a href="videos/07-admin-eml-plugin-setup.mp4" aria-label="MP4 Video — Module 07: Upload External EML VM-250 Plugin &amp; Enable Per-Lane EML">MP4 Video</a>
@@ -712,10 +708,10 @@
           <span class="badge">17</span>
           <div>
             <h2>Configure Vehicle OCR, Compare Multi-Pass Transits &amp; Adjudicate</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 48.5s · 2912.5 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 48s · 3033 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Inspect per-lane Vehicle OCR configuration on an OCR-enabled lane in SensorHub Admin, open an alarm in Event Details to review ISO 6346 container auto-fill, OCR suggestion chips, and Multi-Pass Vehicle History, compare overlaid radiation traces across passes, and record an adjudication.</p>
+        <p class="summary">Inspect per-lane Vehicle OCR configuration on an OCR-enabled lane in the unified Admin Console (/admin/), open an alarm in Event Details to review ISO 6346 container auto-fill, OCR suggestion chips, and Multi-Pass Vehicle History, compare overlaid radiation traces across passes, and record an adjudication.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/17-vehicle-ocr-and-adjudication.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/17-vehicle-ocr-and-adjudication.vtt" default>
@@ -731,7 +727,7 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/17-vehicle-ocr-and-adjudication.vtt">
         </video>
         <ol class="steps">
-            <li>Open <strong>Sensors -&gt; Lane50 -&gt; Vehicle OCR</strong> in SensorHub Admin (<code>https://oscar.local/sensorhub/admin</code>) to review <strong>Enable Vehicle OCR</strong>, <strong>Alarms Only</strong>, <strong>Frames Per Clip</strong>, and confidence thresholds.</li>
+            <li>Open <strong>Admin Console → Lanes &amp; CSV</strong> (<code>https://oscar.local/admin/?tab=lanes</code>) and edit <strong>Lane50</strong> to review <strong>Enable Vehicle OCR</strong>, <strong>Alarms Only</strong>, <strong>Frames Per Clip</strong>, and confidence thresholds.</li>
             <li>Open <strong>Event Details</strong> (<code>/event-details?eventId=&lt;id&gt;</code>) in OSCAR Viewer for an alarm occupancy on an OCR-enabled lane to verify ISO 6346 <strong>Vehicle ID</strong> auto-fill, clickable OCR suggestion chips, and the <strong>Multi-Pass Vehicle History</strong> correlation banner.</li>
             <li>Click <strong>COMPARE PASSES</strong> and <strong>LOAD RADIATION TRACES</strong> to inspect chronological confirmation re-scans, visual continuity crops, and overlaid gamma/neutron radiation waveforms.</li>
             <li>Select an <strong>Adjudicate</strong> disposition code and <strong>Secondary Inspection</strong> status, click <strong>Submit</strong>, and confirm in <strong>Confirm Adjudication Submission</strong> to append the signed audit decision.</li>
@@ -748,7 +744,7 @@
           <span class="badge">18</span>
           <div>
             <h2>Use Flight Recorder, Help (?) &amp; Redacted Support Bundles (UI &amp; CLI)</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 37.5s · 3462.5 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 38.5s · 3517.1 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
         <p class="summary">Open Help (?) to browse the localized Operator Quick Guide &amp; Glossary, export the built-in 400-event browser Flight Recorder + rolling server logs into oscar-support-&lt;UTC&gt;.zip, run oscar.sh / oscar.bat support-bundle offline, and inspect summary.json and redaction-report.json.</p>
@@ -767,8 +763,8 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/18-operator-help-and-support-bundle.vtt">
         </video>
         <ol class="steps">
-            <li>Click the <strong>Help (<code>?</code>)</strong> button in the OSCAR Viewer top navigation bar to open the localized <strong>OSCAR 4.1.3 Operator Quick Guide &amp; Glossary</strong> (<code>en</code>, <code>es</code>, <code>fr</code>, <code>el</code>).</li>
-            <li>Open <strong>Manual &amp; Video Guides</strong> and click <strong>Export Support Bundle</strong> to merge the 400-event browser Flight Recorder (<code>client/client-diagnostics.json</code>) with rolling server logs (<code>backend/oscar.log</code>) into <code>oscar-support-&lt;UTC&gt;.zip</code> (automatically falling back to <code>oscar-client-support-&lt;UTC&gt;.zip</code> if the server is offline).</li>
+            <li>Click the <strong>Help (<code>?</code>)</strong> button in the OSCAR Viewer top navigation bar to open the localized <strong>OSCAR 4.5.0 Operator Quick Guide &amp; Glossary</strong> (<code>11</code> languages).</li>
+            <li>Open <strong>Manual &amp; Video Guides</strong> to access <code>/admin/</code>, the 42 built-in workflow video guides, <strong>Export Site Reference</strong>, and <strong>Export Support Bundle</strong> (merging the 400-event browser Flight Recorder with rolling server logs into <code>oscar-support-&lt;UTC&gt;.zip</code>).</li>
             <li>When containers are stopped or unreachable over HTTPS, run <code>sudo bash oscar.sh support-bundle</code> (Ubuntu 24.04 / 26.04 LTS) or <code>.\oscar.bat support-bundle</code> (Windows 11) on the host to capture <code>oscar-host-support-&lt;UTC&gt;.zip</code>.</li>
             <li>Inspect <code>summary.json</code>, <code>client/client-diagnostics.json</code>, and <code>redaction-report.json</code> side-by-side to review recent events and confirm automatic <code>[REDACTED]</code> credential scrubbing.</li>
         </ol>
@@ -1106,11 +1102,11 @@
         <div class="card-head">
           <span class="badge">28</span>
           <div>
-            <h2>Master OSCAR in the 22-Lab Guided Academy &amp; Isolated Training Sandbox</h2>
-            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 100.5s · 4170 KiB · 1080p NVENC H.264 30 FPS</p>
+            <h2>Master OSCAR in the 23-Lab Guided Academy &amp; Isolated Training Sandbox</h2>
+            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 100.6s · 4151.4 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Launch the isolated ephemeral Training Sandbox (:8444) with zero production database or Parquet writes, explore the holistic 22-lab (8 Operator, 5 Supervisor, 9 Administrator) 4-locale Guided Academy with role permissions, native progress bar, Common Pitfalls, and expandable Plain-Language Key Terms, inject live NORM Code 9999 until Lab 1.5 turns Auto-Verified, inspect Split-Pane SensorHub Admin and Lab 3.9 Release Channels, and export a watermarked PDF Training Completion Record.</p>
+        <p class="summary">Launch the isolated ephemeral Training Sandbox (:8444) with zero production database or Parquet writes, explore the holistic 23-lab 11-language Guided Academy with role permissions, native progress bar, Common Pitfalls, and expandable Plain-Language Key Terms, inject live NORM Code 9999 until Lab 1.5 turns Auto-Verified, inspect the native Split-Pane Admin Console (/admin/) and Release Channels lab, and export a watermarked PDF Training Completion Record.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/28-hands-on-training-sandbox.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/28-hands-on-training-sandbox.vtt" default>
@@ -1126,15 +1122,15 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/28-hands-on-training-sandbox.vtt">
         </video>
         <ol class="steps">
-            <li>Start the isolated sandbox (<code>sudo bash oscar.sh sandbox start</code> or <code>Help (?) -&gt; Launch Hands-On Training Sandbox</code>), open <code>:8444</code>, and confirm the <strong>TRAINING SANDBOX</strong> badge plus the 22-lab <strong>Guided Academy</strong> dock with Role Permissions scope, native progress bar, Common Pitfalls, and Plain-Language Key Terms.</li>
+            <li>Start the isolated sandbox (<code>sudo bash oscar.sh sandbox start</code> or <code>Help (?) -&gt; Launch Hands-On Training Sandbox</code>), open <code>:8444</code>, and confirm the <strong>TRAINING SANDBOX</strong> badge plus the 23-lab <strong>Guided Academy</strong> dock with Role Permissions scope, native progress bar, Common Pitfalls, and Plain-Language Key Terms.</li>
             <li>Select <strong>Track 1 — Operator (<code>Lab 1.5</code>)</strong> on <code>/event-log</code>, expand <strong>Key Terms</strong>, click <strong>Inject Distributed NORM (Code 9999)</strong>, and wait for the live loopback Rapiscan + EML pipeline to turn <strong>Lab 1.5</strong> green <strong><code>Auto-Verified</code></strong>.</li>
-            <li>Switch to <strong>Track 3 — Administrator (<code>9</code> labs)</strong>, click <strong>Open Split-Pane SensorHub Admin</strong>, and inspect <strong>Services -&gt; OSCAR Service</strong> beside the Guided Coach.</li>
-            <li>Review <strong>Lab 3.9</strong> (Release Channels, Continual <code>4.0.0+</code> Upgrades &amp; 10-Year Storage), enter the trainee name to download a watermarked 1-page PDF <strong>Training Completion Record</strong>, and run <code>oscar.sh sandbox stop</code> when finished to flush disposable sandbox volumes.</li>
+            <li>Switch to <strong>Track 3 — Administrator</strong>, click <strong>Open Split-Pane Admin Console</strong>, and inspect <strong>OSCAR Service</strong> inside <code>/admin/</code> beside the Guided Coach.</li>
+            <li>Review <strong>Release Channels, Continual Upgrades &amp; 10-Year Storage</strong>, enter the trainee name to download a watermarked 1-page PDF <strong>Training Completion Record</strong>, and run <code>oscar.sh sandbox stop</code> when finished to flush disposable sandbox volumes.</li>
         </ol>
         <div class="links">
-          <a href="videos/28-hands-on-training-sandbox.mp4" aria-label="MP4 Video — Module 28: Master OSCAR in the 22-Lab Guided Academy &amp; Isolated Training Sandbox">MP4 Video</a>
-          <a href="captions/28-hands-on-training-sandbox.vtt" aria-label="WebVTT (.vtt) — Module 28: Master OSCAR in the 22-Lab Guided Academy &amp; Isolated Training Sandbox">WebVTT (.vtt)</a>
-          <a href="captions/28-hands-on-training-sandbox.srt" aria-label="SubRip (.srt) — Module 28: Master OSCAR in the 22-Lab Guided Academy &amp; Isolated Training Sandbox">SubRip (.srt)</a>
+          <a href="videos/28-hands-on-training-sandbox.mp4" aria-label="MP4 Video — Module 28: Master OSCAR in the 23-Lab Guided Academy &amp; Isolated Training Sandbox">MP4 Video</a>
+          <a href="captions/28-hands-on-training-sandbox.vtt" aria-label="WebVTT (.vtt) — Module 28: Master OSCAR in the 23-Lab Guided Academy &amp; Isolated Training Sandbox">WebVTT (.vtt)</a>
+          <a href="captions/28-hands-on-training-sandbox.srt" aria-label="SubRip (.srt) — Module 28: Master OSCAR in the 23-Lab Guided Academy &amp; Isolated Training Sandbox">SubRip (.srt)</a>
         </div>
       </article>
 
@@ -1287,10 +1283,10 @@
           <span class="badge">33</span>
           <div>
             <h2>Configure &amp; Monitor Mobile Radiation Detectors (RS-350 &amp; Kromek D5)</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 48s · 2331.7 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 39.5s · 2101 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Provision a Mobile Detector System (RS-350 Backpack or Kromek D5) in SensorHub Admin without portal cameras or Extended Occupancy faults, track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).</p>
+        <p class="summary">Provision a Mobile Detector System (RS-350 Backpack or Kromek D5) on the Mobile Detectors tab in the unified Admin Console (/admin/), track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/33-mobile-radiation-detectors.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/33-mobile-radiation-detectors.vtt" default>
@@ -1306,7 +1302,7 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/33-mobile-radiation-detectors.vtt">
         </video>
         <ol class="steps">
-            <li>In <strong>SensorHub Admin</strong> (<code>/sensorhub/admin</code>), add a <strong>Mobile Detector System</strong> (<code>PatrolRS350</code>), select <strong>RS-350 Backpack</strong> (or <strong>Kromek D5</strong>), enter the detector TCP host and port, and click <strong>Apply Changes</strong> + <strong>Start</strong>.</li>
+            <li>In the unified <strong>Admin Console</strong> (<code>/admin/?tab=mobile</code>), click <strong>Add Mobile Detector</strong> (<code>PatrolRS350</code>), select <strong>RS-350 Backpack</strong> (or <strong>Kromek D5</strong>), enter the detector TCP host and port, and click <strong>Save &amp; Apply</strong> + <strong>Start</strong>.</li>
             <li>Open <strong>Map</strong> (<code>/map</code>) to track the live roving walker marker, GPS breadcrumb trail, and spectroscopic alarm popups alongside fixed portal lanes.</li>
             <li>Click the mobile unit marker to open <strong>Lane View</strong> (<code>/lane-view</code>) and inspect the <strong>LIVE</strong> telemetry card, GPS coordinates, real-time gamma/neutron count waveforms, and full-channel energy spectrum.</li>
         </ol>
@@ -1322,10 +1318,10 @@
           <span class="badge">34</span>
           <div>
             <h2>Launch the Training Sandbox &amp; Start Your First Guided Academy Lab</h2>
-            <p class="meta">Track C — OSCAR Viewer Console Operations · 46s · 3991.9 KiB · 1080p NVENC H.264 30 FPS</p>
+            <p class="meta">Track C — OSCAR Viewer Console Operations · 47.5s · 3743.8 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">First-time operator quick start: open Help (?) on OSCAR, launch the isolated Hands-On Training Sandbox (:8444 or remote tunnel subdomain) with zero impact on live data, open the Training Coach dock, review the 3 role tracks (22 labs) and Role Permissions, and practice in Lab 1.2 (Health &amp; Faults) with 1-click injectors, Watch Out tips, and Plain-Language Key Terms.</p>
+        <p class="summary">First-time operator quick start: open Help (?) on OSCAR, launch the isolated Hands-On Training Sandbox (:8444 or remote tunnel subdomain) with zero impact on live data, open the Training Coach dock, review the 3 core tracks + Specialty Add-Ons (23 labs across 11 languages) and Role Permissions, and practice in Lab 1.2 (Health &amp; Faults) with 1-click injectors, Watch Out tips, and Plain-Language Key Terms.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/34-start-training-sandbox-and-academy.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/34-start-training-sandbox-and-academy.vtt" default>
@@ -1343,7 +1339,7 @@
         <ol class="steps">
             <li>Sign in to OSCAR and click <strong>Help (<code>?</code>)</strong> in the top navigation bar, then select <strong>Manual &amp; Video Guides</strong> to find the <strong>Hands-On Training Sandbox (<code>:8444</code>)</strong> card.</li>
             <li>Click <strong>Launch Sandbox (<code>:8444</code>)</strong> (automatically exposed at <code>https://&lt;site&gt;-sandbox.&lt;hub&gt;</code> over remote tunnels; auto-shuts down after 120 minutes with zero production writes), then click <strong>Open Training Sandbox</strong>.</li>
-            <li>Inside the sandbox (amber <strong>TRAINING SANDBOX</strong> banner), click <strong>Training Coach</strong> in the top bar and review the 3 role tracks (22 labs across Operator/Viewer, Shift Supervisor, and Administrator) plus <strong>Role Permissions</strong>.</li>
+            <li>Inside the sandbox (amber <strong>TRAINING SANDBOX</strong> banner), click <strong>Training Coach</strong> in the top bar and review the 23-lab 11-language Academy tracks plus <strong>Role Permissions</strong>.</li>
             <li>Select <strong>Lab 1.2 (Health &amp; Faults)</strong> to jump to Status of Health with 1-click practice fault injectors, expand <strong>Plain-Language Key Terms</strong> and <strong>Watch Out</strong> tips, and practice safely without touching operational records.</li>
         </ol>
         <div class="links">
@@ -1566,6 +1562,78 @@
           <a href="videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4" aria-label="MP4 Video — Module 40: Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration">MP4 Video</a>
           <a href="captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt" aria-label="WebVTT (.vtt) — Module 40: Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration">WebVTT (.vtt)</a>
           <a href="captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt" aria-label="SubRip (.srt) — Module 40: Tune Predictive Maintenance Rules Visually &amp; Run Zero-SSH Host Administration">SubRip (.srt)</a>
+        </div>
+      </article>
+
+      <article class="card" id="41-site-architecture-and-network-reference" data-track="Track B — Unified Admin Console Configuration">
+        <div class="card-head">
+          <span class="badge">41</span>
+          <div>
+            <h2>Inspect &amp; Export the 4-Level Zero-Secret Site Reference (UI &amp; CLI)</h2>
+            <p class="meta">Track B — Unified Admin Console Configuration · 42.5s · 1658.1 KiB · 1080p NVENC H.264 30 FPS</p>
+          </div>
+        </div>
+        <p class="summary">Explore all 4 progressive levels of OSCAR's built-in Zero-Secret Site Architecture &amp; Network Reference in /admin/?tab=siteReference (auto-generated SVG topology, Operational Views, complete sanitized RPM/camera/WebRelay/mobile/Cargo UFF network inventory, host &amp; port boundary matrix, and accounts-by-role), export print-ready HTML or JSON in 1 click, and run oscar.sh / oscar.bat site-reference from the host CLI.</p>
+        <video controls width="1920" height="1080" preload="metadata" playsinline>
+          <source src="videos/41-site-architecture-and-network-reference.mp4" type="video/mp4" />
+          <track kind="captions" srclang="en" label="English" src="captions/41-site-architecture-and-network-reference.vtt" default>
+          <track kind="captions" srclang="es" label="Español" src="captions/es/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="fr" label="Français" src="captions/fr/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/41-site-architecture-and-network-reference.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/41-site-architecture-and-network-reference.vtt">
+        </video>
+        <ol class="steps">
+            <li>Open <strong>Admin Console → Site Reference</strong> (<code>/admin/?tab=siteReference</code>) to verify the <strong>Zero-Secret Verified</strong> badge, Level 1 asset counters, and the live auto-generated <strong>SVG Site Topology Diagram</strong>.</li>
+            <li>Scroll through <strong>Level 2 (Operational Views &amp; Gate Mapping)</strong> and <strong>Level 3 (Complete Attached RPM, Camera, WebRelay, Mobile &amp; Cargo UFF Network Inventory)</strong> — with all RTSP <code>user:pass@</code> and SMB credentials stripped automatically.</li>
+            <li>Review <strong>Level 4 (Host Infrastructure, Storage Geometry, Service Port Boundary Matrix, Accounts-by-Role &amp; Localized Operator Quick-Reference)</strong> and click <strong>Print / Save PDF</strong>, <strong>Download HTML</strong>, or <strong>Download JSON</strong> (also accessible from <code>/health</code> and <strong>Help (?)</strong>).</li>
+            <li>From the host shell, run <code>sudo bash oscar.sh site-reference</code> (Linux/macOS) or <code>.\oscar.bat site-reference</code> (Windows 11) to generate the same zero-secret JSON + printable HTML packet offline or on demand.</li>
+        </ol>
+        <div class="links">
+          <a href="videos/41-site-architecture-and-network-reference.mp4" aria-label="MP4 Video — Module 41: Inspect &amp; Export the 4-Level Zero-Secret Site Reference (UI &amp; CLI)">MP4 Video</a>
+          <a href="captions/41-site-architecture-and-network-reference.vtt" aria-label="WebVTT (.vtt) — Module 41: Inspect &amp; Export the 4-Level Zero-Secret Site Reference (UI &amp; CLI)">WebVTT (.vtt)</a>
+          <a href="captions/41-site-architecture-and-network-reference.srt" aria-label="SubRip (.srt) — Module 41: Inspect &amp; Export the 4-Level Zero-Secret Site Reference (UI &amp; CLI)">SubRip (.srt)</a>
+        </div>
+      </article>
+
+      <article class="card" id="42-admin-modules-subsystems-and-guardrails" data-track="Track B — Unified Admin Console Configuration">
+        <div class="card-head">
+          <span class="badge">42</span>
+          <div>
+            <h2>Manage All Modules, Child Subsystems, Localized Docs &amp; Storage Guardrails</h2>
+            <p class="meta">Track B — Unified Admin Console Configuration · 51.5s · 2973.3 KiB · 1080p NVENC H.264 30 FPS</p>
+          </div>
+        </div>
+        <p class="summary">Use the All Modules tab in /admin/ to filter SensorHub modules by category, expand a lane's Subsystems accordion to configure or restart child RPM/camera drivers, open localized in-UI Docs drawers, inspect + Add Module (with obsolete H2 and un-tiered PostGIS drivers excluded), and verify PARQUET_PRIMARY/DuckDB and core-module protection guardrails.</p>
+        <video controls width="1920" height="1080" preload="metadata" playsinline>
+          <source src="videos/42-admin-modules-subsystems-and-guardrails.mp4" type="video/mp4" />
+          <track kind="captions" srclang="en" label="English" src="captions/42-admin-modules-subsystems-and-guardrails.vtt" default>
+          <track kind="captions" srclang="es" label="Español" src="captions/es/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="fr" label="Français" src="captions/fr/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="el" label="Ελληνικά" src="captions/el/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="zh" label="中文" src="captions/zh/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="hi" label="हिन्दी" src="captions/hi/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="ar" label="العربية" src="captions/ar/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="bn" label="বাংলা" src="captions/bn/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="pt" label="Português" src="captions/pt/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="ru" label="Русский" src="captions/ru/42-admin-modules-subsystems-and-guardrails.vtt">
+          <track kind="captions" srclang="ur" label="اردو" src="captions/ur/42-admin-modules-subsystems-and-guardrails.vtt">
+        </video>
+        <ol class="steps">
+            <li>Open <strong>Admin Console → All Modules</strong> (<code>/admin/?tab=modules</code>) to browse all loaded modules by search or category and confirm protected core modules (<code>OSCAR Service Module</code>, <code>BasicSecurityRealmConfig</code>) block accidental stop or deletion.</li>
+            <li>Expand <strong>Lane01 → Subsystems</strong> to inspect and restart individual child RPM or RTSP camera drivers, and click <strong>Docs</strong> to open the localized in-UI manual drawer.</li>
+            <li>Click <strong>+ Add Module</strong> to inspect the curated top-layer module picker (obsolete H2, un-tiered PostGIS, duplicate singletons, and internal child processes are safely excluded).</li>
+            <li>Open <strong>PostGIS Hot/Cold Database → Configure</strong> to verify read-only <strong>PARQUET_PRIMARY</strong> and <strong>DuckDB Max Concurrent Sessions (2)</strong> storage guardrails enforced in both the UI and backend API.</li>
+        </ol>
+        <div class="links">
+          <a href="videos/42-admin-modules-subsystems-and-guardrails.mp4" aria-label="MP4 Video — Module 42: Manage All Modules, Child Subsystems, Localized Docs &amp; Storage Guardrails">MP4 Video</a>
+          <a href="captions/42-admin-modules-subsystems-and-guardrails.vtt" aria-label="WebVTT (.vtt) — Module 42: Manage All Modules, Child Subsystems, Localized Docs &amp; Storage Guardrails">WebVTT (.vtt)</a>
+          <a href="captions/42-admin-modules-subsystems-and-guardrails.srt" aria-label="SubRip (.srt) — Module 42: Manage All Modules, Child Subsystems, Localized Docs &amp; Storage Guardrails">SubRip (.srt)</a>
         </div>
       </article>
   </main>

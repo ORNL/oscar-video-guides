@@ -1,14 +1,11 @@
 1
-00:00:00,040 --> 00:00:13,013
-Revise en Lane01 las pestañas General (umbral de
-Ocupación prolongada), Fixed Location y Lane Options.
+00:00:00,040 --> 00:00:20,155
+Pulse + Añadir carril o edite Lane01 en Carriles y CSV para configurar RPM, cámaras RTSP, coordenadas y ocupación extendida.
 
 2
-00:00:13,053 --> 00:00:31,205
-Abra Services -> OSCAR Service -> Site Diagram Config
-e introduzca las coordenadas Lower-Left y Upper-Right.
+00:00:20,522 --> 00:00:30,067
+Cambie a la pestaña Diagrama del Sitio e introduzca las coordenadas georreferenciadas inferior izquierda y superior derecha.
 
 3
-00:00:31,245 --> 00:00:40,405
-Pulse Apply Changes y Save para publicar los marcadores
-de carril y los límites georreferenciados del sitio.
+00:00:30,107 --> 00:00:38,468
+Haga clic en Guardar y aplicar para publicar atómicamente los marcadores de carriles y los límites del sitio.

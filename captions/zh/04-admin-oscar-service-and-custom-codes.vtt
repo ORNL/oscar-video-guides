@@ -1,15 +1,13 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.241
-在 SensorHub Admin 中展开 Services 并选择 OSCAR Service。
+00:00:00.040 --> 00:00:08.442
+打开统一管理控制台 (/admin/) 并选择 OSCAR Service 选项卡。
 
 2
-00:00:09.281 --> 00:00:22.678
-查看 Video Retention Config 和 Storage Pressure
-Retention Config 的默认保留策略。
+00:00:08.482 --> 00:00:20.388
+检查视频保留策略、存储压力阈值与自定义研判代码，然后点击保存并应用。
 
 3
-00:00:22.718 --> 00:00:40.976
-打开 Custom Disposition Codes，添加自定义处置条目，
-然后点击 Apply Changes 和 Save。
+00:00:20.428 --> 00:00:33.399
+切换到“站点参考”选项卡，查看 4 级零密钥 SVG 拓扑图并下载可打印 HTML 或 JSON。

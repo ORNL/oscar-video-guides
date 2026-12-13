@@ -3,13 +3,13 @@
 Click Help (?) in the top bar and browse Console Pages, Reports & Exports, and Key Terms Explained.
 
 2
-00:00:09,840 --> 00:00:19,141
-Open Manual & Video Guides and click Export Support Bundle to download secret-redacted client + server diagnostics.
+00:00:09,840 --> 00:00:19,981
+Open Manual & Video Guides to see /admin/, Export Site Reference, and click Export Support Bundle for redacted diagnostics.
 
 3
-00:00:19,181 --> 00:00:28,481
+00:00:20,021 --> 00:00:29,322
 When containers are stopped or unreachable, run sudo bash oscar.sh support-bundle or oscar.bat support-bundle on the host.
 
 4
-00:00:28,521 --> 00:00:36,921
+00:00:29,362 --> 00:00:37,763
 Inspect summary.json, client/client-diagnostics.json, and redaction-report.json side-by-side to verify automatic [REDACTED] credential scrubbing.
