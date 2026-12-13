@@ -1,14 +1,11 @@
 1
-00:00:00,040 --> 00:00:08,442
-Inspectez EML Plugin Path et le bouton
-Upload dans Services -> OSCAR Service.
+00:00:00,040 --> 00:00:08,441
+Ouvrez Extensions d'exécution (/extensions?tab=eml) pour charger ou vérifier le plugin EML VM-250 .jar sous licence.
 
 2
-00:00:08,482 --> 00:00:16,942
-Ouvrez l’onglet README traduit et accédez à la
-section d’auto-Adjudication EML et Code 9999.
+00:00:09,162 --> 00:00:17,663
+Ouvrez /admin/?tab=service et cliquez sur Ouvrir le manuel pour consulter le manuel traduit et le guide du Code 9999.
 
 3
-00:00:16,982 --> 00:00:26,399
-Passez à Sensors -> Lane01 -> Lane Options pour
-vérifier EML Configuration et Enable EML Analysis.
+00:00:18,000 --> 00:00:27,882
+Passez à Voies et CSV et modifiez Lane01 pour vérifier la configuration EML par voie.

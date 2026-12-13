@@ -1,0 +1,15 @@
+1
+00:00:00,040 --> 00:00:11,482
+Open All Modules in /admin/ to browse loaded modules and confirm core services like OSCAR Service protect against accidental Stop or Delete.
+
+2
+00:00:11,522 --> 00:00:24,735
+Expand Lane01 Subsystems to inspect child RPM and camera drivers, and click Docs to read the localized in-UI manual drawer.
+
+3
+00:00:25,151 --> 00:00:35,752
+Click + Add Module to inspect the curated module picker with obsolete H2, un-tiered PostGIS, and duplicate singletons safely excluded.
+
+4
+00:00:36,375 --> 00:00:50,801
+Open PostGIS Hot/Cold Database to verify read-only PARQUET_PRIMARY and DuckDB 2-session storage guardrails.

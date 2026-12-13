@@ -1,21 +1,17 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.382
-Sélectionnez une voie OCR (Lane45–Lane50) dans SensorHub
-Admin et ouvrez Vehicle OCR pour vérifier Enable Vehicle OCR.
+00:00:00.040 --> 00:00:08.960
+Modifiez une voie avec OCR activé (Lane50) dans la Console d'Administration (/admin/) pour vérifier l'activation de l'OCR véhicule.
 
 2
-00:00:09.422 --> 00:00:19.983
-Ouvrez Détails de l’événement dans OSCAR Viewer pour voir les
-suggestions OCR ISO 6346, le préremplissage et l’Historique multipassage.
+00:00:11.297 --> 00:00:21.897
+Ouvrez Détails de l’événement dans OSCAR Viewer pour voir les suggestions OCR ISO 6346, le préremplissage et l’Historique multipassage.
 
 3
-00:00:20.023 --> 00:00:31.946
-Cliquez sur COMPARE PASSES et LOAD RADIATION TRACES pour
-inspecter les passages, extraits OCR et courbes superposées.
+00:00:21.937 --> 00:00:31.682
+Cliquez sur COMPARE PASSES et LOAD RADIATION TRACES pour inspecter les passages, extraits OCR et courbes superposées.
 
 4
-00:00:31.986 --> 00:00:47.634
-Sélectionnez le code d’Adjudication et l’état
-d’Inspection secondaire, puis confirmez l’envoi immuable.
+00:00:31.722 --> 00:00:47.539
+Sélectionnez le code d’Adjudication et l’état d’Inspection secondaire, puis confirmez l’envoi immuable.

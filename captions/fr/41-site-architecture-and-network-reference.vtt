@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:09.801
+Ouvrez /admin/?tab=siteReference pour consulter le Niveau 1 : statut Sans Secrets Vérifié, compteurs du site et topologie SVG en direct.
+
+2
+00:00:09.841 --> 00:00:20.823
+Parcourez le Niveau 2 (Vues Opérationnelles et portes) et le Niveau 3 (inventaire assaini complet des RPM, caméras, WebRelay et Cargo UFF).
+
+3
+00:00:20.863 --> 00:00:31.869
+Vérifiez le Niveau 4 (infrastructure hôte, matrice de ports, comptes par rôle) et exportez HTML imprimable, PDF ou JSON en un clic.
+
+4
+00:00:32.137 --> 00:00:41.897
+Exécutez oscar.sh site-reference ou oscar.bat site-reference en CLI sur l'hôte pour générer les paquets JSON et HTML assainis.

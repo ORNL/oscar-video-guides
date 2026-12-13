@@ -1,16 +1,13 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.801
-Configurez PatrolRS350 en Système de détecteur mobile RS-350
-(sans caméras ni occupation prolongée).
+00:00:00.040 --> 00:00:10.641
+Configurez PatrolRS350 dans l'onglet Détecteurs Mobiles de /admin/ avec une connexion RS-350 Backpack (sans caméras de portique ni occupation prolongée).
 
 2
-00:00:10.433 --> 00:00:20.791
-Ouvrez Carte (/map) pour suivre le marqueur mobile PatrolRS350
-et sa trace GPS en direct aux côtés des voies fixes.
+00:00:11.438 --> 00:00:21.757
+Ouvrez Carte (/map) pour suivre le marqueur mobile PatrolRS350 et sa trace GPS en direct aux côtés des voies fixes.
 
 3
-00:00:33.562 --> 00:00:47.285
-Ouvrez Vue de voie (/lane-view) pour PatrolRS350 : statut en ligne,
-GPS, dose estimée et spectre 1 024 canaux.
+00:00:24.962 --> 00:00:38.717
+Ouvrez Vue de voie (/lane-view) pour PatrolRS350 : statut en ligne, GPS, dose estimée et spectre 1 024 canaux.

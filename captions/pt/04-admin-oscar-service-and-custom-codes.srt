@@ -1,13 +1,11 @@
 1
-00:00:00,040 --> 00:00:09,241
-Expanda Services no SensorHub Admin e selecione OSCAR Service.
+00:00:00,040 --> 00:00:08,442
+Abra o Console de Administração unificado (/admin/) e selecione a aba Serviço OSCAR.
 
 2
-00:00:09,281 --> 00:00:22,678
-Inspecione os padrões de Video Retention Config e
-Storage Pressure Retention Config.
+00:00:08,482 --> 00:00:20,388
+Revise Retenção de vídeo, limites de Pressão de armazenamento e Códigos personalizados, e clique em Salvar e aplicar.
 
 3
-00:00:22,718 --> 00:00:40,976
-Abra Custom Disposition Codes, adicione uma entrada
-personalizada e clique em Apply Changes e Save.
+00:00:20,428 --> 00:00:33,399
+Mude para a aba Referência do Site para inspecionar a topologia SVG sem segredos em 4 níveis e baixar HTML ou JSON.

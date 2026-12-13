@@ -1,14 +1,11 @@
 1
-00:00:00,040 --> 00:00:09,780
-Localize Spreadsheet Config Path e os botões Upload e
-Download dentro de OSCAR Service.
+00:00:00,040 --> 00:00:10,770
+Abra Pistas e CSV em /admin/, exporte config.csv e execute uma pré-visualização segura de importação CSV.
 
 2
-00:00:09,820 --> 00:00:19,223
-Clique em Apply Changes e Save para sincronizar as faixas
-da planilha e as definições de OperationalViews.
+00:00:11,086 --> 00:00:22,349
+Filtre por Visão Operacional ou pesquise pelo nome da pista para verificar as atribuições importadas.
 
 3
-00:00:19,263 --> 00:00:29,128
-Expanda Sensors para confirmar que os módulos importados
-de Lane01 a Lane50 estão registrados e ativos.
+00:00:22,389 --> 00:00:30,749
+Confirme que todas as 50 pistas, RPMs, câmeras e Visões Operacionais estão em execução.

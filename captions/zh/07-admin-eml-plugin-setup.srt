@@ -1,14 +1,11 @@
 1
-00:00:00,040 --> 00:00:08,442
-在 Services -> OSCAR Service 中查看
-EML Plugin Path 和 Upload 控件。
+00:00:00,040 --> 00:00:08,441
+打开运行时扩展 (/extensions?tab=eml)，上传或核查已授权的 EML VM-250 .jar 插件。
 
 2
-00:00:08,482 --> 00:00:16,942
-打开本地化 README 选项卡，滚动到 EML 与
-Code 9999 自动研判说明章节。
+00:00:09,162 --> 00:00:17,663
+打开 /admin/?tab=service 并点击“打开手册”，查看多语言操作手册和代码 9999 指南。
 
 3
-00:00:16,982 --> 00:00:26,399
-切换到 Sensors -> Lane01 -> Lane Options，
-确认 EML Configuration 和 Enable EML Analysis。
+00:00:18,000 --> 00:00:27,882
+切换到“通道与 CSV”并编辑 Lane01，确认单通道 EML 分析配置。

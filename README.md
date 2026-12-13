@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Active Development Notice:** This repository is part of [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. Features, workflows, and UI elements may evolve between releases; please report issues or feedback via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.4.9 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.0 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -13,28 +13,28 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) [`captions/`](captions/) `.vtt` & `.srt` (`880` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) [`captions/`](captions/) `.vtt` & `.srt` (`924` subtitle files) |
 
 - **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions across all 11 languages (use the header **Caption Language** selector, `?lang=<code>`, or the native video CC menu).
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
 
 ## Supported Caption Languages (11)
 
-All 40 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks covering all 6 official UN languages and the Top 10 world languages by speakers. Browsers render every `<track>` natively with full Unicode, CJK, Indic, Cyrillic, and right-to-left (`RTL`) shaping without re-encoding or duplicating `.mp4` video streams.
+All 42 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks covering all 6 official UN languages and the Top 10 world languages by speakers. Browsers render every `<track>` natively with full Unicode, CJK, Indic, Cyrillic, and right-to-left (`RTL`) shaping without re-encoding or duplicating `.mp4` video streams.
 
 | Code | Language | Direction | Caption Directory | Files |
 | --- | --- | --- | --- | --- |
-| `en` | English | LTR | [`captions/`](captions/) | 40 `.vtt` + 40 `.srt` |
-| `es` | Español | LTR | [`captions/es/`](captions/es/) | 40 `.vtt` + 40 `.srt` |
-| `fr` | Français | LTR | [`captions/fr/`](captions/fr/) | 40 `.vtt` + 40 `.srt` |
-| `el` | Ελληνικά | LTR | [`captions/el/`](captions/el/) | 40 `.vtt` + 40 `.srt` |
-| `zh` | 中文 (Simplified Chinese) | LTR | [`captions/zh/`](captions/zh/) | 40 `.vtt` + 40 `.srt` |
-| `hi` | हिन्दी (Hindi) | LTR | [`captions/hi/`](captions/hi/) | 40 `.vtt` + 40 `.srt` |
-| `ar` | العربية (Arabic) | RTL | [`captions/ar/`](captions/ar/) | 40 `.vtt` + 40 `.srt` |
-| `bn` | বাংলা (Bengali) | LTR | [`captions/bn/`](captions/bn/) | 40 `.vtt` + 40 `.srt` |
-| `pt` | Português (Portuguese) | LTR | [`captions/pt/`](captions/pt/) | 40 `.vtt` + 40 `.srt` |
-| `ru` | Русский (Russian) | LTR | [`captions/ru/`](captions/ru/) | 40 `.vtt` + 40 `.srt` |
-| `ur` | اردو (Urdu) | RTL | [`captions/ur/`](captions/ur/) | 40 `.vtt` + 40 `.srt` |
+| `en` | English | LTR | [`captions/`](captions/) | 42 `.vtt` + 42 `.srt` |
+| `es` | Español | LTR | [`captions/es/`](captions/es/) | 42 `.vtt` + 42 `.srt` |
+| `fr` | Français | LTR | [`captions/fr/`](captions/fr/) | 42 `.vtt` + 42 `.srt` |
+| `el` | Ελληνικά | LTR | [`captions/el/`](captions/el/) | 42 `.vtt` + 42 `.srt` |
+| `zh` | 中文 (Simplified Chinese) | LTR | [`captions/zh/`](captions/zh/) | 42 `.vtt` + 42 `.srt` |
+| `hi` | हिन्दी (Hindi) | LTR | [`captions/hi/`](captions/hi/) | 42 `.vtt` + 42 `.srt` |
+| `ar` | العربية (Arabic) | RTL | [`captions/ar/`](captions/ar/) | 42 `.vtt` + 42 `.srt` |
+| `bn` | বাংলা (Bengali) | LTR | [`captions/bn/`](captions/bn/) | 42 `.vtt` + 42 `.srt` |
+| `pt` | Português (Portuguese) | LTR | [`captions/pt/`](captions/pt/) | 42 `.vtt` + 42 `.srt` |
+| `ru` | Русский (Russian) | LTR | [`captions/ru/`](captions/ru/) | 42 `.vtt` + 42 `.srt` |
+| `ur` | اردو (Urdu) | RTL | [`captions/ur/`](captions/ur/) | 42 `.vtt` + 42 `.srt` |
 
 ## Module Index
 
@@ -43,10 +43,10 @@ All 40 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 01 | [Initialize OSCAR Deployment, Admin Credentials & TLS](#01-deployment-init-and-credentials) ([MP4](videos/01-deployment-init-and-credentials.mp4)) | Track A | 27s | 600.1 KiB | [VTT](captions/01-deployment-init-and-credentials.vtt) · [SRT](captions/01-deployment-init-and-credentials.srt) |
 | 02 | [Upgrade OSCAR in a Clean Release Directory (4.0.0+ Continual Path)](#02-clean-directory-upgrade) ([MP4](videos/02-clean-directory-upgrade.mp4)) | Track A | 31s | 557.5 KiB | [VTT](captions/02-clean-directory-upgrade.vtt) · [SRT](captions/02-clean-directory-upgrade.srt) |
 | 03 | [Verify Parquet Cold-Tier Archives & Single-Snapshot Backup](#03-archive-and-snapshot-backup) ([MP4](videos/03-archive-and-snapshot-backup.mp4)) | Track A | 27s | 612.3 KiB | [VTT](captions/03-archive-and-snapshot-backup.vtt) · [SRT](captions/03-archive-and-snapshot-backup.srt) |
-| 04 | [Configure OSCAR Service Retention & Custom Disposition Codes](#04-admin-oscar-service-and-custom-codes) ([MP4](videos/04-admin-oscar-service-and-custom-codes.mp4)) | Track B | 41.5s | 1040.3 KiB | [VTT](captions/04-admin-oscar-service-and-custom-codes.vtt) · [SRT](captions/04-admin-oscar-service-and-custom-codes.srt) |
-| 05 | [Sync Multi-Lane Spreadsheet Configuration (config.csv)](#05-admin-lane-spreadsheet-sync) ([MP4](videos/05-admin-lane-spreadsheet-sync.mp4)) | Track B | 30s | 682.8 KiB | [VTT](captions/05-admin-lane-spreadsheet-sync.vtt) · [SRT](captions/05-admin-lane-spreadsheet-sync.srt) |
-| 06 | [Configure a Lane System & Georeferenced Site Diagram](#06-admin-manual-lane-and-site-diagram) ([MP4](videos/06-admin-manual-lane-and-site-diagram.mp4)) | Track B | 41s | 1078.5 KiB | [VTT](captions/06-admin-manual-lane-and-site-diagram.vtt) · [SRT](captions/06-admin-manual-lane-and-site-diagram.srt) |
-| 07 | [Upload External EML VM-250 Plugin & Enable Per-Lane EML](#07-admin-eml-plugin-setup) ([MP4](videos/07-admin-eml-plugin-setup.mp4)) | Track B | 27s | 1939.6 KiB | [VTT](captions/07-admin-eml-plugin-setup.vtt) · [SRT](captions/07-admin-eml-plugin-setup.srt) |
+| 04 | [Configure OSCAR Service, Custom Codes & Site Reference (/admin)](#04-admin-oscar-service-and-custom-codes) ([MP4](videos/04-admin-oscar-service-and-custom-codes.mp4)) | Track B | 34s | 1297.3 KiB | [VTT](captions/04-admin-oscar-service-and-custom-codes.vtt) · [SRT](captions/04-admin-oscar-service-and-custom-codes.srt) |
+| 05 | [Sync Multi-Lane Spreadsheet Configuration (config.csv)](#05-admin-lane-spreadsheet-sync) ([MP4](videos/05-admin-lane-spreadsheet-sync.mp4)) | Track B | 31.5s | 1873.2 KiB | [VTT](captions/05-admin-lane-spreadsheet-sync.vtt) · [SRT](captions/05-admin-lane-spreadsheet-sync.srt) |
+| 06 | [Configure a Lane System & Georeferenced Site Diagram](#06-admin-manual-lane-and-site-diagram) ([MP4](videos/06-admin-manual-lane-and-site-diagram.mp4)) | Track B | 39s | 1421.8 KiB | [VTT](captions/06-admin-manual-lane-and-site-diagram.vtt) · [SRT](captions/06-admin-manual-lane-and-site-diagram.srt) |
+| 07 | [Upload External EML VM-250 Plugin & Enable Per-Lane EML](#07-admin-eml-plugin-setup) ([MP4](videos/07-admin-eml-plugin-setup.mp4)) | Track B | 28.5s | 1892 KiB | [VTT](captions/07-admin-eml-plugin-setup.vtt) · [SRT](captions/07-admin-eml-plugin-setup.srt) |
 | 08 | [Sign In to OSCAR Viewer, Switch Language & Manage Nodes](#08-viewer-signin-language-and-nodes) ([MP4](videos/08-viewer-signin-language-and-nodes.mp4)) | Track C | 31.5s | 3838.2 KiB | [VTT](captions/08-viewer-signin-language-and-nodes.vtt) · [SRT](captions/08-viewer-signin-language-and-nodes.srt) |
 | 09 | [Monitor Live 50-Lane Dashboard & Inspect Alarm Rows](#09-dashboard-monitoring-and-quick-adjudication) ([MP4](videos/09-dashboard-monitoring-and-quick-adjudication.mp4)) | Track C | 29.5s | 2274.1 KiB | [VTT](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT](captions/09-dashboard-monitoring-and-quick-adjudication.srt) |
 | 10 | [Scope Workstation Lanes with Fail-Closed Operational Views](#10-operational-views-scoping) ([MP4](videos/10-operational-views-scoping.mp4)) | Track C | 29s | 1164.3 KiB | [VTT](captions/10-operational-views-scoping.vtt) · [SRT](captions/10-operational-views-scoping.srt) |
@@ -56,8 +56,8 @@ All 40 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 14 | [Export Signed Alarm QR & Verify Offline on Air-Gapped Transfer](#14-airgapped-alarm-qr-transfer) ([MP4](videos/14-airgapped-alarm-qr-transfer.mp4)) | Track C | 27s | 1628.5 KiB | [VTT](captions/14-airgapped-alarm-qr-transfer.vtt) · [SRT](captions/14-airgapped-alarm-qr-transfer.srt) |
 | 15 | [Monitor RPM/Camera Status of Health & Georeferenced Site Map](#15-status-of-health-and-site-map) ([MP4](videos/15-status-of-health-and-site-map.mp4)) | Track C | 29.5s | 2176.5 KiB | [VTT](captions/15-status-of-health-and-site-map.vtt) · [SRT](captions/15-status-of-health-and-site-map.srt) |
 | 16 | [Analyze National View Statistics & Generate Multi-Format Reports](#16-national-statistics-and-reports) ([MP4](videos/16-national-statistics-and-reports.mp4)) | Track C | 34.5s | 900.9 KiB | [VTT](captions/16-national-statistics-and-reports.vtt) · [SRT](captions/16-national-statistics-and-reports.srt) |
-| 17 | [Configure Vehicle OCR, Compare Multi-Pass Transits & Adjudicate](#17-vehicle-ocr-and-adjudication) ([MP4](videos/17-vehicle-ocr-and-adjudication.mp4)) | Track C | 48.5s | 2912.5 KiB | [VTT](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT](captions/17-vehicle-ocr-and-adjudication.srt) |
-| 18 | [Use Flight Recorder, Help (?) & Redacted Support Bundles (UI & CLI)](#18-operator-help-and-support-bundle) ([MP4](videos/18-operator-help-and-support-bundle.mp4)) | Track C | 37.5s | 3462.5 KiB | [VTT](captions/18-operator-help-and-support-bundle.vtt) · [SRT](captions/18-operator-help-and-support-bundle.srt) |
+| 17 | [Configure Vehicle OCR, Compare Multi-Pass Transits & Adjudicate](#17-vehicle-ocr-and-adjudication) ([MP4](videos/17-vehicle-ocr-and-adjudication.mp4)) | Track C | 48s | 3033 KiB | [VTT](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT](captions/17-vehicle-ocr-and-adjudication.srt) |
+| 18 | [Use Flight Recorder, Help (?) & Redacted Support Bundles (UI & CLI)](#18-operator-help-and-support-bundle) ([MP4](videos/18-operator-help-and-support-bundle.mp4)) | Track C | 38.5s | 3517.1 KiB | [VTT](captions/18-operator-help-and-support-bundle.vtt) · [SRT](captions/18-operator-help-and-support-bundle.srt) |
 | 19 | [Manage Users, Bulk QR Invites, Offline Passkeys & Federation Tokens](#19-viewer-users-passkeys-and-access) ([MP4](videos/19-viewer-users-passkeys-and-access.mp4)) | Track C | 39.5s | 3056.4 KiB | [VTT](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT](captions/19-viewer-users-passkeys-and-access.srt) |
 | 20 | [Federate Multi-Site Nodes, Search Vehicles Across Portals & Generate Reports](#20-multi-node-federation-vehicle-search-and-report) ([MP4](videos/20-multi-node-federation-vehicle-search-and-report.mp4)) | Track C | 90s | 4423.5 KiB | [VTT](captions/20-multi-node-federation-vehicle-search-and-report.vtt) · [SRT](captions/20-multi-node-federation-vehicle-search-and-report.srt) |
 | 21 | [Onboard Authentik SSO Passkey Users & Revoke Access Across All Layers](#21-federated-sso-passkey-onboarding-and-revocation) ([MP4](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4)) | Track C | 60.5s | 2558.5 KiB | [VTT](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT](captions/21-federated-sso-passkey-onboarding-and-revocation.srt) |
@@ -67,19 +67,21 @@ All 40 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 25 | [Swap Pluggable OCR Packs & Air-Gapped Regional .pmtiles Basemaps](#25-pluggable-runtime-extensions-and-pmtiles) ([MP4](videos/25-pluggable-runtime-extensions-and-pmtiles.mp4)) | Track C | 48s | 2039.9 KiB | [VTT](captions/25-pluggable-runtime-extensions-and-pmtiles.vtt) · [SRT](captions/25-pluggable-runtime-extensions-and-pmtiles.srt) |
 | 26 | [Stage Ubuntu 24.04 Off-Site & Cut Over to Air-Gapped Portal Subnets](#26-ubuntu-hotel-staging-and-airgapped-cutover) ([MP4](videos/26-ubuntu-hotel-staging-and-airgapped-cutover.mp4)) | Track D | 33.5s | 1007.3 KiB | [VTT](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt) · [SRT](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.srt) |
 | 27 | [Connect Cargo NII (WCO UFF 2.0 & 3.0.0) SMB Shares & Inspect 16-Bit X-Rays](#27-cargo-uff-smb-and-xray-inspection) ([MP4](videos/27-cargo-uff-smb-and-xray-inspection.mp4)) | Track D | 55s | 3599.7 KiB | [VTT](captions/27-cargo-uff-smb-and-xray-inspection.vtt) · [SRT](captions/27-cargo-uff-smb-and-xray-inspection.srt) |
-| 28 | [Master OSCAR in the 22-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.5s | 4170 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
+| 28 | [Master OSCAR in the 23-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.6s | 4151.4 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
 | 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44s | 2607.8 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
 | 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 44s | 1328.7 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
 | 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 67s | 1764.6 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
-| 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 48s | 2331.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
-| 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 46s | 3991.9 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
+| 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 39.5s | 2101 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
+| 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 47.5s | 3743.8 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 | 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 | 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57.5s | 2216.5 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
 | 37 | [Triage Predictive Subsystem Health, Post-Maintenance Verification & Fleet Matrix](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 71s | 5693.2 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
 | 38 | [Audit Operator Assessment, Bulk Adjudication Guardrails & Oversight Reports](#38-operator-assessment-and-bulk-oversight) ([MP4](videos/38-operator-assessment-and-bulk-oversight.mp4)) | Track C | 44s | 2385.1 KiB | [VTT](captions/38-operator-assessment-and-bulk-oversight.vtt) · [SRT](captions/38-operator-assessment-and-bulk-oversight.srt) |
 | 39 | [Analyze Multi-Year Operational Analytics, Uptime SLAs & Cross-Site Fleet Benchmarks](#39-multi-year-operational-analytics-and-fleet-benchmarking) ([MP4](videos/39-multi-year-operational-analytics-and-fleet-benchmarking.mp4)) | Track C | 51.5s | 2939 KiB | [VTT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt) · [SRT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.srt) |
 | 40 | [Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration](#40-visual-diagnostic-rule-editor-and-host-admin-console) ([MP4](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4)) | Track C | 68.5s | 3358.9 KiB | [VTT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt) |
+| 41 | [Inspect & Export the 4-Level Zero-Secret Site Reference (UI & CLI)](#41-site-architecture-and-network-reference) ([MP4](videos/41-site-architecture-and-network-reference.mp4)) | Track B | 42.5s | 1658.1 KiB | [VTT](captions/41-site-architecture-and-network-reference.vtt) · [SRT](captions/41-site-architecture-and-network-reference.srt) |
+| 42 | [Manage All Modules, Child Subsystems, Localized Docs & Storage Guardrails](#42-admin-modules-subsystems-and-guardrails) ([MP4](videos/42-admin-modules-subsystems-and-guardrails.mp4)) | Track B | 51.5s | 2973.3 KiB | [VTT](captions/42-admin-modules-subsystems-and-guardrails.vtt) · [SRT](captions/42-admin-modules-subsystems-and-guardrails.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -119,55 +121,75 @@ Inspect PARQUET_PRIMARY cold-tier generation status across all 25 persisted stre
 3. Ensure `single` backup mode is configured with a non-overlapping absolute backup directory (`--backup-mode single --backup-dir <path>`).
 4. Run `sudo bash oscar.sh backup` followed by `sudo bash oscar.sh backup-verify` to create a parallel `pigz`-accelerated `CURRENT` snapshot matching PostgreSQL 19 `PG_VERSION` and verify it in a single decompression pass.
 
-## Track B — SensorHub Admin Configuration
+## Track B — Unified Admin Console Configuration
 
 <a id="04-admin-oscar-service-and-custom-codes"></a>
-### 04. Configure OSCAR Service Retention & Custom Disposition Codes
+### 04. Configure OSCAR Service, Custom Codes & Site Reference (/admin)
 
-Open Services -> OSCAR Service in SensorHub Admin to review 5-JPEG media retention settings, storage-pressure thresholds, and custom adjudication disposition codes.
+Open the unified Next.js Admin Console (/admin/) to configure OSCAR Service media retention, storage guardrails, custom disposition codes, and export the built-in 4-level Zero-Secret Site Architecture & Network Reference.
 
-- **Video:** [Watch `04-admin-oscar-service-and-custom-codes.mp4` (41.5s, 1040.3 KiB)](videos/04-admin-oscar-service-and-custom-codes.mp4) · [WebVTT Captions](captions/04-admin-oscar-service-and-custom-codes.vtt) · [SRT Captions](captions/04-admin-oscar-service-and-custom-codes.srt)
+- **Video:** [Watch `04-admin-oscar-service-and-custom-codes.mp4` (34s, 1297.3 KiB)](videos/04-admin-oscar-service-and-custom-codes.mp4) · [WebVTT Captions](captions/04-admin-oscar-service-and-custom-codes.vtt) · [SRT Captions](captions/04-admin-oscar-service-and-custom-codes.srt)
 
-1. Open `https://oscar.local/sensorhub/admin`, expand **Services**, and select **OSCAR Service**.
-2. Review **Video Retention Config** (`Age Before Five-Frame Retention`, `Video Query Period`) and **Storage Pressure Retention Config** (`Trigger Usage (%)`, `Target Usage (%)`, `OCR Crop Retention`).
-3. Open **Custom Disposition Codes** and click **`+`** to add or update site-specific adjudication code entries alongside built-in codes.
-4. Click **Apply Changes** and **Save** in the top toolbar to persist the updated service configuration.
+1. Open `https://oscar.local/admin/` and select the **OSCAR Service** tab.
+2. Review **Video Retention Config** (`Age Before Five-Frame Retention`, `Video Query Period`), **Storage Pressure Retention Config**, and **Custom Disposition Codes**, then click **Save & Apply**.
+3. Open the **Site Reference** tab (`/admin/?tab=siteReference`) to inspect the 4-level Zero-Secret Site Architecture & Network Reference, auto-generated SVG topology diagram, and 1-click HTML/JSON export.
 
 <a id="05-admin-lane-spreadsheet-sync"></a>
 ### 05. Sync Multi-Lane Spreadsheet Configuration (config.csv)
 
-Import or download the multi-lane config.csv spreadsheet via Spreadsheet Config Path in OSCAR Service to provision RPM endpoints, RTSP cameras, and OperationalViews assignments in bulk.
+Import or download the multi-lane config.csv spreadsheet on the Lanes & CSV tab in the unified Admin Console (/admin/) to provision RPM endpoints, RTSP cameras, and OperationalViews in bulk.
 
-- **Video:** [Watch `05-admin-lane-spreadsheet-sync.mp4` (30s, 682.8 KiB)](videos/05-admin-lane-spreadsheet-sync.mp4) · [WebVTT Captions](captions/05-admin-lane-spreadsheet-sync.vtt) · [SRT Captions](captions/05-admin-lane-spreadsheet-sync.srt)
+- **Video:** [Watch `05-admin-lane-spreadsheet-sync.mp4` (31.5s, 1873.2 KiB)](videos/05-admin-lane-spreadsheet-sync.mp4) · [WebVTT Captions](captions/05-admin-lane-spreadsheet-sync.vtt) · [SRT Captions](captions/05-admin-lane-spreadsheet-sync.srt)
 
-1. Navigate to **Services -> OSCAR Service** in SensorHub Admin (`https://oscar.local/sensorhub/admin`).
-2. Locate **Spreadsheet Config Path** and use **Upload** or **Download** under **General** to import or export the site's multi-lane `config.csv` spreadsheet (including `OperationalViews` semicolon-delimited keys such as `east-gate;entrance`).
-3. Click **Apply Changes** and **Save** to synchronize all lane definitions.
-4. Expand **Sensors** in the left accordion to confirm imported `Lane01`–`Lane50` modules are registered and active.
+1. Open the unified Admin Console (`https://oscar.local/admin/`) on the **Lanes & CSV** tab.
+2. Use **Import CSV** or **Export CSV** in the toolbar to upload or download the site's multi-lane `config.csv` spreadsheet (including `OperationalViews` keys such as `east-gate;entrance`).
+3. Filter and verify imported `Lane01`–`Lane50` rows, live statuses, RPM/camera counts, and assigned views directly in the Lanes table.
 
 <a id="06-admin-manual-lane-and-site-diagram"></a>
 ### 06. Configure a Lane System & Georeferenced Site Diagram
 
-Inspect Lane01 General, Fixed Location, and Lane Options settings under Sensors, populate georeferenced Lower-Left and Upper-Right Site Diagram bounds in OSCAR Service, and save.
+Edit Lane01 settings (Extended Occupancy Threshold, Fixed Location, RPM, and RTSP cameras) on the Lanes & CSV tab, then configure georeferenced Site Diagram bounds on the Site Diagram tab in /admin/.
 
-- **Video:** [Watch `06-admin-manual-lane-and-site-diagram.mp4` (41s, 1078.5 KiB)](videos/06-admin-manual-lane-and-site-diagram.mp4) · [WebVTT Captions](captions/06-admin-manual-lane-and-site-diagram.vtt) · [SRT Captions](captions/06-admin-manual-lane-and-site-diagram.srt)
+- **Video:** [Watch `06-admin-manual-lane-and-site-diagram.mp4` (39s, 1421.8 KiB)](videos/06-admin-manual-lane-and-site-diagram.mp4) · [WebVTT Captions](captions/06-admin-manual-lane-and-site-diagram.vtt) · [SRT Captions](captions/06-admin-manual-lane-and-site-diagram.srt)
 
-1. Open **Sensors** in SensorHub Admin and select **Lane01**.
-2. Review **General** (including **Extended Occupancy Threshold (min)** and **Operational View Keys**), **Fixed Location** (latitude/longitude coordinates), and **Lane Options** (RPM driver address and RTSP camera stream parameters).
-3. Switch to **Services -> OSCAR Service -> Site Diagram Config**, click **Add**, and enter georeferenced **Site Lower Left Bound** and **Site Upper Right Bound** coordinates.
-4. Click **Apply Changes** and **Save** to publish lane coordinates and site map bounds to the Viewer.
+1. Open the unified Admin Console (`https://oscar.local/admin/`) on **Lanes & CSV** and click **Edit** on **Lane01**.
+2. Review **Extended Occupancy Threshold (min)**, **Operational View Keys**, **Fixed Location** coordinates, and RPM/RTSP camera parameters, then click **Save & Apply**.
+3. Switch to the **Site Diagram** tab (`/admin/?tab=siteDiagram`), enter georeferenced Lower-Left and Upper-Right bounding coordinates, and click **Save & Apply**.
 
 <a id="07-admin-eml-plugin-setup"></a>
 ### 07. Upload External EML VM-250 Plugin & Enable Per-Lane EML
 
-Verify or upload a separately licensed EML VM-250 .jar plugin in OSCAR Service, review Code 9999 documentation in the localized README, and confirm per-lane EML enablement under Lane Options.
+Upload a separately licensed EML VM-250 .jar plugin in Runtime Extensions (/extensions?tab=eml), confirm live EML status and open the localized Manual drawer in /admin/?tab=service, and verify per-lane EML settings.
 
-- **Video:** [Watch `07-admin-eml-plugin-setup.mp4` (27s, 1939.6 KiB)](videos/07-admin-eml-plugin-setup.mp4) · [WebVTT Captions](captions/07-admin-eml-plugin-setup.vtt) · [SRT Captions](captions/07-admin-eml-plugin-setup.srt)
+- **Video:** [Watch `07-admin-eml-plugin-setup.mp4` (28.5s, 1892 KiB)](videos/07-admin-eml-plugin-setup.mp4) · [WebVTT Captions](captions/07-admin-eml-plugin-setup.vtt) · [SRT Captions](captions/07-admin-eml-plugin-setup.srt)
 
-1. Open **Services -> OSCAR Service** in SensorHub Admin (`https://oscar.local/sensorhub/admin`).
-2. Locate **EML Plugin Path** and use **Upload** to install the external licensed EML VM-250 `.jar` runtime into private state storage.
-3. Open the **README** tab in OSCAR Service and scroll to the **EML** / `Code 9999: EML Non-Threat` guidance.
-4. Open **Sensors -> Lane01 -> Lane Options** to verify **EML Configuration** (`Lane Width (m)`, `Enable EML Analysis`, `Is Collimated`).
+1. Open **Runtime Extensions** (`https://oscar.local/extensions?tab=eml`) to upload or inspect the licensed external EML VM-250 `.jar` plugin.
+2. Open **Admin Console → OSCAR Service** (`/admin/?tab=service`) to confirm active EML status and open the localized **Manual / README** drawer for `Code 9999` guidance.
+3. Open **Lanes & CSV → Edit Lane01** to verify per-lane **EML Configuration** (`Enable EML Analysis`, `Lane Width (m)`, `Is Collimated`).
+
+<a id="41-site-architecture-and-network-reference"></a>
+### 41. Inspect & Export the 4-Level Zero-Secret Site Reference (UI & CLI)
+
+Explore all 4 progressive levels of OSCAR's built-in Zero-Secret Site Architecture & Network Reference in /admin/?tab=siteReference (auto-generated SVG topology, Operational Views, complete sanitized RPM/camera/WebRelay/mobile/Cargo UFF network inventory, host & port boundary matrix, and accounts-by-role), export print-ready HTML or JSON in 1 click, and run oscar.sh / oscar.bat site-reference from the host CLI.
+
+- **Video:** [Watch `41-site-architecture-and-network-reference.mp4` (42.5s, 1658.1 KiB)](videos/41-site-architecture-and-network-reference.mp4) · [WebVTT Captions](captions/41-site-architecture-and-network-reference.vtt) · [SRT Captions](captions/41-site-architecture-and-network-reference.srt)
+
+1. Open **Admin Console → Site Reference** (`/admin/?tab=siteReference`) to verify the **Zero-Secret Verified** badge, Level 1 asset counters, and the live auto-generated **SVG Site Topology Diagram**.
+2. Scroll through **Level 2 (Operational Views & Gate Mapping)** and **Level 3 (Complete Attached RPM, Camera, WebRelay, Mobile & Cargo UFF Network Inventory)** — with all RTSP `user:pass@` and SMB credentials stripped automatically.
+3. Review **Level 4 (Host Infrastructure, Storage Geometry, Service Port Boundary Matrix, Accounts-by-Role & Localized Operator Quick-Reference)** and click **Print / Save PDF**, **Download HTML**, or **Download JSON** (also accessible from `/health` and **Help (?)**).
+4. From the host shell, run `sudo bash oscar.sh site-reference` (Linux/macOS) or `.\oscar.bat site-reference` (Windows 11) to generate the same zero-secret JSON + printable HTML packet offline or on demand.
+
+<a id="42-admin-modules-subsystems-and-guardrails"></a>
+### 42. Manage All Modules, Child Subsystems, Localized Docs & Storage Guardrails
+
+Use the All Modules tab in /admin/ to filter SensorHub modules by category, expand a lane's Subsystems accordion to configure or restart child RPM/camera drivers, open localized in-UI Docs drawers, inspect + Add Module (with obsolete H2 and un-tiered PostGIS drivers excluded), and verify PARQUET_PRIMARY/DuckDB and core-module protection guardrails.
+
+- **Video:** [Watch `42-admin-modules-subsystems-and-guardrails.mp4` (51.5s, 2973.3 KiB)](videos/42-admin-modules-subsystems-and-guardrails.mp4) · [WebVTT Captions](captions/42-admin-modules-subsystems-and-guardrails.vtt) · [SRT Captions](captions/42-admin-modules-subsystems-and-guardrails.srt)
+
+1. Open **Admin Console → All Modules** (`/admin/?tab=modules`) to browse all loaded modules by search or category and confirm protected core modules (`OSCAR Service Module`, `BasicSecurityRealmConfig`) block accidental stop or deletion.
+2. Expand **Lane01 → Subsystems** to inspect and restart individual child RPM or RTSP camera drivers, and click **Docs** to open the localized in-UI manual drawer.
+3. Click **+ Add Module** to inspect the curated top-layer module picker (obsolete H2, un-tiered PostGIS, duplicate singletons, and internal child processes are safely excluded).
+4. Open **PostGIS Hot/Cold Database → Configure** to verify read-only **PARQUET_PRIMARY** and **DuckDB Max Concurrent Sessions (2)** storage guardrails enforced in both the UI and backend API.
 
 ## Track C — OSCAR Viewer Console Operations
 
@@ -276,11 +298,11 @@ Review aggregated occupancy and alarm rows on National View, then configure and 
 <a id="17-vehicle-ocr-and-adjudication"></a>
 ### 17. Configure Vehicle OCR, Compare Multi-Pass Transits & Adjudicate
 
-Inspect per-lane Vehicle OCR configuration on an OCR-enabled lane in SensorHub Admin, open an alarm in Event Details to review ISO 6346 container auto-fill, OCR suggestion chips, and Multi-Pass Vehicle History, compare overlaid radiation traces across passes, and record an adjudication.
+Inspect per-lane Vehicle OCR configuration on an OCR-enabled lane in the unified Admin Console (/admin/), open an alarm in Event Details to review ISO 6346 container auto-fill, OCR suggestion chips, and Multi-Pass Vehicle History, compare overlaid radiation traces across passes, and record an adjudication.
 
-- **Video:** [Watch `17-vehicle-ocr-and-adjudication.mp4` (48.5s, 2912.5 KiB)](videos/17-vehicle-ocr-and-adjudication.mp4) · [WebVTT Captions](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT Captions](captions/17-vehicle-ocr-and-adjudication.srt)
+- **Video:** [Watch `17-vehicle-ocr-and-adjudication.mp4` (48s, 3033 KiB)](videos/17-vehicle-ocr-and-adjudication.mp4) · [WebVTT Captions](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT Captions](captions/17-vehicle-ocr-and-adjudication.srt)
 
-1. Open **Sensors -> Lane50 -> Vehicle OCR** in SensorHub Admin (`https://oscar.local/sensorhub/admin`) to review **Enable Vehicle OCR**, **Alarms Only**, **Frames Per Clip**, and confidence thresholds.
+1. Open **Admin Console → Lanes & CSV** (`https://oscar.local/admin/?tab=lanes`) and edit **Lane50** to review **Enable Vehicle OCR**, **Alarms Only**, **Frames Per Clip**, and confidence thresholds.
 2. Open **Event Details** (`/event-details?eventId=<id>`) in OSCAR Viewer for an alarm occupancy on an OCR-enabled lane to verify ISO 6346 **Vehicle ID** auto-fill, clickable OCR suggestion chips, and the **Multi-Pass Vehicle History** correlation banner.
 3. Click **COMPARE PASSES** and **LOAD RADIATION TRACES** to inspect chronological confirmation re-scans, visual continuity crops, and overlaid gamma/neutron radiation waveforms.
 4. Select an **Adjudicate** disposition code and **Secondary Inspection** status, click **Submit**, and confirm in **Confirm Adjudication Submission** to append the signed audit decision.
@@ -290,10 +312,10 @@ Inspect per-lane Vehicle OCR configuration on an OCR-enabled lane in SensorHub A
 
 Open Help (?) to browse the localized Operator Quick Guide & Glossary, export the built-in 400-event browser Flight Recorder + rolling server logs into oscar-support-<UTC>.zip, run oscar.sh / oscar.bat support-bundle offline, and inspect summary.json and redaction-report.json.
 
-- **Video:** [Watch `18-operator-help-and-support-bundle.mp4` (37.5s, 3462.5 KiB)](videos/18-operator-help-and-support-bundle.mp4) · [WebVTT Captions](captions/18-operator-help-and-support-bundle.vtt) · [SRT Captions](captions/18-operator-help-and-support-bundle.srt)
+- **Video:** [Watch `18-operator-help-and-support-bundle.mp4` (38.5s, 3517.1 KiB)](videos/18-operator-help-and-support-bundle.mp4) · [WebVTT Captions](captions/18-operator-help-and-support-bundle.vtt) · [SRT Captions](captions/18-operator-help-and-support-bundle.srt)
 
-1. Click the **Help (`?`)** button in the OSCAR Viewer top navigation bar to open the localized **OSCAR 4.1.3 Operator Quick Guide & Glossary** (`en`, `es`, `fr`, `el`).
-2. Open **Manual & Video Guides** and click **Export Support Bundle** to merge the 400-event browser Flight Recorder (`client/client-diagnostics.json`) with rolling server logs (`backend/oscar.log`) into `oscar-support-<UTC>.zip` (automatically falling back to `oscar-client-support-<UTC>.zip` if the server is offline).
+1. Click the **Help (`?`)** button in the OSCAR Viewer top navigation bar to open the localized **OSCAR 4.5.0 Operator Quick Guide & Glossary** (`11` languages).
+2. Open **Manual & Video Guides** to access `/admin/`, the 42 built-in workflow video guides, **Export Site Reference**, and **Export Support Bundle** (merging the 400-event browser Flight Recorder with rolling server logs into `oscar-support-<UTC>.zip`).
 3. When containers are stopped or unreachable over HTTPS, run `sudo bash oscar.sh support-bundle` (Ubuntu 24.04 / 26.04 LTS) or `.\oscar.bat support-bundle` (Windows 11) on the host to capture `oscar-host-support-<UTC>.zip`.
 4. Inspect `summary.json`, `client/client-diagnostics.json`, and `redaction-report.json` side-by-side to review recent events and confirm automatic `[REDACTED]` credential scrubbing.
 
@@ -395,24 +417,24 @@ Open Custom Dashboards (/dashboards) to launch starter templates such as Multi-L
 <a id="33-mobile-radiation-detectors"></a>
 ### 33. Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)
 
-Provision a Mobile Detector System (RS-350 Backpack or Kromek D5) in SensorHub Admin without portal cameras or Extended Occupancy faults, track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).
+Provision a Mobile Detector System (RS-350 Backpack or Kromek D5) on the Mobile Detectors tab in the unified Admin Console (/admin/), track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).
 
-- **Video:** [Watch `33-mobile-radiation-detectors.mp4` (48s, 2331.7 KiB)](videos/33-mobile-radiation-detectors.mp4) · [WebVTT Captions](captions/33-mobile-radiation-detectors.vtt) · [SRT Captions](captions/33-mobile-radiation-detectors.srt)
+- **Video:** [Watch `33-mobile-radiation-detectors.mp4` (39.5s, 2101 KiB)](videos/33-mobile-radiation-detectors.mp4) · [WebVTT Captions](captions/33-mobile-radiation-detectors.vtt) · [SRT Captions](captions/33-mobile-radiation-detectors.srt)
 
-1. In **SensorHub Admin** (`/sensorhub/admin`), add a **Mobile Detector System** (`PatrolRS350`), select **RS-350 Backpack** (or **Kromek D5**), enter the detector TCP host and port, and click **Apply Changes** + **Start**.
+1. In the unified **Admin Console** (`/admin/?tab=mobile`), click **Add Mobile Detector** (`PatrolRS350`), select **RS-350 Backpack** (or **Kromek D5**), enter the detector TCP host and port, and click **Save & Apply** + **Start**.
 2. Open **Map** (`/map`) to track the live roving walker marker, GPS breadcrumb trail, and spectroscopic alarm popups alongside fixed portal lanes.
 3. Click the mobile unit marker to open **Lane View** (`/lane-view`) and inspect the **LIVE** telemetry card, GPS coordinates, real-time gamma/neutron count waveforms, and full-channel energy spectrum.
 
 <a id="34-start-training-sandbox-and-academy"></a>
 ### 34. Launch the Training Sandbox & Start Your First Guided Academy Lab
 
-First-time operator quick start: open Help (?) on OSCAR, launch the isolated Hands-On Training Sandbox (:8444 or remote tunnel subdomain) with zero impact on live data, open the Training Coach dock, review the 3 role tracks (22 labs) and Role Permissions, and practice in Lab 1.2 (Health & Faults) with 1-click injectors, Watch Out tips, and Plain-Language Key Terms.
+First-time operator quick start: open Help (?) on OSCAR, launch the isolated Hands-On Training Sandbox (:8444 or remote tunnel subdomain) with zero impact on live data, open the Training Coach dock, review the 3 core tracks + Specialty Add-Ons (23 labs across 11 languages) and Role Permissions, and practice in Lab 1.2 (Health & Faults) with 1-click injectors, Watch Out tips, and Plain-Language Key Terms.
 
-- **Video:** [Watch `34-start-training-sandbox-and-academy.mp4` (46s, 3991.9 KiB)](videos/34-start-training-sandbox-and-academy.mp4) · [WebVTT Captions](captions/34-start-training-sandbox-and-academy.vtt) · [SRT Captions](captions/34-start-training-sandbox-and-academy.srt)
+- **Video:** [Watch `34-start-training-sandbox-and-academy.mp4` (47.5s, 3743.8 KiB)](videos/34-start-training-sandbox-and-academy.mp4) · [WebVTT Captions](captions/34-start-training-sandbox-and-academy.vtt) · [SRT Captions](captions/34-start-training-sandbox-and-academy.srt)
 
 1. Sign in to OSCAR and click **Help (`?`)** in the top navigation bar, then select **Manual & Video Guides** to find the **Hands-On Training Sandbox (`:8444`)** card.
 2. Click **Launch Sandbox (`:8444`)** (automatically exposed at `https://<site>-sandbox.<hub>` over remote tunnels; auto-shuts down after 120 minutes with zero production writes), then click **Open Training Sandbox**.
-3. Inside the sandbox (amber **TRAINING SANDBOX** banner), click **Training Coach** in the top bar and review the 3 role tracks (22 labs across Operator/Viewer, Shift Supervisor, and Administrator) plus **Role Permissions**.
+3. Inside the sandbox (amber **TRAINING SANDBOX** banner), click **Training Coach** in the top bar and review the 23-lab 11-language Academy tracks plus **Role Permissions**.
 4. Select **Lab 1.2 (Health & Faults)** to jump to Status of Health with 1-click practice fault injectors, expand **Plain-Language Key Terms** and **Watch Out** tips, and practice safely without touching operational records.
 
 <a id="37-predictive-subsystem-health"></a>
@@ -514,16 +536,16 @@ Enable an optional SMBv2/SMBv3 Cargo Non-Intrusive Inspection share in Runtime E
 4. Click **Link to Adjudication** to stage a lightweight `.uffref.json` NAS pointer, manifest PDF, and embedded ANSI N42.42 spectrum in **Evidence Collection** without copying multi-megabyte `.uff` archives.
 
 <a id="28-hands-on-training-sandbox"></a>
-### 28. Master OSCAR in the 22-Lab Guided Academy & Isolated Training Sandbox
+### 28. Master OSCAR in the 23-Lab Guided Academy & Isolated Training Sandbox
 
-Launch the isolated ephemeral Training Sandbox (:8444) with zero production database or Parquet writes, explore the holistic 22-lab (8 Operator, 5 Supervisor, 9 Administrator) 4-locale Guided Academy with role permissions, native progress bar, Common Pitfalls, and expandable Plain-Language Key Terms, inject live NORM Code 9999 until Lab 1.5 turns Auto-Verified, inspect Split-Pane SensorHub Admin and Lab 3.9 Release Channels, and export a watermarked PDF Training Completion Record.
+Launch the isolated ephemeral Training Sandbox (:8444) with zero production database or Parquet writes, explore the holistic 23-lab 11-language Guided Academy with role permissions, native progress bar, Common Pitfalls, and expandable Plain-Language Key Terms, inject live NORM Code 9999 until Lab 1.5 turns Auto-Verified, inspect the native Split-Pane Admin Console (/admin/) and Release Channels lab, and export a watermarked PDF Training Completion Record.
 
-- **Video:** [Watch `28-hands-on-training-sandbox.mp4` (100.5s, 4170 KiB)](videos/28-hands-on-training-sandbox.mp4) · [WebVTT Captions](captions/28-hands-on-training-sandbox.vtt) · [SRT Captions](captions/28-hands-on-training-sandbox.srt)
+- **Video:** [Watch `28-hands-on-training-sandbox.mp4` (100.6s, 4151.4 KiB)](videos/28-hands-on-training-sandbox.mp4) · [WebVTT Captions](captions/28-hands-on-training-sandbox.vtt) · [SRT Captions](captions/28-hands-on-training-sandbox.srt)
 
-1. Start the isolated sandbox (`sudo bash oscar.sh sandbox start` or `Help (?) -> Launch Hands-On Training Sandbox`), open `:8444`, and confirm the **TRAINING SANDBOX** badge plus the 22-lab **Guided Academy** dock with Role Permissions scope, native progress bar, Common Pitfalls, and Plain-Language Key Terms.
+1. Start the isolated sandbox (`sudo bash oscar.sh sandbox start` or `Help (?) -> Launch Hands-On Training Sandbox`), open `:8444`, and confirm the **TRAINING SANDBOX** badge plus the 23-lab **Guided Academy** dock with Role Permissions scope, native progress bar, Common Pitfalls, and Plain-Language Key Terms.
 2. Select **Track 1 — Operator (`Lab 1.5`)** on `/event-log`, expand **Key Terms**, click **Inject Distributed NORM (Code 9999)**, and wait for the live loopback Rapiscan + EML pipeline to turn **Lab 1.5** green **`Auto-Verified`**.
-3. Switch to **Track 3 — Administrator (`9` labs)**, click **Open Split-Pane SensorHub Admin**, and inspect **Services -> OSCAR Service** beside the Guided Coach.
-4. Review **Lab 3.9** (Release Channels, Continual `4.0.0+` Upgrades & 10-Year Storage), enter the trainee name to download a watermarked 1-page PDF **Training Completion Record**, and run `oscar.sh sandbox stop` when finished to flush disposable sandbox volumes.
+3. Switch to **Track 3 — Administrator**, click **Open Split-Pane Admin Console**, and inspect **OSCAR Service** inside `/admin/` beside the Guided Coach.
+4. Review **Release Channels, Continual Upgrades & 10-Year Storage**, enter the trainee name to download a watermarked 1-page PDF **Training Completion Record**, and run `oscar.sh sandbox stop` when finished to flush disposable sandbox volumes.
 
 <a id="31-bare-metal-autoinstall-usb-creator"></a>
 ### 31. Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)

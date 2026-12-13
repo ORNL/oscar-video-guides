@@ -1,0 +1,15 @@
+1
+00:00:00,040 --> 00:00:09,801
+Abra /admin/?tab=siteReference para revisar el Nivel 1: estado Sin Secretos Verificado, indicadores del sitio y diagrama de topología SVG.
+
+2
+00:00:09,841 --> 00:00:20,823
+Desplácese por el Nivel 2 (Vistas Operativas y puertas) y el Nivel 3 (inventario depurado completo de RPM, cámaras, WebRelay y Cargo UFF).
+
+3
+00:00:20,863 --> 00:00:31,869
+Revise el Nivel 4 (infraestructura del host, matriz de puertos, cuentas por rol) y exporte HTML imprimible, PDF o JSON con un clic.
+
+4
+00:00:32,137 --> 00:00:41,897
+Ejecute oscar.sh site-reference u oscar.bat site-reference desde la CLI del host para generar paquetes JSON y HTML depurados.
