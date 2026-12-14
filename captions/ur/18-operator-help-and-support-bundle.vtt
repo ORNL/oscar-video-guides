@@ -6,12 +6,15 @@ WEBVTT
 
 2
 00:00:09.840 --> 00:00:19.981
-/admin/، سائٹ حوالہ ایکسپورٹ دیکھنے اور صاف شدہ تشخیص کے لیے سپورٹ بنڈل ایکسپورٹ کرنے کے لیے مینوئل و ویڈیوز کھولیں۔
+/admin/، سائٹ حوالہ ایکسپورٹ دیکھنے اور صاف شدہ تشخیص کے لیے سپورٹ بنڈل ایکسپورٹ کرنے کے
+لیے مینوئل و ویڈیوز کھولیں۔
 
 3
 00:00:20.021 --> 00:00:29.322
-کنٹینرز بند یا ناقابلِ رسائی ہونے پر ہوسٹ پر sudo bash oscar.sh support-bundle یا oscar.bat support-bundle چلائیں۔
+کنٹینرز بند یا ناقابلِ رسائی ہونے پر ہوسٹ پر sudo bash oscar.sh support-bundle یا
+oscar.bat support-bundle چلائیں۔
 
 4
 00:00:29.362 --> 00:00:37.763
-خودکار [REDACTED] صفائی کی تصدیق کے لیے summary.json، client-diagnostics.json اور redaction-report.json دیکھیں۔
+خودکار [REDACTED] صفائی کی تصدیق کے لیے summary.json، client-diagnostics.json اور
+redaction-report.json دیکھیں۔

@@ -4,8 +4,10 @@ Ouvrez la Console d'Administration unifiée (/admin/) et sélectionnez l'onglet 
 
 2
 00:00:08,482 --> 00:00:20,388
-Vérifiez la rétention vidéo, les seuils de pression de stockage et les codes personnalisés, puis cliquez sur Enregistrer et appliquer.
+Vérifiez la rétention vidéo, les seuils de pression de stockage et les codes
+personnalisés, puis cliquez sur Enregistrer et appliquer.
 
 3
 00:00:20,428 --> 00:00:33,399
-Ouvrez l'onglet Référence de Site pour inspecter la topologie SVG sans secrets en 4 niveaux et télécharger HTML ou JSON.
+Ouvrez l'onglet Référence de Site pour inspecter la topologie SVG sans secrets en 4
+niveaux et télécharger HTML ou JSON.

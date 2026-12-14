@@ -1,15 +1,19 @@
 1
-00:00:00,040 --> 00:00:11,482
-Abra Todos os Módulos em /admin/ para navegar pelos módulos e confirmar que o OSCAR Service protege contra parada ou exclusão acidental.
+00:00:00,040 --> 00:00:11,481
+Abra Todos os Módulos em /admin/ para navegar pelos módulos e confirmar que o OSCAR
+Service protege contra parada ou exclusão acidental.
 
 2
-00:00:11,522 --> 00:00:24,735
-Expanda os Subsistemas de Lane01 para inspecionar drivers de RPM e câmera e clique em Docs para ler o manual localizado.
+00:00:11,521 --> 00:00:25,799
+Expanda os Subsistemas de Lane01 para inspecionar drivers de RPM e câmera e clique em
+Docs para ler o manual localizado.
 
 3
-00:00:25,151 --> 00:00:35,752
-Clique em + Adicionar Módulo para conferir o seletor curado sem H2 obsoleto, PostGIS legado ou singletons duplicados.
+00:00:26,248 --> 00:00:37,096
+Clique em + Adicionar Módulo para conferir o seletor curado sem H2 obsoleto, PostGIS
+legado ou singletons duplicados.
 
 4
-00:00:36,375 --> 00:00:50,801
-Abra o banco PostGIS Hot/Cold para verificar as proteções somente leitura PARQUET_PRIMARY e o limite de 2 sessões do DuckDB.
+00:00:37,752 --> 00:00:52,561
+Abra o banco PostGIS Hot/Cold para verificar as proteções somente leitura
+PARQUET_PRIMARY e o limite de 2 sessões do DuckDB.

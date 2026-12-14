@@ -2,16 +2,20 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:08.960
-Edite un carril con OCR habilitado (Lane50) en la Consola de Administración (/admin/) para verificar Activar OCR de vehículos.
+Edite un carril con OCR habilitado (Lane50) en la Consola de Administración (/admin/)
+para verificar Activar OCR de vehículos.
 
 2
 00:00:11.297 --> 00:00:21.897
-Abra Detalles del evento en OSCAR Viewer para revisar sugerencias OCR ISO 6346, autocompletado e Historial multipasada.
+Abra Detalles del evento en OSCAR Viewer para revisar sugerencias OCR ISO 6346,
+autocompletado e Historial multipasada.
 
 3
 00:00:21.937 --> 00:00:31.682
-Pulse COMPARE PASSES y LOAD RADIATION TRACES para inspeccionar pasadas entre carriles, recortes OCR y curvas superpuestas.
+Pulse COMPARE PASSES y LOAD RADIATION TRACES para inspeccionar pasadas entre carriles,
+recortes OCR y curvas superpuestas.
 
 4
 00:00:31.722 --> 00:00:47.539
-Seleccione el código de Adjudicación y el estado de Inspección secundaria, y confirme el envío inmutable.
+Seleccione el código de Adjudicación y el estado de Inspección secundaria, y confirme el
+envío inmutable.

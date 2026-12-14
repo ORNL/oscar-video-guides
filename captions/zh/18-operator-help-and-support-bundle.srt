@@ -12,4 +12,5 @@
 
 4
 00:00:29,362 --> 00:00:37,763
-并排检查 summary.json、client/client-diagnostics.json 和 redaction-report.json，验证凭据已自动替换为 [REDACTED]。
+并排检查 summary.json、client/client-diagnostics.json 和 redaction-report.json，验证凭据已自动替换为
+[REDACTED]。

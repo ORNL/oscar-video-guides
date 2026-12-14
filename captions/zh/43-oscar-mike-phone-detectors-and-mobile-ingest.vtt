@@ -1,0 +1,18 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:13.592
+在 /admin/?tab=mobile 中选择 OSCAR-MIKE 手机（免填主机和端口），并确认生成的
+/sensorhub/buckets/mobile/<laneKey> 上传路径。
+
+2
+00:00:14.909 --> 00:00:25.509
+在用户与角色 (/users) 中创建专用 mobile-ingest 账户，仅允许手机数据上传且禁止登录 Web 控制台。
+
+3
+00:00:28.050 --> 00:00:39.490
+在地图 (/map) 中实时追踪 OSCAR-MIKE 手机标记，点击弹窗查看伽马/中子计数、剂量率、电量及报警状态。
+
+4
+00:00:39.778 --> 00:00:51.876
+可选在 Federation Hub 启用 --enable-mobile-ingest，让外勤手机经由蜂窝 HTTPS 上传且无需 VPN 网络访问。

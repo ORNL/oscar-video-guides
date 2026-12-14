@@ -1,10 +1,12 @@
 1
 00:00:00,040 --> 00:00:12,541
-Sign in at https://oscar.local with Keep me signed in until I log out enabled (or via Passkey).
+Sign in at https://oscar.local with Keep me signed in until I log out enabled (or via
+Passkey).
 
 2
 00:00:12,581 --> 00:00:22,320
-Switch the live Viewer language between English and Español and open the Operator Quick Guide (?).
+Switch the live Viewer language between English and Español and open the Operator Quick
+Guide (?).
 
 3
 00:00:22,360 --> 00:00:30,720

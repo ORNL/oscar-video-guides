@@ -1,26 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:25.363
-Bootstrap the Hub once with oscar-hub.sh init,
-then connect each OSCAR site with remote-access enable.
+00:00:00.040 --> 00:00:21.810
+Bootstrap the 7-container Hub once with oscar-hub.sh init, then enroll each OSCAR site
+(with optional --enable-mobile-ingest for field phones).
 
 2
-00:00:26.164 --> 00:00:35.925
-Open the Hub Control Center (https://hub.example.org/) to monitor
-live WireGuard sites, add tunnels, and view SSO setup values.
+00:00:22.393 --> 00:00:32.154
+Open the Hub Control Center (https://hub.example.org/) to monitor live WireGuard sites,
+add tunnels, and view SSO setup values.
 
 3
-00:00:36.332 --> 00:00:48.782
-In Users & Invites, click + Invite User / Tester to assign a role
-and generate a ready-to-send 2-step Passkey + Video #34 email.
+00:00:32.204 --> 00:00:44.484
+In Users & Invites, click + Invite User / Tester to assign an OSCAR role and generate a
+2-step Passkey + Video #34 email.
 
 4
-00:00:48.977 --> 00:00:59.157
-In Updates & Backups, check live health, apply tested ORNL updates
-with breaking-change protection, and run atomic backups or restores.
+00:00:44.552 --> 00:00:54.733
+In Updates & Backups, verify 7-container stack health, check tested ORNL releases with
+breaking-change protection, and run atomic backups.
 
 5
-00:00:59.493 --> 00:01:10.093
-From OSCAR Users & Access (/users), open the Federation Hub Console
-in 1 click or verify Zero-Trust Tunnel SSO headers.
+00:00:55.250 --> 00:01:05.850
+From OSCAR Users & Access (/users), open the Federation Hub Console in 1 click or verify
+Zero-Trust Tunnel SSO headers.

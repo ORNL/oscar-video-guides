@@ -4,8 +4,10 @@ Check PARQUET_PRIMARY cold-tier generation status and parity receipts.
 
 2
 00:00:08,499 --> 00:00:16,912
-Verify SHA-256 digests and row-count parity across sealed Parquet archive partitions using parallel workers.
+Verify SHA-256 digests and row-count parity across sealed Parquet archive partitions
+using parallel workers.
 
 3
 00:00:16,952 --> 00:00:26,560
-Create a parallel pigz-accelerated single-snapshot CURRENT backup and run single-pass backup-verify.
+Create a parallel pigz-accelerated single-snapshot CURRENT backup and run single-pass
+backup-verify.

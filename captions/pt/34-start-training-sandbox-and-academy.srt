@@ -1,15 +1,19 @@
 1
 00:00:00,040 --> 00:00:12,320
-No OSCAR, clique em Ajuda (?) na barra superior e abra Manual e Videoguias para localizar o Sandbox de Treinamento (:8444).
+No OSCAR, clique em Ajuda (?) na barra superior e abra Manual e Videoguias para
+localizar o Sandbox de Treinamento (:8444).
 
 2
 00:00:12,360 --> 00:00:23,761
-Clique em Iniciar Sandbox (:8444) — zero impacto em dados reais com desligamento em 120 min — e abra quando pronto.
+Clique em Iniciar Sandbox (:8444) — zero impacto em dados reais com desligamento em 120
+min — e abra quando pronto.
 
 3
 00:00:24,719 --> 00:00:35,320
-Confirme o selo TRAINING SANDBOX (:8444), abra o Instrutor e revise as trilhas da Academia de 23 laboratórios em 11 idiomas.
+Confirme o selo TRAINING SANDBOX (:8444), abra o Instrutor e revise as trilhas da
+Academia de 23 laboratórios em 11 idiomas.
 
 4
 00:00:35,360 --> 00:00:46,761
-Selecione o Lab 1.2 (Saúde e Falhas) para injetar falhas em 1 clique, expandir Termos-Chave e dicas, e praticar com segurança.
+Selecione o Lab 1.2 (Saúde e Falhas) para injetar falhas em 1 clique, expandir
+Termos-Chave e dicas, e praticar com segurança.

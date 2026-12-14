@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:15.438
+Em /admin/?tab=modules, edite HTTP Server para ver o aviso de infraestrutura e os
+campos bloqueados no servidor.
+
+2
+00:00:17.095 --> 00:00:29.376
+Em /admin/?tab=lanes, veja a Zona de Perigo: aposentar uma faixa a oculta do mapa
+preservando todo o histórico.
+
+3
+00:00:30.563 --> 00:00:41.583
+Abra o Log de Auditoria (/admin/?tab=auditLog) para consultar o histórico
+somente-acréscimo e diffs sem segredos.
+
+4
+00:00:41.623 --> 00:00:54.601
+Exporte CSV ou JSON diretamente ou abra Ajuda (?) -> Exportar Pacote de Suporte sem
+vazar credenciais.

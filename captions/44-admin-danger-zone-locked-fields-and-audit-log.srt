@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:15,438
+In /admin/?tab=modules, edit HTTP Server to inspect the Core Infrastructure Caution
+Notice and server-locked port and filesystem fields.
+
+2
+00:00:17,095 --> 00:00:29,376
+In /admin/?tab=lanes, review the red-bordered Danger Zone: retiring a lane hides it from
+live maps while preserving all historical Event Log and N42 records.
+
+3
+00:00:30,563 --> 00:00:41,583
+Open the Audit Log tab (/admin/?tab=auditLog) to inspect bounded append-only
+configuration history and expand redacted Field | Before | After diffs.
+
+4
+00:00:41,623 --> 00:00:54,601
+Export CSV or JSON directly from the Settings Audit Log, or click Help (?) -> Export
+Support Bundle to include backend/admin-settings-audit.jsonl with zero secrets.
