@@ -1,15 +1,19 @@
 1
 00:00:00,040 --> 00:00:10,642
-Confirmez le badge TRAINING SANDBOX (:8444), consultez les Autorisations de rôle, la progression du parcours et sélectionnez l'atelier 1.5 avec les Termes clés dépliables.
+Confirmez le badge TRAINING SANDBOX (:8444), consultez les Autorisations de rôle, la
+progression du parcours et sélectionnez l'atelier 1.5 avec les Termes clés dépliables.
 
 2
 00:00:10,682 --> 00:01:18,553
-Cliquez sur Injecter NORM Distribué (Code 9999) sur DemoLane01 et attendez qu'EML marque le Lab 1.5 Auto-Vérifié.
+Cliquez sur Injecter NORM Distribué (Code 9999) sur DemoLane01 et attendez qu'EML marque
+le Lab 1.5 Auto-Vérifié.
 
 3
 00:01:18,593 --> 00:01:29,906
-Passez au Parcours 3 — Administrateur, ouvrez la Console d'Administration native en volet partagé et inspectez Service OSCAR à côté du Coach.
+Passez au Parcours 3 — Administrateur, ouvrez la Console d'Administration native en
+volet partagé et inspectez Service OSCAR à côté du Coach.
 
 4
 00:01:29,946 --> 00:01:40,087
-Consultez l'atelier 3.5 sur les canaux de diffusion et le stockage 10 ans, puis exportez l'attestation PDF filigranée.
+Consultez l'atelier 3.5 sur les canaux de diffusion et le stockage 10 ans, puis exportez
+l'attestation PDF filigranée.

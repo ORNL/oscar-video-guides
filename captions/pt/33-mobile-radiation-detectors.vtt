@@ -1,13 +1,16 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:10.641
-Configure o PatrolRS350 na aba Detectores Móveis em /admin/ com conexão RS-350 Backpack (sem câmeras de pórtico ou campos de ocupação estendida).
+00:00:00.040 --> 00:00:08.960
+Configure PatrolRS350 na aba Detectores Móveis (/admin/) junto a unidades Kromek D5 e
+telefones OSCAR-MIKE.
 
 2
-00:00:11.438 --> 00:00:21.757
-Abra o Mapa (/map) para rastrear o marcador móvel PatrolRS350 e a trilha GPS ao vivo junto às faixas do portal.
+00:00:09.562 --> 00:00:19.975
+Abra o Mapa (/map) para acompanhar o marcador móvel PatrolRS350 e a trilha GPS ao lado
+das faixas fixas.
 
 3
-00:00:24.962 --> 00:00:38.717
-Abra Visão da Faixa (/lane-view) do PatrolRS350 para ver status LIVE, coordenadas GPS, contagens gama/nêutron e espectro 1.024.
+00:00:23.039 --> 00:00:36.818
+Abra Visão da Faixa (/lane-view) para ver status AO VIVO, GPS, taxas gama/nêutron e
+espectro de 1.024 canais.

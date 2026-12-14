@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:13.592
+In /admin/?tab=mobile, select OSCAR-MIKE Phone (no host or port needed) and verify the
+generated /sensorhub/buckets/mobile/<laneKey> upload path.
+
+2
+00:00:14.909 --> 00:00:25.509
+In Users & Roles (/users), provision a dedicated mobile-ingest account restricted
+strictly to phone uploads with zero web console login.
+
+3
+00:00:28.050 --> 00:00:39.490
+On Map (/map), track the live OSCAR-MIKE Phone marker and open its telemetry popup for
+gamma/neutron rates, dose, battery, and alarm status.
+
+4
+00:00:39.778 --> 00:00:51.876
+Optionally enable --enable-mobile-ingest on the Federation Hub so field phones upload
+over cellular HTTPS without VPN network access.

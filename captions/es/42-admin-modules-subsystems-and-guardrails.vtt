@@ -1,17 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:11.482
-Abra Todos los Módulos en /admin/ para explorar módulos cargados y confirmar que servicios críticos como OSCAR Service bloquean Stop y Delete.
+00:00:00.040 --> 00:00:11.481
+Abra Todos los Módulos en /admin/ para explorar módulos cargados y confirmar que
+servicios críticos como OSCAR Service bloquean Stop y Delete.
 
 2
-00:00:11.522 --> 00:00:24.735
-Expanda los Subsistemas de Lane01 para revisar controladores RPM y cámaras, y pulse Docs para leer el manual traducido integrado.
+00:00:11.521 --> 00:00:25.799
+Expanda los Subsistemas de Lane01 para revisar controladores RPM y cámaras, y pulse Docs
+para leer el manual traducido integrado.
 
 3
-00:00:25.151 --> 00:00:35.752
-Pulse + Añadir Módulo para inspeccionar el selector depurado sin controladores H2, PostGIS heredados ni duplicados.
+00:00:26.248 --> 00:00:37.096
+Pulse + Añadir Módulo para inspeccionar el selector depurado sin controladores H2,
+PostGIS heredados ni duplicados.
 
 4
-00:00:36.375 --> 00:00:50.801
-Abra la base de datos PostGIS Hot/Cold para verificar las protecciones de solo lectura PARQUET_PRIMARY y el límite de 2 sesiones de DuckDB.
+00:00:37.752 --> 00:00:52.561
+Abra la base de datos PostGIS Hot/Cold para verificar las protecciones de solo lectura
+PARQUET_PRIMARY y el límite de 2 sesiones de DuckDB.

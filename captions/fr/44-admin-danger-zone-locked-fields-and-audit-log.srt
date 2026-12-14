@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:15,438
+Dans /admin/?tab=modules, éditez HTTP Server pour voir l'avertissement
+d'infrastructure et les champs verrouillés.
+
+2
+00:00:17,095 --> 00:00:29,376
+Dans /admin/?tab=lanes, vérifiez la Zone de danger : retirer une voie la masque de la
+carte tout en gardant l'historique.
+
+3
+00:00:30,563 --> 00:00:41,583
+Ouvrez Journal d'audit (/admin/?tab=auditLog) pour consulter l'historique borné et les
+différences masquées.
+
+4
+00:00:41,623 --> 00:00:54,601
+Exportez en CSV/JSON ou ouvrez Aide (?) -> Exporter le dossier de support incluant
+l'audit sans aucun secret.

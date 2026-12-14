@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:13,592
+Em /admin/?tab=mobile, escolha Telefone OSCAR-MIKE (sem host ou porta) e verifique
+/sensorhub/buckets/mobile/<laneKey>.
+
+2
+00:00:14,909 --> 00:00:25,509
+Em Usuários e Funções (/users), crie uma conta mobile-ingest restrita a envios do
+telefone, sem acesso ao console web.
+
+3
+00:00:28,050 --> 00:00:39,490
+No Mapa (/map), acompanhe o marcador ao vivo do telefone e abra o pop-up com taxas,
+dose, bateria e alarme.
+
+4
+00:00:39,778 --> 00:00:51,876
+Opcionalmente ative --enable-mobile-ingest no Federation Hub para envios por HTTPS
+celular sem acesso VPN direto.

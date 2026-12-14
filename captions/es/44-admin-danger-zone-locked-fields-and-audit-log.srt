@@ -1,0 +1,19 @@
+1
+00:00:00,040 --> 00:00:15,438
+En /admin/?tab=modules, edite HTTP Server para ver el aviso de infraestructura y los
+campos bloqueados en servidor.
+
+2
+00:00:17,095 --> 00:00:29,376
+En /admin/?tab=lanes, revise la Zona de Peligro: retirar una vía la oculta del mapa
+preservando todo el historial.
+
+3
+00:00:30,563 --> 00:00:41,583
+Abra Registro de Auditoría (/admin/?tab=auditLog) para revisar el historial de solo
+anexión y los cambios redactados.
+
+4
+00:00:41,623 --> 00:00:54,601
+Exporte CSV o JSON desde la auditoría, o use Ayuda (?) -> Exportar Paquete de Soporte
+con cero secretos.

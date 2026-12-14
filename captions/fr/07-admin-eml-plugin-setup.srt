@@ -1,10 +1,12 @@
 1
 00:00:00,040 --> 00:00:08,441
-Ouvrez Extensions d'exécution (/extensions?tab=eml) pour charger ou vérifier le plugin EML VM-250 .jar sous licence.
+Ouvrez Extensions d'exécution (/extensions?tab=eml) pour charger ou vérifier le plugin
+EML VM-250 .jar sous licence.
 
 2
 00:00:09,162 --> 00:00:17,663
-Ouvrez /admin/?tab=service et cliquez sur Ouvrir le manuel pour consulter le manuel traduit et le guide du Code 9999.
+Ouvrez /admin/?tab=service et cliquez sur Ouvrir le manuel pour consulter le manuel
+traduit et le guide du Code 9999.
 
 3
 00:00:18,000 --> 00:00:27,882

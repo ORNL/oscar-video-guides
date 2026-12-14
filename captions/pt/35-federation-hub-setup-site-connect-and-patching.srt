@@ -1,24 +1,24 @@
 1
-00:00:00,040 --> 00:00:25,363
-Inicialize o Hub uma vez com oscar-hub.sh init e conecte
-cada local OSCAR executando remote-access enable.
+00:00:00,040 --> 00:00:21,810
+Inicialize o Hub de 7 contêineres com oscar-hub.sh init e cadastre cada site (com
+--enable-mobile-ingest opcional).
 
 2
-00:00:26,164 --> 00:00:35,925
-Abra o Centro de Controle (https://hub.example.org/) para
-monitorar locais WireGuard, criar túneis e ver dados de SSO.
+00:00:22,393 --> 00:00:32,154
+Abra o Centro de Controle do Hub (https://hub.example.org/) para ver sites WireGuard,
+túneis e valores SSO.
 
 3
-00:00:36,332 --> 00:00:48,782
-Em Usuários e Convites, clique em + Invite User / Tester para
-atribuir função e gerar o e-mail de Passkey + Vídeo #34.
+00:00:32,204 --> 00:00:44,484
+Em Usuários e Convites, clique em + Convidar Usuário para definir papel e gerar e-mail
+Passkey de 2 etapas.
 
 4
-00:00:48,977 --> 00:00:59,157
-Em Atualizações e Backups, verifique a saúde, aplique updates
-ORNL com proteção contra quebras e execute backups atômicos.
+00:00:44,552 --> 00:00:54,733
+Em Atualizações e Backups, verifique 7 contêineres, aplique versões ORNL seguras e
+execute backups atômicos.
 
 5
-00:00:59,493 --> 00:01:10,093
-Em Usuários e Acesso (/users), abra o Console do Hub em
-1 clique ou valide os cabeçalhos SSO do Túnel Zero-Trust.
+00:00:55,250 --> 00:01:05,850
+Em OSCAR /users, abra o console do Hub em 1 clique ou verifique os cabeçalhos SSO do
+túnel Zero-Trust.

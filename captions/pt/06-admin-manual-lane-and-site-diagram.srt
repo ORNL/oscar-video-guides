@@ -1,11 +1,14 @@
 1
 00:00:00,040 --> 00:00:20,155
-Clique em + Adicionar pista ou edite Lane01 para configurar RPM, câmeras RTSP, coordenadas e ocupação estendida.
+Clique em + Adicionar pista ou edite Lane01 para configurar RPM, câmeras RTSP,
+coordenadas e ocupação estendida.
 
 2
 00:00:20,522 --> 00:00:30,067
-Mude para a aba Diagrama do Local e informe as coordenadas georreferenciadas inferior esquerda e superior direita.
+Mude para a aba Diagrama do Local e informe as coordenadas georreferenciadas inferior
+esquerda e superior direita.
 
 3
 00:00:30,107 --> 00:00:38,468
-Clique em Salvar e aplicar para publicar atomicamente as coordenadas das pistas e os limites do local.
+Clique em Salvar e aplicar para publicar atomicamente as coordenadas das pistas e os
+limites do local.

@@ -4,8 +4,10 @@ Abra o Console de Administração unificado (/admin/) e selecione a aba Serviço
 
 2
 00:00:08,482 --> 00:00:20,388
-Revise Retenção de vídeo, limites de Pressão de armazenamento e Códigos personalizados, e clique em Salvar e aplicar.
+Revise Retenção de vídeo, limites de Pressão de armazenamento e Códigos personalizados,
+e clique em Salvar e aplicar.
 
 3
 00:00:20,428 --> 00:00:33,399
-Mude para a aba Referência do Site para inspecionar a topologia SVG sem segredos em 4 níveis e baixar HTML ou JSON.
+Mude para a aba Referência do Site para inspecionar a topologia SVG sem segredos em 4
+níveis e baixar HTML ou JSON.

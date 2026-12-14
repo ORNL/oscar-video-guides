@@ -1,15 +1,19 @@
 1
 00:00:00,040 --> 00:00:08,960
-Edite uma pista com OCR ativado (Lane50) no Console de Administração (/admin/) para verificar Ativar OCR de veículos.
+Edite uma pista com OCR ativado (Lane50) no Console de Administração (/admin/) para
+verificar Ativar OCR de veículos.
 
 2
 00:00:11,297 --> 00:00:21,897
-Abra Detalhes do Evento no OSCAR Viewer para ver sugestões OCR ISO 6346, preenchimento automático e Histórico de Passagens.
+Abra Detalhes do Evento no OSCAR Viewer para ver sugestões OCR ISO 6346, preenchimento
+automático e Histórico de Passagens.
 
 3
 00:00:21,937 --> 00:00:31,682
-Clique em COMPARE PASSES e LOAD RADIATION TRACES para comparar passagens, recortes OCR e curvas sobrepostas.
+Clique em COMPARE PASSES e LOAD RADIATION TRACES para comparar passagens, recortes OCR e
+curvas sobrepostas.
 
 4
 00:00:31,722 --> 00:00:47,539
-Selecione o código de Adjudicação e o status de Inspeção Secundária, depois confirme o envio somente anexação.
+Selecione o código de Adjudicação e o status de Inspeção Secundária, depois confirme o
+envio somente anexação.

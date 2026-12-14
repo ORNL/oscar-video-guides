@@ -8,8 +8,10 @@ Expand Alarm Category Co-Occurrence (UpSet) and filter Event Log by a populated 
 
 3
 00:00:29,311 --> 00:00:44,259
-Click ADVANCED FILTERS and ADD CONDITION to configure server-side lane, date, Vehicle ID, and adjudication filters.
+Click ADVANCED FILTERS and ADD CONDITION to configure server-side lane, date, Vehicle
+ID, and adjudication filters.
 
 4
 00:00:44,299 --> 00:00:55,763
-Enter an occupancy identifier in Event UUID and click FIND EVENT to open the exact Event Details record.
+Enter an occupancy identifier in Event UUID and click FIND EVENT to open the exact Event
+Details record.

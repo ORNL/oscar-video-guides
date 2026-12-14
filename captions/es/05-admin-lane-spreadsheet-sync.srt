@@ -1,11 +1,14 @@
 1
 00:00:00,040 --> 00:00:10,770
-Abra Carriles y CSV en /admin/, exporte config.csv y ejecute una vista previa de importación CSV sin cambios.
+Abra Carriles y CSV en /admin/, exporte config.csv y ejecute una vista previa de
+importación CSV sin cambios.
 
 2
 00:00:11,086 --> 00:00:22,349
-Filtre por Vista Operativa o busque por nombre de carril para inspeccionar las asignaciones importadas.
+Filtre por Vista Operativa o busque por nombre de carril para inspeccionar las
+asignaciones importadas.
 
 3
 00:00:22,389 --> 00:00:30,749
-Confirme que los 50 carriles, RPM, cámaras y Vistas Operativas estén activos y funcionando correctamente.
+Confirme que los 50 carriles, RPM, cámaras y Vistas Operativas estén activos y
+funcionando correctamente.

@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Active Development Notice:** This repository is part of [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. Features, workflows, and UI elements may evolve between releases; please report issues or feedback via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.0 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.5 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -13,28 +13,28 @@ Human-paced, single-task `1920x1080` screen-recording guides covering every majo
 | Container & Color | Universal `.mp4` (`+faststart`), `NV12` / `4:2:0` (`yuv420p`), `BT.709` |
 | Compression & GOP | `8 s` forced IDR keyframe interval (`GOP 240 @ 30fps`) + NVENC `p7`/`hq` B-frame skip blocks |
 | Resolution & FPS | `1920x1080` (`1080p`) constant `30 FPS` (`CFR`) |
-| Captions | Embedded MP4 `mov_text` track + 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) [`captions/`](captions/) `.vtt` & `.srt` (`924` subtitle files) |
+| Captions | Embedded MP4 `mov_text` track + 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) [`captions/`](captions/) `.vtt` & `.srt` (`968` subtitle files) |
 
 - **Interactive HTML5 Player with Closed Captions:** Open [`index.html`](index.html) locally (or via GitHub Pages) to watch every guide with synchronized WebVTT closed captions across all 11 languages (use the header **Caption Language** selector, `?lang=<code>`, or the native video CC menu).
 - **Reproducible NVENC Encoding Script:** [`scripts/encode-nvenc-5060ti.sh`](scripts/encode-nvenc-5060ti.sh) and validator [`scripts/verify-guides.py`](scripts/verify-guides.py).
 
 ## Supported Caption Languages (11)
 
-All 42 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks covering all 6 official UN languages and the Top 10 world languages by speakers. Browsers render every `<track>` natively with full Unicode, CJK, Indic, Cyrillic, and right-to-left (`RTL`) shaping without re-encoding or duplicating `.mp4` video streams.
+All 44 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks covering all 6 official UN languages and the Top 10 world languages by speakers. Browsers render every `<track>` natively with full Unicode, CJK, Indic, Cyrillic, and right-to-left (`RTL`) shaping without re-encoding or duplicating `.mp4` video streams.
 
 | Code | Language | Direction | Caption Directory | Files |
 | --- | --- | --- | --- | --- |
-| `en` | English | LTR | [`captions/`](captions/) | 42 `.vtt` + 42 `.srt` |
-| `es` | Español | LTR | [`captions/es/`](captions/es/) | 42 `.vtt` + 42 `.srt` |
-| `fr` | Français | LTR | [`captions/fr/`](captions/fr/) | 42 `.vtt` + 42 `.srt` |
-| `el` | Ελληνικά | LTR | [`captions/el/`](captions/el/) | 42 `.vtt` + 42 `.srt` |
-| `zh` | 中文 (Simplified Chinese) | LTR | [`captions/zh/`](captions/zh/) | 42 `.vtt` + 42 `.srt` |
-| `hi` | हिन्दी (Hindi) | LTR | [`captions/hi/`](captions/hi/) | 42 `.vtt` + 42 `.srt` |
-| `ar` | العربية (Arabic) | RTL | [`captions/ar/`](captions/ar/) | 42 `.vtt` + 42 `.srt` |
-| `bn` | বাংলা (Bengali) | LTR | [`captions/bn/`](captions/bn/) | 42 `.vtt` + 42 `.srt` |
-| `pt` | Português (Portuguese) | LTR | [`captions/pt/`](captions/pt/) | 42 `.vtt` + 42 `.srt` |
-| `ru` | Русский (Russian) | LTR | [`captions/ru/`](captions/ru/) | 42 `.vtt` + 42 `.srt` |
-| `ur` | اردو (Urdu) | RTL | [`captions/ur/`](captions/ur/) | 42 `.vtt` + 42 `.srt` |
+| `en` | English | LTR | [`captions/`](captions/) | 44 `.vtt` + 44 `.srt` |
+| `es` | Español | LTR | [`captions/es/`](captions/es/) | 44 `.vtt` + 44 `.srt` |
+| `fr` | Français | LTR | [`captions/fr/`](captions/fr/) | 44 `.vtt` + 44 `.srt` |
+| `el` | Ελληνικά | LTR | [`captions/el/`](captions/el/) | 44 `.vtt` + 44 `.srt` |
+| `zh` | 中文 (Simplified Chinese) | LTR | [`captions/zh/`](captions/zh/) | 44 `.vtt` + 44 `.srt` |
+| `hi` | हिन्दी (Hindi) | LTR | [`captions/hi/`](captions/hi/) | 44 `.vtt` + 44 `.srt` |
+| `ar` | العربية (Arabic) | RTL | [`captions/ar/`](captions/ar/) | 44 `.vtt` + 44 `.srt` |
+| `bn` | বাংলা (Bengali) | LTR | [`captions/bn/`](captions/bn/) | 44 `.vtt` + 44 `.srt` |
+| `pt` | Português (Portuguese) | LTR | [`captions/pt/`](captions/pt/) | 44 `.vtt` + 44 `.srt` |
+| `ru` | Русский (Russian) | LTR | [`captions/ru/`](captions/ru/) | 44 `.vtt` + 44 `.srt` |
+| `ur` | اردو (Urdu) | RTL | [`captions/ur/`](captions/ur/) | 44 `.vtt` + 44 `.srt` |
 
 ## Module Index
 
@@ -58,7 +58,7 @@ All 42 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 16 | [Analyze National View Statistics & Generate Multi-Format Reports](#16-national-statistics-and-reports) ([MP4](videos/16-national-statistics-and-reports.mp4)) | Track C | 34.5s | 900.9 KiB | [VTT](captions/16-national-statistics-and-reports.vtt) · [SRT](captions/16-national-statistics-and-reports.srt) |
 | 17 | [Configure Vehicle OCR, Compare Multi-Pass Transits & Adjudicate](#17-vehicle-ocr-and-adjudication) ([MP4](videos/17-vehicle-ocr-and-adjudication.mp4)) | Track C | 48s | 3033 KiB | [VTT](captions/17-vehicle-ocr-and-adjudication.vtt) · [SRT](captions/17-vehicle-ocr-and-adjudication.srt) |
 | 18 | [Use Flight Recorder, Help (?) & Redacted Support Bundles (UI & CLI)](#18-operator-help-and-support-bundle) ([MP4](videos/18-operator-help-and-support-bundle.mp4)) | Track C | 38.5s | 3517.1 KiB | [VTT](captions/18-operator-help-and-support-bundle.vtt) · [SRT](captions/18-operator-help-and-support-bundle.srt) |
-| 19 | [Manage Users, Bulk QR Invites, Offline Passkeys & Federation Tokens](#19-viewer-users-passkeys-and-access) ([MP4](videos/19-viewer-users-passkeys-and-access.mp4)) | Track C | 39.5s | 3056.4 KiB | [VTT](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT](captions/19-viewer-users-passkeys-and-access.srt) |
+| 19 | [Manage Users, Bulk QR Invites, Offline Passkeys & Federation Tokens](#19-viewer-users-passkeys-and-access) ([MP4](videos/19-viewer-users-passkeys-and-access.mp4)) | Track C | 40s | 3052.1 KiB | [VTT](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT](captions/19-viewer-users-passkeys-and-access.srt) |
 | 20 | [Federate Multi-Site Nodes, Search Vehicles Across Portals & Generate Reports](#20-multi-node-federation-vehicle-search-and-report) ([MP4](videos/20-multi-node-federation-vehicle-search-and-report.mp4)) | Track C | 90s | 4423.5 KiB | [VTT](captions/20-multi-node-federation-vehicle-search-and-report.vtt) · [SRT](captions/20-multi-node-federation-vehicle-search-and-report.srt) |
 | 21 | [Onboard Authentik SSO Passkey Users & Revoke Access Across All Layers](#21-federated-sso-passkey-onboarding-and-revocation) ([MP4](videos/21-federated-sso-passkey-onboarding-and-revocation.mp4)) | Track C | 60.5s | 2558.5 KiB | [VTT](captions/21-federated-sso-passkey-onboarding-and-revocation.vtt) · [SRT](captions/21-federated-sso-passkey-onboarding-and-revocation.srt) |
 | 22 | [Install, Configure & Run the End-to-End OSCAR Regression Suite](#22-regression-suite-setup-and-certification) ([MP4](videos/22-regression-suite-setup-and-certification.mp4)) | Track D | 42.5s | 1748.3 KiB | [VTT](captions/22-regression-suite-setup-and-certification.vtt) · [SRT](captions/22-regression-suite-setup-and-certification.srt) |
@@ -68,20 +68,22 @@ All 42 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 26 | [Stage Ubuntu 24.04 Off-Site & Cut Over to Air-Gapped Portal Subnets](#26-ubuntu-hotel-staging-and-airgapped-cutover) ([MP4](videos/26-ubuntu-hotel-staging-and-airgapped-cutover.mp4)) | Track D | 33.5s | 1007.3 KiB | [VTT](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt) · [SRT](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.srt) |
 | 27 | [Connect Cargo NII (WCO UFF 2.0 & 3.0.0) SMB Shares & Inspect 16-Bit X-Rays](#27-cargo-uff-smb-and-xray-inspection) ([MP4](videos/27-cargo-uff-smb-and-xray-inspection.mp4)) | Track D | 55s | 3599.7 KiB | [VTT](captions/27-cargo-uff-smb-and-xray-inspection.vtt) · [SRT](captions/27-cargo-uff-smb-and-xray-inspection.srt) |
 | 28 | [Master OSCAR in the 23-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.6s | 4151.4 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
-| 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44s | 2607.8 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
-| 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 44s | 1328.7 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
+| 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44.5s | 2787.6 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
+| 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 42s | 2080.7 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
 | 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 67s | 1764.6 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
-| 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 39.5s | 2101 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
+| 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350, Kromek D5 & OSCAR-MIKE Phone)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 37.5s | 2929.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 47.5s | 3743.8 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
-| 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 71s | 2628 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
+| 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 66.5s | 2393.1 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 | 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57.5s | 2216.5 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
 | 37 | [Triage Predictive Subsystem Health, Post-Maintenance Verification & Fleet Matrix](#37-predictive-subsystem-health) ([MP4](videos/37-predictive-subsystem-health.mp4)) | Track C | 71s | 5693.2 KiB | [VTT](captions/37-predictive-subsystem-health.vtt) · [SRT](captions/37-predictive-subsystem-health.srt) |
 | 38 | [Audit Operator Assessment, Bulk Adjudication Guardrails & Oversight Reports](#38-operator-assessment-and-bulk-oversight) ([MP4](videos/38-operator-assessment-and-bulk-oversight.mp4)) | Track C | 44s | 2385.1 KiB | [VTT](captions/38-operator-assessment-and-bulk-oversight.vtt) · [SRT](captions/38-operator-assessment-and-bulk-oversight.srt) |
 | 39 | [Analyze Multi-Year Operational Analytics, Uptime SLAs & Cross-Site Fleet Benchmarks](#39-multi-year-operational-analytics-and-fleet-benchmarking) ([MP4](videos/39-multi-year-operational-analytics-and-fleet-benchmarking.mp4)) | Track C | 51.5s | 2939 KiB | [VTT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.vtt) · [SRT](captions/39-multi-year-operational-analytics-and-fleet-benchmarking.srt) |
 | 40 | [Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration](#40-visual-diagnostic-rule-editor-and-host-admin-console) ([MP4](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4)) | Track C | 68.5s | 3358.9 KiB | [VTT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt) |
 | 41 | [Inspect & Export the 4-Level Zero-Secret Site Reference (UI & CLI)](#41-site-architecture-and-network-reference) ([MP4](videos/41-site-architecture-and-network-reference.mp4)) | Track B | 42.5s | 1658.1 KiB | [VTT](captions/41-site-architecture-and-network-reference.vtt) · [SRT](captions/41-site-architecture-and-network-reference.srt) |
-| 42 | [Manage All Modules, Child Subsystems, Localized Docs & Storage Guardrails](#42-admin-modules-subsystems-and-guardrails) ([MP4](videos/42-admin-modules-subsystems-and-guardrails.mp4)) | Track B | 51.5s | 2973.3 KiB | [VTT](captions/42-admin-modules-subsystems-and-guardrails.vtt) · [SRT](captions/42-admin-modules-subsystems-and-guardrails.srt) |
+| 42 | [Manage All Modules, Child Subsystems, Localized Docs & Storage Guardrails](#42-admin-modules-subsystems-and-guardrails) ([MP4](videos/42-admin-modules-subsystems-and-guardrails.mp4)) | Track B | 53s | 2948.4 KiB | [VTT](captions/42-admin-modules-subsystems-and-guardrails.vtt) · [SRT](captions/42-admin-modules-subsystems-and-guardrails.srt) |
+| 43 | [Configure OSCAR-MIKE Phone Detectors, mobile-ingest Role & Hub Route](#43-oscar-mike-phone-detectors-and-mobile-ingest) ([MP4](videos/43-oscar-mike-phone-detectors-and-mobile-ingest.mp4)) | Track B | 52.5s | 3539.6 KiB | [VTT](captions/43-oscar-mike-phone-detectors-and-mobile-ingest.vtt) · [SRT](captions/43-oscar-mike-phone-detectors-and-mobile-ingest.srt) |
+| 44 | [Use Admin Caution Notices, Danger Zones, Locked Fields & Settings Audit Log](#44-admin-danger-zone-locked-fields-and-audit-log) ([MP4](videos/44-admin-danger-zone-locked-fields-and-audit-log.mp4)) | Track B | 55.5s | 3676.7 KiB | [VTT](captions/44-admin-danger-zone-locked-fields-and-audit-log.vtt) · [SRT](captions/44-admin-danger-zone-locked-fields-and-audit-log.srt) |
 
 ## Track A — CLI Deployment, Upgrades & Storage Lifecycle
 
@@ -184,12 +186,36 @@ Explore all 4 progressive levels of OSCAR's built-in Zero-Secret Site Architectu
 
 Use the All Modules tab in /admin/ to filter SensorHub modules by category, expand a lane's Subsystems accordion to configure or restart child RPM/camera drivers, open localized in-UI Docs drawers, inspect + Add Module (with obsolete H2 and un-tiered PostGIS drivers excluded), and verify PARQUET_PRIMARY/DuckDB and core-module protection guardrails.
 
-- **Video:** [Watch `42-admin-modules-subsystems-and-guardrails.mp4` (51.5s, 2973.3 KiB)](videos/42-admin-modules-subsystems-and-guardrails.mp4) · [WebVTT Captions](captions/42-admin-modules-subsystems-and-guardrails.vtt) · [SRT Captions](captions/42-admin-modules-subsystems-and-guardrails.srt)
+- **Video:** [Watch `42-admin-modules-subsystems-and-guardrails.mp4` (53s, 2948.4 KiB)](videos/42-admin-modules-subsystems-and-guardrails.mp4) · [WebVTT Captions](captions/42-admin-modules-subsystems-and-guardrails.vtt) · [SRT Captions](captions/42-admin-modules-subsystems-and-guardrails.srt)
 
 1. Open **Admin Console → All Modules** (`/admin/?tab=modules`) to browse all loaded modules by search or category and confirm protected core modules (`OSCAR Service Module`, `BasicSecurityRealmConfig`) block accidental stop or deletion.
 2. Expand **Lane01 → Subsystems** to inspect and restart individual child RPM or RTSP camera drivers, and click **Docs** to open the localized in-UI manual drawer.
 3. Click **+ Add Module** to inspect the curated top-layer module picker (obsolete H2, un-tiered PostGIS, duplicate singletons, and internal child processes are safely excluded).
 4. Open **PostGIS Hot/Cold Database → Configure** to verify read-only **PARQUET_PRIMARY** and **DuckDB Max Concurrent Sessions (2)** storage guardrails enforced in both the UI and backend API.
+
+<a id="43-oscar-mike-phone-detectors-and-mobile-ingest"></a>
+### 43. Configure OSCAR-MIKE Phone Detectors, mobile-ingest Role & Hub Route
+
+Provision an OSCAR-MIKE Android phone detector in /admin/?tab=mobile with zero host or port required, create a least-privilege mobile-ingest upload account in /users, inspect live GPS, dose rate, battery, and alarm popups on /map, and review optional Zero-Trust Federation Hub phone routing.
+
+- **Video:** [Watch `43-oscar-mike-phone-detectors-and-mobile-ingest.mp4` (52.5s, 3539.6 KiB)](videos/43-oscar-mike-phone-detectors-and-mobile-ingest.mp4) · [WebVTT Captions](captions/43-oscar-mike-phone-detectors-and-mobile-ingest.vtt) · [SRT Captions](captions/43-oscar-mike-phone-detectors-and-mobile-ingest.srt)
+
+1. Open **Admin Console → Mobile Detectors** (`/admin/?tab=mobile`), click **+ Add Mobile Detector**, select **OSCAR-MIKE Phone** (host and port are omitted because the phone dials in), and note the generated `/sensorhub/buckets/mobile/<laneKey>` upload endpoint.
+2. Open **Users & Access → Users & Roles** (`/users`) to create a dedicated `mobile-ingest` upload account scoped solely to phone ingest endpoints with zero web console login.
+3. Open **Map** (`/map`) while the OSCAR-MIKE phone streams readings to track its live GPS marker, gamma/neutron rate, dose rate, battery levels, and alarm popups.
+4. On sites behind the Zero-Trust Federation Hub, optionally enable `--enable-mobile-ingest` in `oscar-hub.sh add-site` so field phones upload over cellular HTTPS without VPN access.
+
+<a id="44-admin-danger-zone-locked-fields-and-audit-log"></a>
+### 44. Use Admin Caution Notices, Danger Zones, Locked Fields & Settings Audit Log
+
+Review Core Infrastructure Caution Notices and server-locked fields with padlock badges in /admin/?tab=modules, inspect the GitHub-style red Danger Zone and retired-lane history preservation on /admin/?tab=lanes, filter and expand redacted Field | Before | After diffs in the append-only Settings Audit Log (/admin/?tab=auditLog), and export CSV/JSON or Support Bundles with zero secrets.
+
+- **Video:** [Watch `44-admin-danger-zone-locked-fields-and-audit-log.mp4` (55.5s, 3676.7 KiB)](videos/44-admin-danger-zone-locked-fields-and-audit-log.mp4) · [WebVTT Captions](captions/44-admin-danger-zone-locked-fields-and-audit-log.vtt) · [SRT Captions](captions/44-admin-danger-zone-locked-fields-and-audit-log.srt)
+
+1. Open **Admin Console → All Modules** (`/admin/?tab=modules`) and edit **HTTP Server** to inspect the Core Infrastructure Caution Notice and server-locked fields (`HTTP Port`, `HTTPS Port`, `Static Content URL`) enforced on the backend.
+2. Open **Admin Console → Lanes & CSV** (`/admin/?tab=lanes`), edit a lane, and review **Delete Data on Lane Removal** (off by default) plus the red-bordered **Danger Zone** confirming that retiring a lane hides it from live maps while preserving 100% of historical Event Log, N42, and report records.
+3. Open **Admin Console → Audit Log** (`/admin/?tab=auditLog`) to filter the bounded, append-only **Settings Audit Log** and expand any recorded change to inspect its redacted `Field | Before | After` diff table.
+4. Export CSV or JSON directly from the Settings Audit Log, or open **Operator Help (`?`) → Export Support Bundle** where `backend/admin-settings-audit.jsonl` is automatically bundled with zero secrets.
 
 ## Track C — OSCAR Viewer Console Operations
 
@@ -324,7 +350,7 @@ Open Help (?) to browse the localized Operator Quick Guide & Glossary, export th
 
 Open Users & Access (/users) to enroll offline WebAuthn Passkeys, bulk-enroll a CSV user list with 1-tap setup QR codes, mint scoped Federation Service Tokens, and launch Servers (/servers?auth=bearer) in Federation Token mode.
 
-- **Video:** [Watch `19-viewer-users-passkeys-and-access.mp4` (39.5s, 3056.4 KiB)](videos/19-viewer-users-passkeys-and-access.mp4) · [WebVTT Captions](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT Captions](captions/19-viewer-users-passkeys-and-access.srt)
+- **Video:** [Watch `19-viewer-users-passkeys-and-access.mp4` (40s, 3052.1 KiB)](videos/19-viewer-users-passkeys-and-access.mp4) · [WebVTT Captions](captions/19-viewer-users-passkeys-and-access.vtt) · [SRT Captions](captions/19-viewer-users-passkeys-and-access.srt)
 
 1. Open **Users & Access** (`/users`) from the navigation drawer to inspect persistent session status (`Stays signed in until you click Log Out`), register offline **Passkeys / YubiKeys**, or update a local OSCAR password (separate from Authentik Zero-Trust SSO credentials).
 2. Switch to **Users & Roles** and click **Bulk Enroll (CSV / Paste)** to upload or paste a CSV/Excel user list (`username, role, display_name, views`), preview validated rows, and click **Enroll User(s) & Generate QR Pack**.
@@ -383,7 +409,7 @@ Open Runtime Extensions (/extensions) to inspect OSCAR's shipped built-in defaul
 
 Configure per-lane ControlByWeb WebRelay-Quad HTTP/XML control in Status of Health (/health), inspect live R1-R4 coil telemetry and Code 9999 / Code 9998 suppression counts, fire timed commissioning pulses on Gamma Red + Siren (R3) and Neutron Blue (R4), and open the anytime Guided Walkthrough refresher.
 
-- **Video:** [Watch `29-lane-webrelay-lights-and-sound.mp4` (44s, 2607.8 KiB)](videos/29-lane-webrelay-lights-and-sound.mp4) · [WebVTT Captions](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT Captions](captions/29-lane-webrelay-lights-and-sound.srt)
+- **Video:** [Watch `29-lane-webrelay-lights-and-sound.mp4` (44.5s, 2787.6 KiB)](videos/29-lane-webrelay-lights-and-sound.mp4) · [WebVTT Captions](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT Captions](captions/29-lane-webrelay-lights-and-sound.srt)
 
 1. Sign in as an **Administrator**, open **Status of Health (`/health`)**, and click **Lights & Sound** on **Lane01** to open the native `<dialog>` WebRelay-Quad control modal.
 2. Enter the lane's ControlByWeb `WebRelay-Quad` IPv4/hostname (`198.51.100.21`), port (`80`), pulse duration (`5 s`), and mode (`AUTO`), click **Test Connection**, and click **Save & Apply to Lane**.
@@ -395,7 +421,7 @@ Configure per-lane ControlByWeb WebRelay-Quad HTTP/XML control in Status of Heal
 
 Open Users & Access -> System Update (/users?tab=update), keep production portals on Production (Stable — Latest) by default or opt into Development (Pre-release) on evaluation nodes, SHA-256-verify releases anonymously with zero GitHub account or token, confirm sibling-directory installation with automatic fail-safe rollback, and stage air-gapped .zip bundles on offline portals.
 
-- **Video:** [Watch `30-zero-login-github-system-update.mp4` (44s, 1328.7 KiB)](videos/30-zero-login-github-system-update.mp4) · [WebVTT Captions](captions/30-zero-login-github-system-update.vtt) · [SRT Captions](captions/30-zero-login-github-system-update.srt)
+- **Video:** [Watch `30-zero-login-github-system-update.mp4` (42s, 2080.7 KiB)](videos/30-zero-login-github-system-update.mp4) · [WebVTT Captions](captions/30-zero-login-github-system-update.vtt) · [SRT Captions](captions/30-zero-login-github-system-update.srt)
 
 1. Open **Users & Access -> System Update** (`/users?tab=update`) to verify `Zero GitHub Login Required`, `Host Update Agent: Active`, and the **Release Channel** toggle defaulting to **Production (Stable — Latest)**.
 2. Optionally toggle **Development (Pre-release — Opt-in)** on evaluation/staging nodes to discover pre-releases (`v4.0.0-dev.*`) alongside stable releases, or return to **Production (Stable — Latest)** at any time, then click **Check GitHub Releases**.
@@ -415,13 +441,13 @@ Open Custom Dashboards (/dashboards) to launch starter templates such as Multi-L
 4. Click **Done** to lock the view-scoped layout and use **Import / Export** to download or restore validated JSON layouts (`<= 512 KiB`).
 
 <a id="33-mobile-radiation-detectors"></a>
-### 33. Configure & Monitor Mobile Radiation Detectors (RS-350 & Kromek D5)
+### 33. Configure & Monitor Mobile Radiation Detectors (RS-350, Kromek D5 & OSCAR-MIKE Phone)
 
-Provision a Mobile Detector System (RS-350 Backpack or Kromek D5) on the Mobile Detectors tab in the unified Admin Console (/admin/), track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).
+Provision a Mobile Detector System (RS-350 Backpack, Kromek D5, or OSCAR-MIKE Phone) on the Mobile Detectors tab in the unified Admin Console (/admin/), track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).
 
-- **Video:** [Watch `33-mobile-radiation-detectors.mp4` (39.5s, 2101 KiB)](videos/33-mobile-radiation-detectors.mp4) · [WebVTT Captions](captions/33-mobile-radiation-detectors.vtt) · [SRT Captions](captions/33-mobile-radiation-detectors.srt)
+- **Video:** [Watch `33-mobile-radiation-detectors.mp4` (37.5s, 2929.7 KiB)](videos/33-mobile-radiation-detectors.mp4) · [WebVTT Captions](captions/33-mobile-radiation-detectors.vtt) · [SRT Captions](captions/33-mobile-radiation-detectors.srt)
 
-1. In the unified **Admin Console** (`/admin/?tab=mobile`), click **Add Mobile Detector** (`PatrolRS350`), select **RS-350 Backpack** (or **Kromek D5**), enter the detector TCP host and port, and click **Save & Apply** + **Start**.
+1. In the unified **Admin Console** (`/admin/?tab=mobile`), click **Add Mobile Detector** (`PatrolRS350`), select **RS-350 Backpack** (or **Kromek D5** / **OSCAR-MIKE Phone**), enter the detector TCP host and port for backpack units, and click **Save & Apply** + **Start**.
 2. Open **Map** (`/map`) to track the live roving walker marker, GPS breadcrumb trail, and spectroscopic alarm popups alongside fixed portal lanes.
 3. Click the mobile unit marker to open **Lane View** (`/lane-view`) and inspect the **LIVE** telemetry card, GPS coordinates, real-time gamma/neutron count waveforms, and full-channel energy spectrum.
 
@@ -564,14 +590,14 @@ Use the compact standalone oscar-4.0.0-autoinstall-usb-creator.zip on Windows 11
 <a id="35-federation-hub-setup-site-connect-and-patching"></a>
 ### 35. Deploy, Connect & Manage the Zero-Trust Federation Hub
 
-Initialize the self-hosted Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site, manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.
+Initialize the self-hosted 7-container Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site (with optional --enable-mobile-ingest for cellular phones), manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.
 
-- **Video:** [Watch `35-federation-hub-setup-site-connect-and-patching.mp4` (71s, 2628 KiB)](videos/35-federation-hub-setup-site-connect-and-patching.mp4) · [WebVTT Captions](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT Captions](captions/35-federation-hub-setup-site-connect-and-patching.srt)
+- **Video:** [Watch `35-federation-hub-setup-site-connect-and-patching.mp4` (66.5s, 2393.1 KiB)](videos/35-federation-hub-setup-site-connect-and-patching.mp4) · [WebVTT Captions](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT Captions](captions/35-federation-hub-setup-site-connect-and-patching.srt)
 
-1. Bootstrap the Hub once with `sudo ./oscar-hub.sh init --domain hub.example.org` and enroll each OSCAR site with `oscar.sh remote-access enable` using a single-use WireGuard key.
+1. Bootstrap the 7-container Hub once with `sudo ./oscar-hub.sh init --domain hub.example.org` and enroll each OSCAR site with `oscar.sh remote-access enable` (plus optional `--enable-mobile-ingest` for cellular OSCAR-MIKE phones).
 2. Open the authenticated **Hub Control Center (`https://hub.example.org/`)** under **Sites & Tunnels** to monitor live WireGuard status, register new sites, or reveal Zero-Click SSO setup values.
 3. Open **Users & Invites**, click **+ Invite User / Tester**, pick their OSCAR role, and copy or send the ready-to-send **2-step Passkey + Video #34 onboarding email**.
-4. Open **Updates & Backups** to verify container health, apply ORNL-tested security releases protected by the **Breaking-Change Guard & automatic rollback**, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR `/users`.
+4. Open **Updates & Backups** to verify 7-container stack health, apply ORNL-tested security releases protected by the **Breaking-Change Guard & automatic rollback**, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR `/users`.
 
 <a id="36-ups-monitoring-and-controlled-shutdown"></a>
 ### 36. Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown

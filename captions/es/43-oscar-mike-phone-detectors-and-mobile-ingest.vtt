@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.040 --> 00:00:13.592
+En /admin/?tab=mobile, seleccione Teléfono OSCAR-MIKE (sin host ni puerto) y verifique
+/sensorhub/buckets/mobile/<laneKey>.
+
+2
+00:00:14.909 --> 00:00:25.509
+En Usuarios y Roles (/users), cree una cuenta mobile-ingest limitada solo a cargas del
+teléfono, sin acceso web.
+
+3
+00:00:28.050 --> 00:00:39.490
+En Mapa (/map), siga el marcador móvil en vivo y abra su ventana emergente con tasas,
+dosis, batería y estado de alarma.
+
+4
+00:00:39.778 --> 00:00:51.876
+Opcionalmente active --enable-mobile-ingest en el Federation Hub para cargar por HTTPS
+celular sin acceso VPN plano.

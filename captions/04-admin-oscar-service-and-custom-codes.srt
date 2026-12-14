@@ -4,8 +4,10 @@ Open the unified Admin Console (/admin/) and select the OSCAR Service tab.
 
 2
 00:00:08,482 --> 00:00:20,388
-Inspect Video Retention, Storage Pressure guardrails, and Custom Disposition Codes, then click Save & Apply.
+Inspect Video Retention, Storage Pressure guardrails, and Custom Disposition Codes, then
+click Save & Apply.
 
 3
 00:00:20,428 --> 00:00:33,399
-Switch to the Site Reference tab to inspect the 4-level Zero-Secret SVG topology and download print-ready HTML or JSON.
+Switch to the Site Reference tab to inspect the 4-level Zero-Secret SVG topology and
+download print-ready HTML or JSON.

@@ -1,11 +1,14 @@
 1
 00:00:00,040 --> 00:00:20,155
-Cliquez sur + Ajouter une voie ou modifiez Lane01 dans Voies et CSV pour configurer RPM, caméras RTSP, coordonnées et occupation prolongée.
+Cliquez sur + Ajouter une voie ou modifiez Lane01 dans Voies et CSV pour configurer RPM,
+caméras RTSP, coordonnées et occupation prolongée.
 
 2
 00:00:20,522 --> 00:00:30,067
-Passez à l'onglet Plan de Site et saisissez les coordonnées géoréférencées bas-gauche et haut-droit.
+Passez à l'onglet Plan de Site et saisissez les coordonnées géoréférencées bas-gauche et
+haut-droit.
 
 3
 00:00:30,107 --> 00:00:38,468
-Cliquez sur Enregistrer et appliquer pour publier de façon atomique les repères de voies et les limites du site.
+Cliquez sur Enregistrer et appliquer pour publier de façon atomique les repères de voies
+et les limites du site.

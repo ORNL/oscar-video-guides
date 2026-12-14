@@ -1,10 +1,12 @@
 1
 00:00:00,040 --> 00:00:21,532
-Select Lane01 on the Dashboard to open live Lane Details (/lane-view) and stream multi-second telemetry.
+Select Lane01 on the Dashboard to open live Lane Details (/lane-view) and stream
+multi-second telemetry.
 
 2
 00:00:21,572 --> 00:00:53,012
-Monitor live camera video alongside multi-point TOTALS waveforms, then inspect GAMMA DETECTORS and NEUTRON DETECTORS.
+Monitor live camera video alongside multi-point TOTALS waveforms, then inspect GAMMA
+DETECTORS and NEUTRON DETECTORS.
 
 3
 00:00:53,052 --> 00:01:01,413

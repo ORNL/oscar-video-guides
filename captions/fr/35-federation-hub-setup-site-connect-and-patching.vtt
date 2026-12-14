@@ -1,26 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:25.363
-Initialisez le Hub une fois avec oscar-hub.sh init,
-puis connectez chaque site OSCAR via remote-access enable.
+00:00:00.040 --> 00:00:21.810
+Initialisez le Hub à 7 conteneurs via oscar-hub.sh init et inscrivez chaque site (avec
+--enable-mobile-ingest en option).
 
 2
-00:00:26.164 --> 00:00:35.925
-Ouvrez le Centre de contrôle (https://hub.example.org/) pour suivre
-les sites WireGuard, ajouter des tunnels et voir les valeurs SSO.
+00:00:22.393 --> 00:00:32.154
+Ouvrez le Centre de Contrôle Hub (https://hub.example.org/) pour suivre les sites
+WireGuard, tunnels et réglages SSO.
 
 3
-00:00:36.332 --> 00:00:48.782
-Dans Utilisateurs et invitations, cliquez sur + Invite User / Tester
-pour attribuer un rôle et générer l'e-mail Passkey + Vidéo #34.
+00:00:32.204 --> 00:00:44.484
+Dans Utilisateurs et Invitations, cliquez sur + Inviter pour assigner un rôle et
+générer un e-mail Passkey en 2 étapes.
 
 4
-00:00:48.977 --> 00:00:59.157
-Dans Mises à jour et sauvegardes, vérifiez la santé, appliquez les
-correctifs ORNL protégés et lancez des sauvegardes atomiques.
+00:00:44.552 --> 00:00:54.733
+Dans Mises à jour et Sauvegardes, vérifiez les 7 conteneurs, appliquez les versions
+ORNL et lancez des sauvegardes.
 
 5
-00:00:59.493 --> 00:01:10.093
-Depuis Utilisateurs et accès (/users), ouvrez la console du Hub en
-1 clic ou vérifiez les en-têtes SSO du tunnel Zero-Trust.
+00:00:55.250 --> 00:01:05.850
+Depuis OSCAR /users, ouvrez la console Hub en 1 clic ou vérifiez les en-têtes SSO du
+tunnel Zero-Trust.

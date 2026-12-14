@@ -1,11 +1,14 @@
 1
 00:00:00,040 --> 00:00:20,155
-Pulse + Añadir carril o edite Lane01 en Carriles y CSV para configurar RPM, cámaras RTSP, coordenadas y ocupación extendida.
+Pulse + Añadir carril o edite Lane01 en Carriles y CSV para configurar RPM, cámaras
+RTSP, coordenadas y ocupación extendida.
 
 2
 00:00:20,522 --> 00:00:30,067
-Cambie a la pestaña Diagrama del Sitio e introduzca las coordenadas georreferenciadas inferior izquierda y superior derecha.
+Cambie a la pestaña Diagrama del Sitio e introduzca las coordenadas georreferenciadas
+inferior izquierda y superior derecha.
 
 3
 00:00:30,107 --> 00:00:38,468
-Haga clic en Guardar y aplicar para publicar atómicamente los marcadores de carriles y los límites del sitio.
+Haga clic en Guardar y aplicar para publicar atómicamente los marcadores de carriles y
+los límites del sitio.
