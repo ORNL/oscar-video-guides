@@ -15,5 +15,5 @@
 
 4
 00:00:39,778 --> 00:00:51,876
-اختيارياً فعّل --enable-mobile-ingest على Federation Hub للرفع عبر HTTPS الخلوي دون
+اختيارياً فعّل --mobile-ingest على Federation Hub للرفع عبر HTTPS الخلوي دون
 وصول مباشر لشبكة VPN.

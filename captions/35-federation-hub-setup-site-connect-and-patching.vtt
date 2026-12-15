@@ -3,7 +3,7 @@ WEBVTT
 1
 00:00:00.040 --> 00:00:21.810
 Bootstrap the 7-container Hub once with oscar-hub.sh init, then enroll each OSCAR site
-(with optional --enable-mobile-ingest for field phones).
+(with optional --mobile-ingest for field phones).
 
 2
 00:00:22.393 --> 00:00:32.154

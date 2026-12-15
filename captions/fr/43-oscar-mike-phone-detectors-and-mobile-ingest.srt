@@ -15,5 +15,5 @@ dose, batterie et alarme.
 
 4
 00:00:39,778 --> 00:00:51,876
-Activez --enable-mobile-ingest sur le Federation Hub pour recevoir les téléphones par
+Activez --mobile-ingest sur le Federation Hub pour recevoir les téléphones par
 HTTPS cellulaire sans accès VPN.

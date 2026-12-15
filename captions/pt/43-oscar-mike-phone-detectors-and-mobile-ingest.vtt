@@ -17,5 +17,5 @@ dose, bateria e alarme.
 
 4
 00:00:39.778 --> 00:00:51.876
-Opcionalmente ative --enable-mobile-ingest no Federation Hub para envios por HTTPS
+Opcionalmente ative --mobile-ingest no Federation Hub para envios por HTTPS
 celular sem acesso VPN direto.

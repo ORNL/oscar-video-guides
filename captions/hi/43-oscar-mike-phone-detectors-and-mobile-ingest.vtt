@@ -17,5 +17,5 @@ WEBVTT
 
 4
 00:00:39.778 --> 00:00:51.876
-वैकल्पिक रूप से Federation Hub पर --enable-mobile-ingest सक्षम करें ताकि फ़ोन बिना VPN
+वैकल्पिक रूप से Federation Hub पर --mobile-ingest सक्षम करें ताकि फ़ोन बिना VPN
 सेल्युलर HTTPS से अपलोड करें।

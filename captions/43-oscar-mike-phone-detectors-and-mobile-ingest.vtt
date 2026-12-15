@@ -17,5 +17,5 @@ gamma/neutron rates, dose, battery, and alarm status.
 
 4
 00:00:39.778 --> 00:00:51.876
-Optionally enable --enable-mobile-ingest on the Federation Hub so field phones upload
+Optionally enable --mobile-ingest on the Federation Hub so field phones upload
 over cellular HTTPS without VPN network access.

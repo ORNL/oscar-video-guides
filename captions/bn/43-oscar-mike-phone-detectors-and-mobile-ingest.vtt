@@ -18,4 +18,4 @@ WEBVTT
 4
 00:00:39.778 --> 00:00:51.876
 VPN ছাড়াই সেলুলার HTTPS আপলোডের জন্য ঐচ্ছিকভাবে Federation Hub-এ
---enable-mobile-ingest সক্রিয় করুন।
+--mobile-ingest সক্রিয় করুন।

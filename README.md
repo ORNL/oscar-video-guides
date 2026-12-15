@@ -203,7 +203,7 @@ Provision an OSCAR-MIKE Android phone detector in /admin/?tab=mobile with zero h
 1. Open **Admin Console → Mobile Detectors** (`/admin/?tab=mobile`), click **+ Add Mobile Detector**, select **OSCAR-MIKE Phone** (host and port are omitted because the phone dials in), and note the generated `/sensorhub/buckets/mobile/<laneKey>` upload endpoint.
 2. Open **Users & Access → Users & Roles** (`/users`) to create a dedicated `mobile-ingest` upload account scoped solely to phone ingest endpoints with zero web console login.
 3. Open **Map** (`/map`) while the OSCAR-MIKE phone streams readings to track its live GPS marker, gamma/neutron rate, dose rate, battery levels, and alarm popups.
-4. On sites behind the Zero-Trust Federation Hub, optionally enable `--enable-mobile-ingest` in `oscar-hub.sh add-site` so field phones upload over cellular HTTPS without VPN access.
+4. On sites behind the Zero-Trust Federation Hub, optionally enable `--mobile-ingest` in `oscar-hub.sh add-site` so field phones upload over cellular HTTPS without VPN access.
 
 <a id="44-admin-danger-zone-locked-fields-and-audit-log"></a>
 ### 44. Use Admin Caution Notices, Danger Zones, Locked Fields & Settings Audit Log
@@ -590,11 +590,11 @@ Use the compact standalone oscar-4.0.0-autoinstall-usb-creator.zip on Windows 11
 <a id="35-federation-hub-setup-site-connect-and-patching"></a>
 ### 35. Deploy, Connect & Manage the Zero-Trust Federation Hub
 
-Initialize the self-hosted 7-container Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site (with optional --enable-mobile-ingest for cellular phones), manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.
+Initialize the self-hosted 7-container Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site (with optional --mobile-ingest for cellular phones), manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.
 
 - **Video:** [Watch `35-federation-hub-setup-site-connect-and-patching.mp4` (66.5s, 2393.1 KiB)](videos/35-federation-hub-setup-site-connect-and-patching.mp4) · [WebVTT Captions](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT Captions](captions/35-federation-hub-setup-site-connect-and-patching.srt)
 
-1. Bootstrap the 7-container Hub once with `sudo ./oscar-hub.sh init --domain hub.example.org` and enroll each OSCAR site with `oscar.sh remote-access enable` (plus optional `--enable-mobile-ingest` for cellular OSCAR-MIKE phones).
+1. Bootstrap the 7-container Hub once with `sudo ./oscar-hub.sh init --domain hub.example.org` and enroll each OSCAR site with `oscar.sh remote-access enable` (plus optional `--mobile-ingest` for cellular OSCAR-MIKE phones).
 2. Open the authenticated **Hub Control Center (`https://hub.example.org/`)** under **Sites & Tunnels** to monitor live WireGuard status, register new sites, or reveal Zero-Click SSO setup values.
 3. Open **Users & Invites**, click **+ Invite User / Tester**, pick their OSCAR role, and copy or send the ready-to-send **2-step Passkey + Video #34 onboarding email**.
 4. Open **Updates & Backups** to verify 7-container stack health, apply ORNL-tested security releases protected by the **Breaking-Change Guard & automatic rollback**, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR `/users`.

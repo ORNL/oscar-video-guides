@@ -15,5 +15,5 @@
 
 4
 00:00:39,778 --> 00:00:51,876
-Опционально включите --enable-mobile-ingest на Federation Hub для загрузки по сотовому
+Опционально включите --mobile-ingest на Federation Hub для загрузки по сотовому
 HTTPS без VPN-доступа.

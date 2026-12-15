@@ -17,5 +17,5 @@ WEBVTT
 
 4
 00:00:39.778 --> 00:00:51.876
-Προαιρετικά ενεργοποιήστε --enable-mobile-ingest στο Federation Hub για μεταφόρτωση
+Προαιρετικά ενεργοποιήστε --mobile-ingest στο Federation Hub για μεταφόρτωση
 μέσω κινητού HTTPS χωρίς VPN.
