@@ -1357,7 +1357,7 @@
             <p class="meta">Track A — Deployment &amp; Lifecycle (CLI) · 66.5s · 2393.1 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Initialize the self-hosted 7-container Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site (with optional --enable-mobile-ingest for cellular phones), manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.</p>
+        <p class="summary">Initialize the self-hosted 7-container Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site (with optional --mobile-ingest for cellular phones), manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/35-federation-hub-setup-site-connect-and-patching.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/35-federation-hub-setup-site-connect-and-patching.vtt" default>
@@ -1373,7 +1373,7 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/35-federation-hub-setup-site-connect-and-patching.vtt">
         </video>
         <ol class="steps">
-            <li>Bootstrap the 7-container Hub once with <code>sudo ./oscar-hub.sh init --domain hub.example.org</code> and enroll each OSCAR site with <code>oscar.sh remote-access enable</code> (plus optional <code>--enable-mobile-ingest</code> for cellular OSCAR-MIKE phones).</li>
+            <li>Bootstrap the 7-container Hub once with <code>sudo ./oscar-hub.sh init --domain hub.example.org</code> and enroll each OSCAR site with <code>oscar.sh remote-access enable</code> (plus optional <code>--mobile-ingest</code> for cellular OSCAR-MIKE phones).</li>
             <li>Open the authenticated <strong>Hub Control Center (<code>https://hub.example.org/</code>)</strong> under <strong>Sites &amp; Tunnels</strong> to monitor live WireGuard status, register new sites, or reveal Zero-Click SSO setup values.</li>
             <li>Open <strong>Users &amp; Invites</strong>, click <strong>+ Invite User / Tester</strong>, pick their OSCAR role, and copy or send the ready-to-send <strong>2-step Passkey + Video #34 onboarding email</strong>.</li>
             <li>Open <strong>Updates &amp; Backups</strong> to verify 7-container stack health, apply ORNL-tested security releases protected by the <strong>Breaking-Change Guard &amp; automatic rollback</strong>, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR <code>/users</code>.</li>
@@ -1664,7 +1664,7 @@
             <li>Open <strong>Admin Console → Mobile Detectors</strong> (<code>/admin/?tab=mobile</code>), click <strong>+ Add Mobile Detector</strong>, select <strong>OSCAR-MIKE Phone</strong> (host and port are omitted because the phone dials in), and note the generated <code>/sensorhub/buckets/mobile/&lt;laneKey&gt;</code> upload endpoint.</li>
             <li>Open <strong>Users &amp; Access → Users &amp; Roles</strong> (<code>/users</code>) to create a dedicated <code>mobile-ingest</code> upload account scoped solely to phone ingest endpoints with zero web console login.</li>
             <li>Open <strong>Map</strong> (<code>/map</code>) while the OSCAR-MIKE phone streams readings to track its live GPS marker, gamma/neutron rate, dose rate, battery levels, and alarm popups.</li>
-            <li>On sites behind the Zero-Trust Federation Hub, optionally enable <code>--enable-mobile-ingest</code> in <code>oscar-hub.sh add-site</code> so field phones upload over cellular HTTPS without VPN access.</li>
+            <li>On sites behind the Zero-Trust Federation Hub, optionally enable <code>--mobile-ingest</code> in <code>oscar-hub.sh add-site</code> so field phones upload over cellular HTTPS without VPN access.</li>
         </ol>
         <div class="links">
           <a href="videos/43-oscar-mike-phone-detectors-and-mobile-ingest.mp4" aria-label="MP4 Video — Module 43: Configure OSCAR-MIKE Phone Detectors, mobile-ingest Role &amp; Hub Route">MP4 Video</a>

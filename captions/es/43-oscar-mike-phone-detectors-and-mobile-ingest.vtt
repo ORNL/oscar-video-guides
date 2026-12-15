@@ -17,5 +17,5 @@ dosis, batería y estado de alarma.
 
 4
 00:00:39.778 --> 00:00:51.876
-Opcionalmente active --enable-mobile-ingest en el Federation Hub para cargar por HTTPS
+Opcionalmente active --mobile-ingest en el Federation Hub para cargar por HTTPS
 celular sin acceso VPN plano.

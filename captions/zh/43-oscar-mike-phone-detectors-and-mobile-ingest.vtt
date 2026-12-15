@@ -15,4 +15,4 @@ WEBVTT
 
 4
 00:00:39.778 --> 00:00:51.876
-可选在 Federation Hub 启用 --enable-mobile-ingest，让外勤手机经由蜂窝 HTTPS 上传且无需 VPN 网络访问。
+可选在 Federation Hub 启用 --mobile-ingest，让外勤手机经由蜂窝 HTTPS 上传且无需 VPN 网络访问。

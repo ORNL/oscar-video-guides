@@ -1,7 +1,7 @@
 1
 00:00:00,040 --> 00:00:21,810
 Inicialize o Hub de 7 contêineres com oscar-hub.sh init e cadastre cada site (com
---enable-mobile-ingest opcional).
+--mobile-ingest opcional).
 
 2
 00:00:22,393 --> 00:00:32,154

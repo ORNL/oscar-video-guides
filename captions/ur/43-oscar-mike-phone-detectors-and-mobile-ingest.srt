@@ -16,4 +16,4 @@
 4
 00:00:39,778 --> 00:00:51,876
 بغیر VPN سیلولر HTTPS اپ لوڈ کے لیے اختیاری طور پر Federation Hub پر
---enable-mobile-ingest فعال کریں۔
+--mobile-ingest فعال کریں۔

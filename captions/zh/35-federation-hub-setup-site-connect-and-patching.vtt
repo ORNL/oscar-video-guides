@@ -2,7 +2,7 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:21.810
-使用 oscar-hub.sh init 启动 7 容器 Hub，并注册各 OSCAR 站点（可选 --enable-mobile-ingest 支持手机上传）。
+使用 oscar-hub.sh init 启动 7 容器 Hub，并注册各 OSCAR 站点（可选 --mobile-ingest 支持手机上传）。
 
 2
 00:00:22.393 --> 00:00:32.154
