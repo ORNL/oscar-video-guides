@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Active Development Notice:** This repository is part of [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. Features, workflows, and UI elements may evolve between releases; please report issues or feedback via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.5 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.10 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -48,7 +48,7 @@ All 44 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 06 | [Configure a Lane System & Georeferenced Site Diagram](#06-admin-manual-lane-and-site-diagram) ([MP4](videos/06-admin-manual-lane-and-site-diagram.mp4)) | Track B | 39s | 1421.8 KiB | [VTT](captions/06-admin-manual-lane-and-site-diagram.vtt) · [SRT](captions/06-admin-manual-lane-and-site-diagram.srt) |
 | 07 | [Upload External EML VM-250 Plugin & Enable Per-Lane EML](#07-admin-eml-plugin-setup) ([MP4](videos/07-admin-eml-plugin-setup.mp4)) | Track B | 28.5s | 1892 KiB | [VTT](captions/07-admin-eml-plugin-setup.vtt) · [SRT](captions/07-admin-eml-plugin-setup.srt) |
 | 08 | [Sign In to OSCAR Viewer, Switch Language & Manage Nodes](#08-viewer-signin-language-and-nodes) ([MP4](videos/08-viewer-signin-language-and-nodes.mp4)) | Track C | 31.5s | 3838.2 KiB | [VTT](captions/08-viewer-signin-language-and-nodes.vtt) · [SRT](captions/08-viewer-signin-language-and-nodes.srt) |
-| 09 | [Monitor Live 50-Lane Dashboard & Inspect Alarm Rows](#09-dashboard-monitoring-and-quick-adjudication) ([MP4](videos/09-dashboard-monitoring-and-quick-adjudication.mp4)) | Track C | 29.5s | 2274.1 KiB | [VTT](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT](captions/09-dashboard-monitoring-and-quick-adjudication.srt) |
+| 09 | [Monitor Live 50-Lane Dashboard, Alarm Banner & Event Details](#09-dashboard-monitoring-and-quick-adjudication) ([MP4](videos/09-dashboard-monitoring-and-quick-adjudication.mp4)) | Track C | 40s | 3079.7 KiB | [VTT](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT](captions/09-dashboard-monitoring-and-quick-adjudication.srt) |
 | 10 | [Scope Workstation Lanes with Fail-Closed Operational Views](#10-operational-views-scoping) ([MP4](videos/10-operational-views-scoping.mp4)) | Track C | 29s | 1164.3 KiB | [VTT](captions/10-operational-views-scoping.vtt) · [SRT](captions/10-operational-views-scoping.srt) |
 | 11 | [Inspect Live Lane Camera Stream & Gamma/Neutron Waveforms](#11-live-lane-video-and-charts) ([MP4](videos/11-live-lane-video-and-charts.mp4)) | Track C | 62s | 3584.1 KiB | [VTT](captions/11-live-lane-video-and-charts.vtt) · [SRT](captions/11-live-lane-video-and-charts.srt) |
 | 12 | [Filter Event Log by UpSet Categories, Vehicle ID, Adjudication Code & Event UUID](#12-event-log-filtering-and-adjudication-codes) ([MP4](videos/12-event-log-filtering-and-adjudication-codes.mp4)) | Track C | 56.5s | 4116.8 KiB | [VTT](captions/12-event-log-filtering-and-adjudication-codes.vtt) · [SRT](captions/12-event-log-filtering-and-adjudication-codes.srt) |
@@ -70,7 +70,7 @@ All 44 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 28 | [Master OSCAR in the 23-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.6s | 4151.4 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
 | 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44.5s | 2787.6 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
 | 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 42s | 2080.7 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
-| 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 67s | 1764.6 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
+| 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (Server & Desktop Profiles)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 66.5s | 2453.3 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 38.5s | 4743.3 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350, Kromek D5 & OSCAR-MIKE Phone)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 37.5s | 2929.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 47.5s | 3743.8 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
@@ -90,11 +90,11 @@ All 44 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 <a id="01-deployment-init-and-credentials"></a>
 ### 01. Initialize OSCAR Deployment, Admin Credentials & TLS
 
-Extract a clean OSCAR 4.0.0 release archive on Ubuntu Server 24.04/26.04 LTS or Windows 11, initialize administrator credentials, TLS SAN certificates, JDK 25 LTS runtime, and native PostgreSQL 19.0 versioned PGDATA with oscar init, and verify healthy container startup.
+Extract a clean OSCAR 4.5.10 release archive on Ubuntu Server 24.04/26.04 LTS or Windows 11, initialize administrator credentials, TLS SAN certificates, JDK 25 LTS runtime, and native PostgreSQL 19.0 versioned PGDATA with oscar init, and verify healthy container startup.
 
 - **Video:** [Watch `01-deployment-init-and-credentials.mp4` (27s, 600.1 KiB)](videos/01-deployment-init-and-credentials.mp4) · [WebVTT Captions](captions/01-deployment-init-and-credentials.vtt) · [SRT Captions](captions/01-deployment-init-and-credentials.srt)
 
-1. Extract `oscar-4.0.0.zip` into a clean release directory on Ubuntu Server 24.04 / 26.04 LTS or Windows 11 and change into `oscar-4.0.0/`.
+1. Extract `oscar-4.5.10.zip` into a clean release directory on Ubuntu Server 24.04 / 26.04 LTS or Windows 11 and change into `oscar-4.5.10/`.
 2. Run `sudo bash oscar.sh init` (or `.\oscar.bat init` on Windows 11) and supply the deployment hostname, IANA timezone, and administrator password (`>= 14` characters).
 3. Allow `init` to generate deployment-bound PostgreSQL 19 secrets, TLS gateway certificates, native versioned `PGDATA=/var/lib/postgresql/19/docker`, and external `oscar_oscar_state` / `oscar_postgres_data` volumes.
 4. Run `sudo bash oscar.sh status` (or `.\oscar.bat status`) to confirm `oscar-gateway`, `oscar`, and `oscar-postgis` report `running (healthy)`.
@@ -203,7 +203,7 @@ Provision an OSCAR-MIKE Android phone detector in /admin/?tab=mobile with zero h
 1. Open **Admin Console → Mobile Detectors** (`/admin/?tab=mobile`), click **+ Add Mobile Detector**, select **OSCAR-MIKE Phone** (host and port are omitted because the phone dials in), and note the generated `/sensorhub/buckets/mobile/<laneKey>` upload endpoint.
 2. Open **Users & Access → Users & Roles** (`/users`) to create a dedicated `mobile-ingest` upload account scoped solely to phone ingest endpoints with zero web console login.
 3. Open **Map** (`/map`) while the OSCAR-MIKE phone streams readings to track its live GPS marker, gamma/neutron rate, dose rate, battery levels, and alarm popups.
-4. On sites behind the Zero-Trust Federation Hub, optionally enable `--mobile-ingest` in `oscar-hub.sh add-site` so field phones upload over cellular HTTPS without VPN access.
+4. On sites behind the Zero-Trust Federation Hub, optionally enable `--enable-mobile-ingest` in `oscar-hub.sh add-site` so field phones upload over cellular HTTPS without VPN access.
 
 <a id="44-admin-danger-zone-locked-fields-and-audit-log"></a>
 ### 44. Use Admin Caution Notices, Danger Zones, Locked Fields & Settings Audit Log
@@ -231,15 +231,16 @@ Authenticate at the OSCAR TLS gateway login page (with Keep me signed in until I
 3. Open **Servers** (`/servers`) from the navigation drawer to verify **Local Node** status or add federated OSCAR nodes using interactive browser sessions or scoped **Federation Service Tokens (`oscar_fed_...`)**.
 
 <a id="09-dashboard-monitoring-and-quick-adjudication"></a>
-### 09. Monitor Live 50-Lane Dashboard & Inspect Alarm Rows
+### 09. Monitor Live 50-Lane Dashboard, Alarm Banner & Event Details
 
-Monitor real-time 50-lane status tiles and live alarm occupancy rows on the Dashboard, toggle Dashboard Widgets, and launch rapid alarm telemetry and adjudication review.
+Monitor real-time 50-lane status tiles, the post-occupancy multi-pill Global Alarm Banner, and Dashboard Widgets, toggle the Alarm banner setting in Navbar Settings, and launch rapid alarm telemetry and adjudication review.
 
-- **Video:** [Watch `09-dashboard-monitoring-and-quick-adjudication.mp4` (29.5s, 2274.1 KiB)](videos/09-dashboard-monitoring-and-quick-adjudication.mp4) · [WebVTT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.srt)
+- **Video:** [Watch `09-dashboard-monitoring-and-quick-adjudication.mp4` (40s, 3079.7 KiB)](videos/09-dashboard-monitoring-and-quick-adjudication.mp4) · [WebVTT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.vtt) · [SRT Captions](captions/09-dashboard-monitoring-and-quick-adjudication.srt)
 
-1. Open the OSCAR **Dashboard** (`/`) to monitor the collapsed **Lane Status** exception strip (expandable on demand for all 50 portal tiles) and use **Dashboard Widgets** to toggle **Lane Status**, **Unadjudicated Alarms**, or **Map / Preview**.
-2. Review incoming rows in **Unadjudicated Alarms** (with explicit `Gamma (CPS)` / `Neutron (CPS)` Event Preview traces) and open a row's action menu (`⋮` -> **Details**).
-3. Inspect the populated **Gamma** and **Neutron** count-rate waveforms alongside the **Adjudication Form** on **Event Details**.
+1. Open the OSCAR **Dashboard** (`/`) to monitor the collapsed **Lane Status** exception strip, the **Unadjudicated Alarms** table, and the post-occupancy multi-pill **Global Alarm Banner** (sorted Neutron-first).
+2. Open **Navbar Settings** (gear icon) to verify or toggle **Alarm banner** alongside **Desktop Notifications** and **Alarm Volume**.
+3. Review incoming rows in **Unadjudicated Alarms** and open a row's action menu (`⋮` -> **Details**) to jump into **Event Details**.
+4. Inspect the populated **Gamma** and **Neutron** count-rate waveforms alongside the **Adjudication Form** on **Event Details**.
 
 <a id="10-operational-views-scoping"></a>
 ### 10. Scope Workstation Lanes with Fail-Closed Operational Views
@@ -340,7 +341,7 @@ Open Help (?) to browse the localized Operator Quick Guide & Glossary, export th
 
 - **Video:** [Watch `18-operator-help-and-support-bundle.mp4` (38.5s, 3517.1 KiB)](videos/18-operator-help-and-support-bundle.mp4) · [WebVTT Captions](captions/18-operator-help-and-support-bundle.vtt) · [SRT Captions](captions/18-operator-help-and-support-bundle.srt)
 
-1. Click the **Help (`?`)** button in the OSCAR Viewer top navigation bar to open the localized **OSCAR 4.5.0 Operator Quick Guide & Glossary** (`11` languages).
+1. Click the **Help (`?`)** button in the OSCAR Viewer top navigation bar to open the localized **OSCAR 4.5.10 Operator Quick Guide & Glossary** (`11` languages).
 2. Open **Manual & Video Guides** to access `/admin/`, the 42 built-in workflow video guides, **Export Site Reference**, and **Export Support Bundle** (merging the 400-event browser Flight Recorder with rolling server logs into `oscar-support-<UTC>.zip`).
 3. When containers are stopped or unreachable over HTTPS, run `sudo bash oscar.sh support-bundle` (Ubuntu 24.04 / 26.04 LTS) or `.\oscar.bat support-bundle` (Windows 11) on the host to capture `oscar-host-support-<UTC>.zip`.
 4. Inspect `summary.json`, `client/client-diagnostics.json`, and `redaction-report.json` side-by-side to review recent events and confirm automatic `[REDACTED]` credential scrubbing.
@@ -516,11 +517,11 @@ Use OSCAR's Visual Predictive Maintenance Rule & Threshold Editor (/extensions?t
 <a id="22-regression-suite-setup-and-certification"></a>
 ### 22. Install, Configure & Run the End-to-End OSCAR Regression Suite
 
-Install ORNL/oscar-regression, run all 246 offline unit tests, configure .env capability gates and 4-layer safety interlocks, execute smoke, full, release, restore-drill, and ui-endurance profiles across all 23 functional scenarios, and inspect summary.md and CSV evidence.
+Install ORNL/oscar-regression, run all 530 offline unit tests, configure .env capability gates and 4-layer safety interlocks, execute smoke, full, release, restore-drill, and ui-endurance profiles across all 37 functional scenarios, and inspect summary.md and CSV evidence.
 
 - **Video:** [Watch `22-regression-suite-setup-and-certification.mp4` (42.5s, 1748.3 KiB)](videos/22-regression-suite-setup-and-certification.mp4) · [WebVTT Captions](captions/22-regression-suite-setup-and-certification.vtt) · [SRT Captions](captions/22-regression-suite-setup-and-certification.srt)
 
-1. Clone [`ORNL/oscar-regression`](https://github.com/ORNL/oscar-regression), run `npm ci` and `npm run install:browser`, and verify TypeScript compilation and all 246 offline unit tests with `npm run check && npm test`.
+1. Clone [`ORNL/oscar-regression`](https://github.com/ORNL/oscar-regression), run `npm ci` and `npm run install:browser`, and verify TypeScript compilation and all 530 offline unit tests with `npm run check && npm test`.
 2. Copy `.env.example` to `.env` (`chmod 600 .env`), set target, emulator, `RPM_LANE_MAPPING_ACK`, and `DISPOSABLE-STORAGE` safety interlocks, and run `./scripts/rebind-active-release.sh --apply --build-label <label>` after clean-directory upgrades.
 3. Execute `npm run test:smoke` (`13` read-only scenarios), `npm run test:full` (`23` scenarios including faults, alarms, Vehicle OCR, EML, Cargo UFF, Sandbox, WebRelay, and `PARQUET_PRIMARY` retirement), `npm run test:restore-drill`, or `./scripts/run-ui-endurance.sh`.
 4. Review `results/<UTC-timestamp>-<runner>/summary.md`, `functional-results.csv`, `performance.csv`, `storage-performance.csv`, `errors.csv`, and `evidence/` screenshots (`exit 0` requires `0` incorrect checks).
@@ -540,11 +541,11 @@ Prepare unattended 24/7 Windows 11 hosts with native OSCAR-Linux WSL 2 (zero Doc
 <a id="26-ubuntu-hotel-staging-and-airgapped-cutover"></a>
 ### 26. Stage Ubuntu 24.04 Off-Site & Cut Over to Air-Gapped Portal Subnets
 
-Unpack the self-contained Ubuntu 24.04 offline bundle on hotel/office Wi-Fi, identify physical NICs by carrier blink, pre-stage the portal's static Netplan YAML without dropping SSH, expand Ubuntu LVM root storage and initialize OSCAR 4.0.0 offline, then cut over on-site and discover RPMs and RTSP cameras.
+Unpack the self-contained Ubuntu 24.04 offline bundle on hotel/office Wi-Fi, identify physical NICs by carrier blink, pre-stage the portal's static Netplan YAML without dropping SSH, expand Ubuntu LVM root storage and initialize OSCAR 4.5.10 offline, then cut over on-site and discover RPMs and RTSP cameras.
 
 - **Video:** [Watch `26-ubuntu-hotel-staging-and-airgapped-cutover.mp4` (33.5s, 1007.3 KiB)](videos/26-ubuntu-hotel-staging-and-airgapped-cutover.mp4) · [WebVTT Captions](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt) · [SRT Captions](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.srt)
 
-1. Off-site (hotel or staging bench), extract `oscar-4.0.0-ubuntu-x86_64-offline-full.zip`, verify bundle checksums (`sudo bash verify-bundle.sh`), and run `sudo bash oscar.sh identify-nics --watch` while plugging a patch cord into the target NIC to confirm its Linux interface name (`enp2s0`).
+1. Off-site (hotel or staging bench), extract `oscar-4.5.10-ubuntu-x86_64-offline-full.zip`, verify bundle checksums (`sudo bash verify-bundle.sh`), and run `sudo bash oscar.sh identify-nics --watch` while plugging a patch cord into the target NIC to confirm its Linux interface name (`enp2s0`).
 2. Stage the portal's static IPv4 configuration safely without touching active Wi-Fi/SSH via `sudo bash oscar.sh stage-site-network --interface enp2s0 --ip 198.51.100.10/24 --gateway 198.51.100.1`.
 3. Run `sudo bash oscar.sh prepare-host --offline --expand-lvm` to expand Ubuntu Server's default `100 GiB` LVM logical volume across the full NVMe disk and install offline `.deb` packages, then run `sudo bash oscar.sh init --offline` to load air-gapped container images and initialize credentials.
 4. On-site inside the air-gapped portal rack, apply the pre-staged static subnet with `sudo bash oscar.sh apply-site-network` and scan the sensor LAN with `sudo bash oscar.sh discover-devices --interface enp2s0` to verify Rapiscan RPM (`10001–10050`) and RTSP camera (`554`/`8554`) endpoints.
@@ -574,27 +575,27 @@ Launch the isolated ephemeral Training Sandbox (:8444) with zero production data
 4. Review **Release Channels, Continual Upgrades & 10-Year Storage**, enter the trainee name to download a watermarked 1-page PDF **Training Completion Record**, and run `oscar.sh sandbox stop` when finished to flush disposable sandbox volumes.
 
 <a id="31-bare-metal-autoinstall-usb-creator"></a>
-### 31. Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (GUI, TUI & CLI)
+### 31. Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (Server & Desktop Profiles)
 
-Use the compact standalone oscar-4.0.0-autoinstall-usb-creator.zip on Windows 11 or Ubuntu—via Desktop GUI, interactive terminal TUI, or scriptable CLI—to combine Ubuntu Server 24.04 LTS or 26.04 LTS ISO, oscar-4.0.0-ubuntu-x86_64-offline-full.zip, a PBKDF2-hashed initial OSCAR web admin password, and pre-configured site lanes onto a turnkey UEFI Secure-Boot USB installer alongside a Letter-size (8.5×11 in) Technician Handover One-Sheet PDF.
+Use the compact standalone oscar-4.5.10-autoinstall-usb-creator.zip on Windows 11 or Ubuntu—via Desktop GUI, interactive terminal TUI, or scriptable CLI—to build either a headless Ubuntu Server (server, default) or standalone Ubuntu Desktop + local Firefox (desktop, oscarop) UEFI Secure-Boot USB installer pairing oscar-4.5.10-ubuntu-x86_64-offline-full.zip, a PBKDF2-hashed initial OSCAR web admin password, pre-configured site lanes, and a printable Technician Handover One-Sheet PDF.
 
-- **Video:** [Watch `31-bare-metal-autoinstall-usb-creator.mp4` (67s, 1764.6 KiB)](videos/31-bare-metal-autoinstall-usb-creator.mp4) · [WebVTT Captions](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT Captions](captions/31-bare-metal-autoinstall-usb-creator.srt)
+- **Video:** [Watch `31-bare-metal-autoinstall-usb-creator.mp4` (66.5s, 2453.3 KiB)](videos/31-bare-metal-autoinstall-usb-creator.mp4) · [WebVTT Captions](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT Captions](captions/31-bare-metal-autoinstall-usb-creator.srt)
 
-1. Download the compact standalone `oscar-4.0.0-autoinstall-usb-creator.zip` alongside `ubuntu-24.04.5-live-server-amd64.iso` (or `ubuntu-26.04-live-server-amd64.iso`) and `oscar-4.0.0-ubuntu-x86_64-offline-full.zip` without unpacking the offline bundle.
-2. Launch the Desktop GUI (`create-autoinstall-usb.bat` on Windows 11 or `sudo bash create-autoinstall-usb.sh --gui` on Ubuntu) to pick a removable USB drive while internal NVMe OS and `OSCAR_BACKUP` disks stay hidden.
-3. Set the server hostname, Linux admin password (`$6$` SHA-512), optional LUKS2 encryption, initial OSCAR web `admin` password (PBKDF2-hashed), and `lanes.csv` with `Auto-initialize OSCAR on first boot`, then type `ERASE-USB` to build and export the local Letter-size (8.5×11 in) Technician Handover One-Sheet PDF.
-4. Use the interactive terminal TUI (`-Tui` / `--tui`) or non-interactive CLI flags (`--oscar-admin-password-file`, `--lanes-file`, `--auto-init-oscar`, `--confirm ERASE-USB`) so on site you only register users and upload `.pmtiles` or the site diagram.
+1. Download `oscar-4.5.10-autoinstall-usb-creator.zip` alongside `oscar-4.5.10-ubuntu-x86_64-offline-full.zip` (keep zipped) and your matching Ubuntu 24.04/26.04 LTS ISO (`live-server-amd64.iso` for headless `server`, or `desktop-amd64.iso` for standalone `desktop` on a 16+ GiB USB drive).
+2. Launch the Desktop GUI (`create-autoinstall-usb.bat` on Windows 11 or `sudo bash create-autoinstall-usb.sh --gui` on Ubuntu), select the **`server`** (headless) or **`desktop`** (standalone workstation + `oscarop` local browser user + auto-trusted Firefox TLS) Install Profile, and pick a removable USB drive while internal NVMe OS and `OSCAR_BACKUP` disks stay hidden.
+3. Set the hostname, Linux admin password (`$6$` SHA-512), optional LUKS2 encryption, initial OSCAR web `admin` password (PBKDF2-hashed), and `lanes.csv` with `Auto-initialize OSCAR on first boot`, then type `ERASE-USB` to build and export the local Letter-size (8.5×11 in) Technician Handover One-Sheet PDF.
+4. Use the interactive terminal TUI (`-Tui` / `--tui`) or non-interactive CLI flags (`--profile server|desktop`, `--operator-user oscarop`, `--oscar-admin-password-file`, `--lanes-file`, `--auto-init-oscar`, `--confirm ERASE-USB`) for repeatable headless server or standalone desktop staging.
 
 ## Track A — Deployment & Lifecycle (CLI)
 
 <a id="35-federation-hub-setup-site-connect-and-patching"></a>
 ### 35. Deploy, Connect & Manage the Zero-Trust Federation Hub
 
-Initialize the self-hosted 7-container Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site (with optional --mobile-ingest for cellular phones), manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.
+Initialize the self-hosted 7-container Docker Compose Zero-Trust Hub (Headscale + Caddy + Authentik + Hub Control Center), enroll an OSCAR site (with optional --enable-mobile-ingest for cellular phones), manage sites and 2-step Passkey invites in the Hub browser UI, run breaking-change-safe updates and atomic backups, and verify OSCAR Zero-Click SSO.
 
 - **Video:** [Watch `35-federation-hub-setup-site-connect-and-patching.mp4` (66.5s, 2393.1 KiB)](videos/35-federation-hub-setup-site-connect-and-patching.mp4) · [WebVTT Captions](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT Captions](captions/35-federation-hub-setup-site-connect-and-patching.srt)
 
-1. Bootstrap the 7-container Hub once with `sudo ./oscar-hub.sh init --domain hub.example.org` and enroll each OSCAR site with `oscar.sh remote-access enable` (plus optional `--mobile-ingest` for cellular OSCAR-MIKE phones).
+1. Bootstrap the 7-container Hub once with `sudo ./oscar-hub.sh init --domain hub.example.org` and enroll each OSCAR site with `oscar.sh remote-access enable` (plus optional `--enable-mobile-ingest` for cellular OSCAR-MIKE phones).
 2. Open the authenticated **Hub Control Center (`https://hub.example.org/`)** under **Sites & Tunnels** to monitor live WireGuard status, register new sites, or reveal Zero-Click SSO setup values.
 3. Open **Users & Invites**, click **+ Invite User / Tester**, pick their OSCAR role, and copy or send the ready-to-send **2-step Passkey + Video #34 onboarding email**.
 4. Open **Updates & Backups** to verify 7-container stack health, apply ORNL-tested security releases protected by the **Breaking-Change Guard & automatic rollback**, or download/restore atomic Hub backups — all reachable in 1 click from OSCAR `/users`.

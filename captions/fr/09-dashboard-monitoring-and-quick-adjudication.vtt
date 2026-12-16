@@ -2,15 +2,20 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:08.961
-Surveillez le bandeau compact d'exceptions d'État des Voies
-sur les 50 voies et inspectez les widgets du Tableau de bord.
+Surveillez le bandeau compact État des Voies, les Widgets du tableau
+de bord et la Bannière Globale d'Alarme multipilules.
 
 2
-00:00:09.001 --> 00:00:18.941
-Examinez les lignes d'occupation et d'alarme en direct dans le
-tableau du Tableau de bord et ouvrez Détails de l'événement.
+00:00:09.001 --> 00:00:18.721
+Ouvrez Paramètres dans la barre supérieure pour gérer l'option
+Bannière d'alarme avec les Notifications et le Volume d'alarme.
 
 3
-00:00:18.981 --> 00:00:28.985
-Consultez les courbes d'alarme Gamma/Neutron remplies et les
-contrôles du Formulaire d'adjudication dans Détails de l'événement.
+00:00:18.761 --> 00:00:29.086
+Consultez les lignes d'occupation et d'alarme dans le tableau
+et ouvrez Détails de l'Événement via le menu d'action.
+
+4
+00:00:29.126 --> 00:00:39.157
+Examinez les courbes Gamma/Neutron et les contrôles du
+Formulaire d'Adjudication dans Détails de l'Événement.

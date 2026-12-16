@@ -2,15 +2,16 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:08.961
-Monitor the compact Lane Status exception strip across all 50 portal lanes and inspect
-Dashboard Widgets.
+Monitor the compact Lane Status exception strip, Dashboard Widgets, and the post-occupancy multi-pill Global Alarm Banner.
 
 2
-00:00:09.001 --> 00:00:18.941
-Inspect live occupancy and alarm rows in the Dashboard DataGrid and open Event Details
-from row actions.
+00:00:09.001 --> 00:00:18.721
+Open Settings in the top bar to manage the Alarm banner switch alongside Desktop Notifications and Alarm Volume.
 
 3
-00:00:18.981 --> 00:00:28.985
-Review populated Gamma/Neutron alarm waveforms and Adjudication Form controls on Event
-Details.
+00:00:18.761 --> 00:00:29.086
+Inspect live occupancy and alarm rows in the Dashboard DataGrid and open Event Details from row actions.
+
+4
+00:00:29.126 --> 00:00:39.157
+Review populated Gamma/Neutron alarm waveforms and Adjudication Form controls on Event Details.
