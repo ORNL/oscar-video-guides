@@ -2,15 +2,20 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:08.961
-Supervise la franja compacta de excepciones de Estado de
-Carriles en los 50 carriles e inspeccione los widgets del Panel.
+Supervise la franja compacta de Estado de Carriles, los Widgets
+del panel y el Banner Global de Alarma multipíldora.
 
 2
-00:00:09.001 --> 00:00:18.941
-Revise las filas activas de ocupación y alarma en la tabla
-del Panel y abra Detalles del Evento desde el menú de fila.
+00:00:09.001 --> 00:00:18.721
+Abra Configuración en la barra superior para gestionar el interruptor
+Banner de alarma junto a Notificaciones y Volumen de alarma.
 
 3
-00:00:18.981 --> 00:00:28.985
-Revise las curvas pobladas de alarma Gamma/Neutrón y los
-controles del Formulario de Adjudicación en Detalles del Evento.
+00:00:18.761 --> 00:00:29.086
+Revise las filas de ocupación y alarma en la tabla del Panel
+y abra Detalles del Evento desde las acciones de fila.
+
+4
+00:00:29.126 --> 00:00:39.157
+Examine las curvas Gamma y Neutrón junto con los controles
+del Formulario de Adjudicación en Detalles del Evento.

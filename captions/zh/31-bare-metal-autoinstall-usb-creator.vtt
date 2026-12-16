@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:11.481
-打开独立的 Autoinstall USB Creator 图形界面，选择
-64 GiB 可移动 U 盘，确认自动检测的 ISO 与离线包路径。
+00:00:00.040 --> 00:00:09.949
+打开 Autoinstall USB Creator，选择 server（无界面）或
+desktop（oscarop 与 Firefox TLS），并选择 USB 驱动器。
 
 2
-00:00:11.521 --> 00:00:27.574
-预置 PBKDF2 OSCAR 管理员密码、lanes.csv 及首次启动
-自动初始化，输入 ERASE-USB 并构建已校验的安装 U 盘。
+00:00:09.989 --> 00:00:26.065
+预置 PBKDF2 管理员密码和 lanes.csv 首次启动自动初始化，
+输入 ERASE-USB 构建已校验的启动 U 盘。
 
 3
-00:00:27.739 --> 00:00:38.339
+00:00:26.213 --> 00:00:36.814
 在终端运行 --list-drives，确认内置 NVMe 系统盘与
-OSCAR_BACKUP 盘受保护，再启动 TUI 或 CLI。
+OSCAR_BACKUP 备份盘始终受保护。
 
 4
-00:00:38.379 --> 00:01:06.451
-使用 --oscar-admin-password-file、--lanes-file 和
---auto-init-oscar 运行非交互式 CLI 实现双 LTS 裸机一键预装。
+00:00:36.854 --> 00:01:06.019
+运行 CLI 的 --profile server 或 --profile desktop
+--operator-user oscarop 与 --auto-init-oscar 完成一键离线制作。
