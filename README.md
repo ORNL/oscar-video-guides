@@ -503,7 +503,7 @@ Use OSCAR's Operational Analytics (?tab=analytics) and Fleet Benchmark (?tab=ben
 <a id="40-visual-diagnostic-rule-editor-and-host-admin-console"></a>
 ### 40. Tune Predictive Maintenance Rules Visually & Run Zero-SSH Host Administration
 
-Use OSCAR's Visual Predictive Maintenance Rule & Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded numeric parameters across all 20 built-in diagnostic rules without hand-editing JSON, then open Status of Health -> Host, Power & Rules (/health?tab=infrastructure) to inspect Host Hardware (/boot, LTS EOL, security updates or Windows WSL VHDX slack), Background Storage Maintenance, Ubuntu OS & Docker Security Patching (Check, Export Offline Manifest, and PATCH-confirmed Apply) with redacted System Logs in the Zero-SSH Host Administration Console, and audit recent task history.
+Use OSCAR's Visual Predictive Maintenance Rule & Threshold Editor (/extensions?tab=diagnostics) to search, toggle, and tune bounded parameters across all 20 built-in diagnostic rules without hand-editing JSON. Then open Status of Health -> Host, Power & Rules (/health?tab=infrastructure) to inspect /boot telemetry, Background Storage Maintenance, Ubuntu OS & Docker Security Patching (or Windows WSL VHDX compaction), redacted System Logs, and recent host-admin task history.
 
 - **Video:** [Watch `40-visual-diagnostic-rule-editor-and-host-admin-console.mp4` (69s, 3480 KiB)](videos/40-visual-diagnostic-rule-editor-and-host-admin-console.mp4) · [WebVTT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.vtt) · [SRT Captions](captions/40-visual-diagnostic-rule-editor-and-host-admin-console.srt)
 
