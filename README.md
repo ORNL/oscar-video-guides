@@ -90,11 +90,11 @@ All 44 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 <a id="01-deployment-init-and-credentials"></a>
 ### 01. Initialize OSCAR Deployment, Admin Credentials & TLS
 
-Extract a clean OSCAR 4.5.10 release archive on Ubuntu Server 24.04/26.04 LTS or Windows 11, initialize administrator credentials, TLS SAN certificates, JDK 25 LTS runtime, and native PostgreSQL 19.0 versioned PGDATA with oscar init, and verify healthy container startup.
+Extract a clean OSCAR 4.5.18 release archive on Ubuntu Server 24.04/26.04 LTS or Windows 11, initialize administrator credentials, TLS SAN certificates, JDK 25 LTS runtime, and native PostgreSQL 19.0 versioned PGDATA with oscar init, and verify healthy container startup.
 
 - **Video:** [Watch `01-deployment-init-and-credentials.mp4` (27s, 600.1 KiB)](videos/01-deployment-init-and-credentials.mp4) · [WebVTT Captions](captions/01-deployment-init-and-credentials.vtt) · [SRT Captions](captions/01-deployment-init-and-credentials.srt)
 
-1. Extract `oscar-4.5.10.zip` into a clean release directory on Ubuntu Server 24.04 / 26.04 LTS or Windows 11 and change into `oscar-4.5.10/`.
+1. Extract `oscar-4.5.18.zip` into a clean release directory on Ubuntu Server 24.04 / 26.04 LTS or Windows 11 and change into `oscar-4.5.18/`.
 2. Run `sudo bash oscar.sh init` (or `.\oscar.bat init` on Windows 11) and supply the deployment hostname, IANA timezone, and administrator password (`>= 14` characters).
 3. Allow `init` to generate deployment-bound PostgreSQL 19 secrets, TLS gateway certificates, native versioned `PGDATA=/var/lib/postgresql/19/docker`, and external `oscar_oscar_state` / `oscar_postgres_data` volumes.
 4. Run `sudo bash oscar.sh status` (or `.\oscar.bat status`) to confirm `oscar-gateway`, `oscar`, and `oscar-postgis` report `running (healthy)`.
@@ -541,11 +541,11 @@ Prepare unattended 24/7 Windows 11 hosts with native OSCAR-Linux WSL 2 (zero Doc
 <a id="26-ubuntu-hotel-staging-and-airgapped-cutover"></a>
 ### 26. Stage Ubuntu 24.04 Off-Site & Cut Over to Air-Gapped Portal Subnets
 
-Unpack the self-contained Ubuntu 24.04 offline bundle on hotel/office Wi-Fi, identify physical NICs by carrier blink, pre-stage the portal's static Netplan YAML without dropping SSH, expand Ubuntu LVM root storage and initialize OSCAR 4.5.10 offline, then cut over on-site and discover RPMs and RTSP cameras.
+Unpack the self-contained Ubuntu 24.04 offline bundle on hotel/office Wi-Fi, identify physical NICs by carrier blink, pre-stage the portal's static Netplan YAML without dropping SSH, expand Ubuntu LVM root storage and initialize OSCAR 4.5.18 offline, then cut over on-site and discover RPMs and RTSP cameras.
 
 - **Video:** [Watch `26-ubuntu-hotel-staging-and-airgapped-cutover.mp4` (33.5s, 1007.3 KiB)](videos/26-ubuntu-hotel-staging-and-airgapped-cutover.mp4) · [WebVTT Captions](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.vtt) · [SRT Captions](captions/26-ubuntu-hotel-staging-and-airgapped-cutover.srt)
 
-1. Off-site (hotel or staging bench), extract `oscar-4.5.10-ubuntu-x86_64-offline-full.zip`, verify bundle checksums (`sudo bash verify-bundle.sh`), and run `sudo bash oscar.sh identify-nics --watch` while plugging a patch cord into the target NIC to confirm its Linux interface name (`enp2s0`).
+1. Off-site (hotel or staging bench), extract `oscar-4.5.18-ubuntu-x86_64-offline-full.zip`, verify bundle checksums (`sudo bash verify-bundle.sh`), and run `sudo bash oscar.sh identify-nics --watch` while plugging a patch cord into the target NIC to confirm its Linux interface name (`enp2s0`).
 2. Stage the portal's static IPv4 configuration safely without touching active Wi-Fi/SSH via `sudo bash oscar.sh stage-site-network --interface enp2s0 --ip 198.51.100.10/24 --gateway 198.51.100.1`.
 3. Run `sudo bash oscar.sh prepare-host --offline --expand-lvm` to expand Ubuntu Server's default `100 GiB` LVM logical volume across the full NVMe disk and install offline `.deb` packages, then run `sudo bash oscar.sh init --offline` to load air-gapped container images and initialize credentials.
 4. On-site inside the air-gapped portal rack, apply the pre-staged static subnet with `sudo bash oscar.sh apply-site-network` and scan the sensor LAN with `sudo bash oscar.sh discover-devices --interface enp2s0` to verify Rapiscan RPM (`10001–10050`) and RTSP camera (`554`/`8554`) endpoints.
@@ -577,11 +577,11 @@ Launch the isolated ephemeral Training Sandbox (:8444) with zero production data
 <a id="31-bare-metal-autoinstall-usb-creator"></a>
 ### 31. Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (Server & Desktop Profiles)
 
-Use the compact standalone oscar-4.5.10-autoinstall-usb-creator.zip on Windows 11 or Ubuntu—via Desktop GUI, interactive terminal TUI, or scriptable CLI—to build either a headless Ubuntu Server (server, default) or standalone Ubuntu Desktop + local Firefox (desktop, oscarop) UEFI Secure-Boot USB installer pairing oscar-4.5.10-ubuntu-x86_64-offline-full.zip, a PBKDF2-hashed initial OSCAR web admin password, pre-configured site lanes, and a printable Technician Handover One-Sheet PDF.
+Use the compact standalone oscar-4.5.18-autoinstall-usb-creator.zip on Windows 11 or Ubuntu—via Desktop GUI, interactive terminal TUI, or scriptable CLI—to build either a headless Ubuntu Server (server, default) or standalone Ubuntu Desktop + local Firefox (desktop, oscarop) UEFI Secure-Boot USB installer pairing oscar-4.5.18-ubuntu-x86_64-offline-full.zip, a PBKDF2-hashed initial OSCAR web admin password, pre-configured site lanes, and a printable Technician Handover One-Sheet PDF.
 
 - **Video:** [Watch `31-bare-metal-autoinstall-usb-creator.mp4` (50s, 6645.5 KiB)](videos/31-bare-metal-autoinstall-usb-creator.mp4) · [WebVTT Captions](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT Captions](captions/31-bare-metal-autoinstall-usb-creator.srt)
 
-1. Download `oscar-4.5.10-autoinstall-usb-creator.zip` alongside `oscar-4.5.10-ubuntu-x86_64-offline-full.zip` (keep zipped) and your matching Ubuntu 24.04/26.04 LTS ISO (`live-server-amd64.iso` for headless `server`, or `desktop-amd64.iso` for standalone `desktop` on a 16+ GiB USB drive).
+1. Download `oscar-4.5.18-autoinstall-usb-creator.zip` alongside `oscar-4.5.18-ubuntu-x86_64-offline-full.zip` (keep zipped) and your matching Ubuntu 24.04/26.04 LTS ISO (`live-server-amd64.iso` for headless `server`, or `desktop-amd64.iso` for standalone `desktop` on a 16+ GiB USB drive).
 2. Launch the Desktop GUI (`create-autoinstall-usb.bat` on Windows 11 or `sudo bash create-autoinstall-usb.sh --gui` on Ubuntu), select the **`server`** (headless) or **`desktop`** (standalone workstation + `oscarop` local browser user + auto-trusted Firefox TLS) Install Profile, and pick a removable USB drive while internal NVMe OS and `OSCAR_BACKUP` disks stay hidden.
 3. Set the hostname, Linux admin password (`$6$` SHA-512), optional LUKS2 encryption, initial OSCAR web `admin` password (PBKDF2-hashed), and `lanes.csv` with `Auto-initialize OSCAR on first boot`, then type `ERASE-USB` to build and export the local Letter-size (8.5×11 in) Technician Handover One-Sheet PDF.
 4. Use the interactive terminal TUI (`-Tui` / `--tui`) or non-interactive CLI flags (`--profile server|desktop`, `--operator-user oscarop`, `--oscar-admin-password-file`, `--lanes-file`, `--auto-init-oscar`, `--confirm ERASE-USB`) for repeatable headless server or standalone desktop staging.
