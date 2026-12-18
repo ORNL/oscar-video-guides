@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.949
-Abra Autoinstall USB Creator, elija server (sin interfaz) o
-desktop (oscarop y TLS de Firefox) y seleccione su USB.
+00:00:00.843 --> 00:00:12.284
+Descargue oscar-4.5.16-autoinstall-usb-creator.zip (~250 KiB), abra Install-OSCAR,
+cambie entre 11 idiomas y elija USB Servidor, USB Escritorio o Instalación Local.
 
 2
-00:00:09.989 --> 00:00:26.065
-Configure la contraseña admin PBKDF2 y lanes.csv con autoinicio,
-escriba ERASE-USB y cree el USB verificado.
+00:00:12.384 --> 00:00:22.340
+El Paso 2 descarga y verifica (Ed25519 + SHA-256) Ubuntu 26.04/24.04 LTS y OSCAR
+automáticamente, o abra Usar archivos locales para preparación sin conexión.
 
 3
-00:00:26.213 --> 00:00:36.814
-Ejecute --list-drives en la terminal para confirmar que los discos
-NVMe internos y OSCAR_BACKUP permanecen protegidos.
+00:00:22.440 --> 00:00:33.759
+Configure sitio, idioma destino, teclado y credenciales con hash en el Paso 3,
+revise la lista segura de BIOS y elija su unidad USB 16+ GB protegida en el Paso 4.
 
 4
-00:00:36.854 --> 00:01:06.019
-Ejecute la CLI con --profile server o --profile desktop
---operator-user oscarop y --auto-init-oscar para despliegue llave en mano.
+00:00:33.859 --> 00:00:45.440
+Abra la Guía Interactiva HTML en 11 idiomas del USB sin conexión para teclas de
+arranque, el QR de la Consola de Dispositivo o el lanzador OSCAR Console.
