@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.800
-Haga clic en Ayuda (?) en la barra superior y explore Páginas de Consola, Informes y
-Exportaciones y Términos Clave.
+00:00:00.040 --> 00:00:16.870
+Haz clic en Help (?) en la barra superior, despliega los consejos contextuales
+de Common Troubleshooting en Console Pages y explora Reports y Key Terms.
 
 2
-00:00:09.840 --> 00:00:19.981
-Abra Manual y Vídeos para ver /admin/, Exportar Referencia del Sitio y pulse Exportar
-paquete de soporte para diagnósticos depurados.
+00:00:16.910 --> 00:00:27.050
+Abre Manual & Video Guides para ver /admin/, Export Site Reference
+y haz clic en Export Support Bundle para diagnósticos redactados.
 
 3
-00:00:20.021 --> 00:00:29.322
-Cuando los contenedores estén detenidos o inaccesibles, ejecute sudo bash oscar.sh
-support-bundle o oscar.bat support-bundle en el host.
+00:00:27.090 --> 00:00:36.391
+Cuando los contenedores estén detenidos o inaccesibles, ejecuta sudo
+bash oscar.sh support-bundle u oscar.bat support-bundle en el host.
 
 4
-00:00:29.362 --> 00:00:37.763
-Inspeccione summary.json, client/client-diagnostics.json y redaction-report.json en
-paralelo para verificar la censura automática [REDACTED] de credenciales.
+00:00:36.431 --> 00:00:44.826
+Inspecciona summary.json, client/client-diagnostics.json y redaction-report.json
+lado a lado para verificar la censura automática [REDACTED] de credenciales.

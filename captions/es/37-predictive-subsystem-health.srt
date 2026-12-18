@@ -1,29 +1,29 @@
 1
 00:00:00,040 --> 00:00:09,801
-Revise la franja de Estado de salud, filtre Carriles en vivo
-por estado y salte directo a Incidencias de mantenimiento.
+Revisa la franja de estado de Status of Health, filtra Live
+Lanes por estado y salta directamente a Maintenance Issues.
 
 2
-00:00:13,461 --> 00:00:22,461
-En Incidencias de mantenimiento, revise etiquetas de Verificación
-posmantenimiento y deltas antes/después, o aplique acciones en lote.
+00:00:12,265 --> 00:00:21,265
+En Maintenance Issues, revisa las etiquetas de Post-Maintenance Verification
+y las diferencias antes/después, o aplica acciones de Bulk Triage.
 
 3
-00:00:23,182 --> 00:00:32,103
-Exporte paquetes firmados QR, JSON o CSV de Entrega a NMT
-e importe recibos de servicio sin conexión.
+00:00:21,980 --> 00:00:30,900
+Exporta paquetes firmados NMT Maintenance Handoff en QR,
+JSON o CSV e importa recibos de servicio sin conexión.
 
 4
-00:00:34,021 --> 00:00:45,041
-Abra la Matriz de flota para explorar 14 días de salud en los
-50 carriles e identificar detectores con fallos recurrentes.
+00:00:32,621 --> 00:00:43,640
+Abre Fleet Matrix para examinar la salud de 14 días en las 50 vías
+e identificar detectores recurrentes o envejecidos de un vistazo.
 
 5
-00:00:46,741 --> 00:00:56,921
-En Servidor, energía y reglas, revise telemetría NVMe, térmica y
-NIC, la indexación histórica y las 20 Reglas de evaluación.
+00:00:45,036 --> 00:00:56,477
+En Host, Power & Rules, inspecciona telemetría NVMe, térmica y de /boot, Background
+Storage Maintenance, Historical Rollup Backfill y las 20 Assessment Rules.
 
 6
-00:00:59,960 --> 00:01:10,140
-En Salud a largo plazo de cualquier carril, revise tendencias
-estacionales e interanuales de fondo gamma y factor Fano 1 Hz.
+00:00:59,248 --> 00:01:09,429
+En el panel Long-Term Health de cualquier vía, revisa tendencias de 10
+años de línea base gamma estacional/interanual y estabilidad Fano de 1 Hz.

@@ -1,18 +1,19 @@
 1
-00:00:00,040 --> 00:00:09,800
-اوپری بار میں مدد (?) پر کلک کریں اور کنسول صفحات، رپورٹس و برآمدات اور کلیدی اصطلاحات دیکھیں۔
+00:00:00,040 --> 00:00:16,870
+اوپری بار میں Help (?) پر کلک کریں، Console Pages کے تحت Common
+Troubleshooting تجاویز کھولیں اور Reports و Key Terms دیکھیں۔
 
 2
-00:00:09,840 --> 00:00:19,981
-/admin/، سائٹ حوالہ ایکسپورٹ دیکھنے اور صاف شدہ تشخیص کے لیے سپورٹ بنڈل ایکسپورٹ کرنے کے
-لیے مینوئل و ویڈیوز کھولیں۔
+00:00:16,910 --> 00:00:27,050
+/admin/ اور Export Site Reference دیکھنے کے لیے Manual & Video Guides
+کھولیں اور محفوظ تشخیصی پیکج کے لیے Export Support Bundle پر کلک کریں۔
 
 3
-00:00:20,021 --> 00:00:29,322
-کنٹینرز بند یا ناقابلِ رسائی ہونے پر ہوسٹ پر sudo bash oscar.sh support-bundle یا
-oscar.bat support-bundle چلائیں۔
+00:00:27,090 --> 00:00:36,391
+جب کنٹینرز بند یا ناقابل رسائی ہوں تو ہوسٹ پر sudo bash
+oscar.sh support-bundle یا oscar.bat support-bundle چلائیں۔
 
 4
-00:00:29,362 --> 00:00:37,763
-خودکار [REDACTED] صفائی کی تصدیق کے لیے summary.json، client-diagnostics.json اور
-redaction-report.json دیکھیں۔
+00:00:36,431 --> 00:00:44,826
+خودکار [REDACTED] اسناد کی صفائی کی تصدیق کے لیے summary.json،
+client/client-diagnostics.json اور redaction-report.json کا ساتھ ساتھ معائنہ کریں۔

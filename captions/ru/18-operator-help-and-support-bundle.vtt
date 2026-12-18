@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.800
-Нажмите Справка (?) в верхней панели и просмотрите Страницы консоли, Отчеты и Глоссарий
-терминов.
+00:00:00.040 --> 00:00:16.870
+Нажмите Help (?) в верхней панели, раскройте контекстные советы Common
+Troubleshooting в Console Pages и просмотрите Reports и Key Terms.
 
 2
-00:00:09.840 --> 00:00:19.981
-Откройте Руководство и видео для доступа к /admin/, Экспорту справочника объекта и
-Экспорту пакета поддержки.
+00:00:16.910 --> 00:00:27.050
+Откройте Manual & Video Guides, чтобы перейти к /admin/, Export Site
+Reference, и нажмите Export Support Bundle для выгрузки очищенной диагностики.
 
 3
-00:00:20.021 --> 00:00:29.322
-Если контейнеры остановлены, выполните на хосте sudo bash oscar.sh support-bundle или
-oscar.bat support-bundle.
+00:00:27.090 --> 00:00:36.391
+Если контейнеры остановлены или недоступны, выполните на хосте
+sudo bash oscar.sh support-bundle или oscar.bat support-bundle.
 
 4
-00:00:29.362 --> 00:00:37.763
-Сравните summary.json, client-diagnostics.json и redaction-report.json для проверки
-замены на [REDACTED].
+00:00:36.431 --> 00:00:44.826
+Сравните summary.json, client/client-diagnostics.json и redaction-report.json,
+чтобы убедиться в автоматическом скрытии секретов меткой [REDACTED].

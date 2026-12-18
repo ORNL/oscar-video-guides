@@ -2,30 +2,30 @@ WEBVTT
 
 1
 00:00:00.040 --> 00:00:09.801
-Revise a barra de Estado de Saúde, filtre Faixas Ativas por
-status e vá diretamente para Problemas de Manutenção.
+Revise a faixa de status em Status of Health, filtre Live
+Lanes por status e acesse diretamente Maintenance Issues.
 
 2
-00:00:13.461 --> 00:00:22.461
-Em Problemas de Manutenção, veja selos Pós-Manutenção e
-deltas antes/depois, ou aplique ações de Triagem em Lote.
+00:00:12.265 --> 00:00:21.265
+Em Maintenance Issues, confira os selos de Post-Maintenance
+Verification e os deltas antes/depois, ou aplique ações de Bulk Triage.
 
 3
-00:00:23.182 --> 00:00:32.103
-Exporte pacotes assinados NMT de Manutenção em QR, JSON ou
-CSV e importe recibos de serviço offline em circuito fechado.
+00:00:21.980 --> 00:00:30.900
+Exporte pacotes assinados NMT Maintenance Handoff em
+QR, JSON ou CSV e importe recibos de serviço offline.
 
 4
-00:00:34.021 --> 00:00:45.041
-Abra a Matriz da Frota para examinar 14 dias de saúde das
-50 faixas e identificar detectores recorrentes ou desgastados.
+00:00:32.621 --> 00:00:43.640
+Abra Fleet Matrix para examinar 14 dias de saúde em todas as
+50 faixas e identificar detectores recorrentes ou em desgaste.
 
 5
-00:00:46.741 --> 00:00:56.921
-Em Host, Energia e Regras, inspecione NVMe, temperatura e NIC,
-preenchimento histórico e todas as 20 Regras de Avaliação.
+00:00:45.036 --> 00:00:56.477
+Em Host, Power & Rules, inspecione telemetria NVMe, térmica e de /boot, Background
+Storage Maintenance, Historical Rollup Backfill e todas as 20 Assessment Rules.
 
 6
-00:00:59.960 --> 00:01:10.140
-No painel Saúde de Longo Prazo da faixa, veja tendências de
-10 anos de linha de base gama e estabilidade Fano de 1 Hz.
+00:00:59.248 --> 00:01:09.429
+No painel Long-Term Health de qualquer faixa, analise tendências de 10
+anos de linha de base gama sazonal/anual e estabilidade Fano de 1 Hz.

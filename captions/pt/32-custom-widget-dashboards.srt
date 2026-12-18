@@ -1,14 +1,14 @@
 1
-00:00:00,040 --> 00:00:16,212
-Abra Painéis Personalizados (/dashboards), abra o Painel
-Multifaixa e acompanhe vídeos ao vivo e gráficos de radiação.
+00:00:00,040 --> 00:00:15,041
+Abra Custom Dashboards (/dashboards), inicie Multi-Lane Wallboard
+e visualize fluxos de vídeo ao vivo e gráficos de radiação.
 
 2
-00:00:16,321 --> 00:00:27,460
-Clique em Editar Layout e Adicionar Widget para conferir os
-limites de <= 4 vídeos (4/4) e <= 6 gráficos (4/6) por página.
+00:00:15,140 --> 00:00:26,317
+Clique em Edit Layout e Add Widget para verificar os limites por
+página de <= 4 vídeos ao vivo (4/4) e <= 6 gráficos ao vivo (4/6).
 
 3
-00:00:27,500 --> 00:00:38,061
-Feche Adicionar Widget, clique em Concluir para travar o layout
-e abra Importar / Exportar para baixar um JSON validado.
+00:00:26,357 --> 00:00:36,917
+Feche Add Widget, clique em Done para bloquear o layout e
+abra Import / Export para baixar um layout JSON validado.

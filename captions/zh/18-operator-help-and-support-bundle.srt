@@ -1,16 +1,18 @@
 1
-00:00:00,040 --> 00:00:09,800
-点击顶部栏的帮助（?），浏览控制台页面、 报告与导出以及关键术语说明。
+00:00:00,040 --> 00:00:16,870
+点击顶部栏的 Help (?)，在 Console Pages 下展开情境化 Common
+Troubleshooting 排查提示，并浏览 Reports 与 Key Terms。
 
 2
-00:00:09,840 --> 00:00:19,981
-打开“手册与视频指南”查看 /admin/、导出站点参考，并点击“导出支持诊断包”获取脱敏诊断文件。
+00:00:16,910 --> 00:00:27,050
+打开 Manual & Video Guides 查看 /admin/、Export Site
+Reference，并点击 Export Support Bundle 导出脱敏诊断包。
 
 3
-00:00:20,021 --> 00:00:29,322
+00:00:27,090 --> 00:00:36,391
 当容器停止或无法访问时，在宿主机上运行 sudo bash oscar.sh support-bundle 或 oscar.bat support-bundle。
 
 4
-00:00:29,362 --> 00:00:37,763
-并排检查 summary.json、client/client-diagnostics.json 和 redaction-report.json，验证凭据已自动替换为
-[REDACTED]。
+00:00:36,431 --> 00:00:44,826
+并排检查 summary.json、client/client-diagnostics.json
+和 redaction-report.json，确认凭据已自动脱敏为 [REDACTED]。

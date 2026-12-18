@@ -1,14 +1,14 @@
 1
-00:00:00,040 --> 00:00:16,212
-Abra Paneles personalizados (/dashboards), inicie Muro multicarril y
-supervise vídeo en vivo y gráficos de radiación.
+00:00:00,040 --> 00:00:15,041
+Abre Custom Dashboards (/dashboards), inicia Multi-Lane Wallboard
+y visualiza transmisiones de video en vivo y gráficos de radiación.
 
 2
-00:00:16,321 --> 00:00:27,460
-Pulse Editar diseño y Añadir widget para verificar los límites de <=
-4 vídeos (4/4) y <= 6 gráficos (4/6) por página.
+00:00:15,140 --> 00:00:26,317
+Haz clic en Edit Layout y Add Widget para verificar los límites por
+página de <= 4 videos en vivo (4/4) y <= 6 gráficos en vivo (4/6).
 
 3
-00:00:27,500 --> 00:00:38,061
-Cierre Añadir widget, pulse Listo para fijar el diseño y abra
-Importar / Exportar para descargar un JSON validado.
+00:00:26,357 --> 00:00:36,917
+Cierra Add Widget, haz clic en Done para bloquear el diseño y
+abre Import / Export para descargar un diseño JSON validado.
