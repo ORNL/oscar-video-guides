@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.800
-Cliquez sur Aide (?) dans la barre supérieure et parcourez Pages de la console, Rapports
-et exports et Termes clés expliqués.
+00:00:00.040 --> 00:00:16.870
+Cliquez sur Help (?) dans la barre supérieure, développez les conseils contextuels
+Common Troubleshooting sous Console Pages et parcourez Reports et Key Terms.
 
 2
-00:00:09.840 --> 00:00:19.981
-Ouvrez Manuel et Vidéos pour voir /admin/, Exporter la Référence de Site et cliquez sur
-Exporter le pack de support.
+00:00:16.910 --> 00:00:27.050
+Ouvrez Manual & Video Guides pour voir /admin/, Export Site Reference et
+cliquez sur Export Support Bundle pour obtenir des diagnostics expurgés.
 
 3
-00:00:20.021 --> 00:00:29.322
-Lorsque les conteneurs sont arrêtés ou inaccessibles, exécutez sudo bash oscar.sh
-support-bundle ou oscar.bat support-bundle sur l'hôte.
+00:00:27.090 --> 00:00:36.391
+Lorsque les conteneurs sont arrêtés ou injoignables, exécutez sudo
+bash oscar.sh support-bundle ou oscar.bat support-bundle sur l'hôte.
 
 4
-00:00:29.362 --> 00:00:37.763
-Inspectez summary.json, client/client-diagnostics.json et redaction-report.json côte à
-côte pour vérifier le masquage automatique [REDACTED] des identifiants.
+00:00:36.431 --> 00:00:44.826
+Inspectez summary.json, client/client-diagnostics.json et redaction-report.json
+côte à côte pour vérifier le masquage automatique [REDACTED] des identifiants.

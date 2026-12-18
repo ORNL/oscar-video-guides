@@ -1,26 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.802
-Abra Extensões em execução e selecione Manutenção preditiva para
-inspecionar todas as 20 regras integradas no Editor visual.
+00:00:00.040 --> 00:00:09.800
+Abra Runtime Extensions e selecione Predictive Maintenance para
+inspecionar todas as 20 regras integradas no Visual Rule Editor.
 
 2
-00:00:09.842 --> 00:00:21.590
-Pesquise regras, alterne chaves ou ajuste limites numéricos com
-validação ao vivo antes de salvar o pacote somente delta.
+00:00:09.840 --> 00:00:21.427
+Pesquise regras, alterne chaves ou ajuste limites numéricos
+com validação em tempo real antes de salvar um pacote delta.
 
 3
-00:00:23.685 --> 00:00:35.125
-Em Status de saúde -> Host, energia e regras, inspecione o espaço
-WSL VHDX usado vs. recuperável e a Orientação de manutenção Windows.
+00:00:23.112 --> 00:00:34.132
+Em Status of Health -> Host, Power & Rules, inspecione o espaço livre de /boot
+no Linux, orientações de manutenção do SO e Background Storage Maintenance.
 
 4
-00:00:45.199 --> 00:00:56.220
-Abra Prontidão, armazenamento WSL e logs para revisar compactação
-VHDX cancelável ou consultar logs redigidos dos contêineres.
+00:00:44.181 --> 00:00:56.460
+Expanda Host Readiness & Logs para verificar atualizações de segurança Ubuntu e
+Docker, exportar manifestos offline, revisar a confirmação PATCH ou ver logs redigidos.
 
 5
-00:00:57.718 --> 00:01:07.899
-Inspecione Tarefas recentes do host para auditar ator, estado e
-resumo de host-check, arquivo, compactação e telemetria.
+00:00:57.950 --> 00:01:08.551
+Inspecione Recent Host-Admin Tasks para auditar execuções concluídas de
+host-check, patches de SO, arquivamento e telemetria com autor, estado e resumo.

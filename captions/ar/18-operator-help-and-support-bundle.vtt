@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:09.800
-انقر المساعدة (?) في الشريط العلوي وتصفّح صفحات وحدة التحكم والتقارير والتصديرات وشرح
-المصطلحات الأساسية.
+00:00:00.040 --> 00:00:16.870
+انقر على Help (?) في الشريط العلوي، ووسّع نصائح Common
+Troubleshooting السياقية ضمن Console Pages وتصفح Reports وKey Terms.
 
 2
-00:00:09.840 --> 00:00:19.981
-افتح الدليل ومقاطع الفيديو لمعاينة /admin/ وتصدير مرجع الموقع، ثم انقر على تصدير حزمة
-الدعم للتشخيصات المنقّحة.
+00:00:16.910 --> 00:00:27.050
+افتح Manual & Video Guides لعرض /admin/ وExport Site Reference،
+ثم انقر على Export Support Bundle لتنزيل تشخيصات منقحة.
 
 3
-00:00:20.021 --> 00:00:29.322
-عند توقف الحاويات أو تعذّر الوصول إليها، شغّل sudo bash oscar.sh support-bundle أو
-oscar.bat support-bundle.
+00:00:27.090 --> 00:00:36.391
+عند توقف الحاويات أو تعذر الوصول إليها، شغّل sudo bash oscar.sh
+support-bundle أو oscar.bat support-bundle على المضيف.
 
 4
-00:00:29.362 --> 00:00:37.763
-افحص summary.json و client-diagnostics.json و redaction-report.json للتحقق من إخفاء
-بيانات الاعتماد تلقائياً بـ [REDACTED].
+00:00:36.431 --> 00:00:44.826
+افحص summary.json وclient/client-diagnostics.json وredaction-report.json
+جنبًا إلى جنب للتحقق من إخفاء بيانات الاعتماد تلقائيًا بوسم [REDACTED].

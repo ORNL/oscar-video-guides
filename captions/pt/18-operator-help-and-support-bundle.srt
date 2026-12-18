@@ -1,19 +1,19 @@
 1
-00:00:00,040 --> 00:00:09,800
-Clique em Ajuda (?) na barra superior e explore Páginas do Console, Relatórios e
-Exportações e Termos Essenciais.
+00:00:00,040 --> 00:00:16,870
+Clique em Help (?) na barra superior, expanda as dicas contextuais de
+Common Troubleshooting em Console Pages e navegue por Reports e Key Terms.
 
 2
-00:00:09,840 --> 00:00:19,981
-Abra Manual e Vídeos para ver /admin/, Exportar Referência do Site e clique em Exportar
-pacote de suporte.
+00:00:16,910 --> 00:00:27,050
+Abra Manual & Video Guides para acessar /admin/, Export Site Reference
+e clique em Export Support Bundle para diagnósticos redigidos.
 
 3
-00:00:20,021 --> 00:00:29,322
-Com contêineres parados ou inacessíveis, execute no host sudo bash oscar.sh
-support-bundle ou oscar.bat support-bundle.
+00:00:27,090 --> 00:00:36,391
+Quando os contêineres estiverem parados ou inacessíveis, execute sudo
+bash oscar.sh support-bundle ou oscar.bat support-bundle no host.
 
 4
-00:00:29,362 --> 00:00:37,763
-Compare summary.json, client-diagnostics.json e redaction-report.json para confirmar a
-máscara automática [REDACTED].
+00:00:36,431 --> 00:00:44,826
+Inspecione summary.json, client/client-diagnostics.json e redaction-report.json
+lado a lado para confirmar a remoção automática [REDACTED] de credenciais.

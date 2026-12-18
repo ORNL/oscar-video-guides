@@ -1,19 +1,19 @@
 1
-00:00:00,040 --> 00:00:09,800
-Click Help (?) in the top bar and browse Console Pages, Reports & Exports, and Key Terms
-Explained.
+00:00:00,040 --> 00:00:16,870
+Click Help (?) in the top bar, expand contextual Common Troubleshooting
+tips under Console Pages, and browse Reports and Key Terms.
 
 2
-00:00:09,840 --> 00:00:19,981
-Open Manual & Video Guides to see /admin/, Export Site Reference, and click Export
-Support Bundle for redacted diagnostics.
+00:00:16,910 --> 00:00:27,050
+Open Manual & Video Guides to see /admin/, Export Site Reference,
+and click Export Support Bundle for redacted diagnostics.
 
 3
-00:00:20,021 --> 00:00:29,322
-When containers are stopped or unreachable, run sudo bash oscar.sh support-bundle or
-oscar.bat support-bundle on the host.
+00:00:27,090 --> 00:00:36,391
+When containers are stopped or unreachable, run sudo bash
+oscar.sh support-bundle or oscar.bat support-bundle on the host.
 
 4
-00:00:29,362 --> 00:00:37,763
+00:00:36,431 --> 00:00:44,826
 Inspect summary.json, client/client-diagnostics.json, and redaction-report.json
 side-by-side to verify automatic [REDACTED] credential scrubbing.

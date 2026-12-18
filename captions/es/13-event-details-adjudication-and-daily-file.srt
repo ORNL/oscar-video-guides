@@ -1,14 +1,14 @@
 1
-00:00:00,040 --> 00:00:09,801
-Recorra los fotogramas JPEG retenidos (First, Middle, Last)
-y revise las curvas GAMMA DETECTORS en Detalles del evento.
+00:00:00,040 --> 00:00:11,852
+Usa Video | Pictures para pasar del video a los 5
+fotogramas JPEG retenidos y revisar GAMMA DETECTORS.
 
 2
-00:00:09,841 --> 00:00:19,562
-Desplácese a Salida de archivo diario para inspeccionar
-los registros exactos GS, GA, NS y GX del evento.
+00:00:11,892 --> 00:00:21,612
+Desplázate hasta Daily File Output para revisar los registros
+exactos GS, GA, NS y GX del archivo diario del evento.
 
 3
-00:00:19,602 --> 00:00:38,203
-Complete ID de vehículo, código de Adjudicación, Inspección
-secundaria y Notas, y confirme el envío inmutable.
+00:00:21,652 --> 00:00:39,803
+Completa Vehicle ID, el código de Adjudicate, Secondary
+Inspection y Notes, y confirma el envío de solo adición.
