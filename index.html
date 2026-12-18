@@ -1211,11 +1211,11 @@
         <div class="card-head">
           <span class="badge">31</span>
           <div>
-            <h2>Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (Server &amp; Desktop Profiles)</h2>
-            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 66.5s · 2453.3 KiB · 1080p NVENC H.264 30 FPS</p>
+            <h2>11-Language One-Download Guided Installer &amp; Bare-Metal Autoinstall USB (Server, Desktop &amp; Local)</h2>
+            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 50s · 6645.5 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Use the compact standalone oscar-4.5.10-autoinstall-usb-creator.zip on Windows 11 or Ubuntu—via Desktop GUI, interactive terminal TUI, or scriptable CLI—to build either a headless Ubuntu Server (server, default) or standalone Ubuntu Desktop + local Firefox (desktop, oscarop) UEFI Secure-Boot USB installer pairing oscar-4.5.10-ubuntu-x86_64-offline-full.zip, a PBKDF2-hashed initial OSCAR web admin password, pre-configured site lanes, and a printable Technician Handover One-Sheet PDF.</p>
+        <p class="summary">Download just one small archive (oscar-4.5.16-autoinstall-usb-creator.zip, ~250 KiB) on Windows 11, macOS, or Ubuntu Linux and launch Install-OSCAR to switch live across all 11 languages, automatically download and Ed25519 + SHA-256 verify Ubuntu 26.04/24.04 LTS and OSCAR (or pick local offline files), build a Dedicated Server USB, Standalone Desktop Workstation USB, or Local install, and export the offline 11-language Interactive Handover Guide HTML and 2-page Technician One-Sheet PDF.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/31-bare-metal-autoinstall-usb-creator.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/31-bare-metal-autoinstall-usb-creator.vtt" default>
@@ -1231,10 +1231,10 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/31-bare-metal-autoinstall-usb-creator.vtt">
         </video>
         <ol class="steps">
-            <li>Download <code>oscar-4.5.10-autoinstall-usb-creator.zip</code> alongside <code>oscar-4.5.10-ubuntu-x86_64-offline-full.zip</code> (keep zipped) and your matching Ubuntu 24.04/26.04 LTS ISO (<code>live-server-amd64.iso</code> for headless <code>server</code>, or <code>desktop-amd64.iso</code> for standalone <code>desktop</code> on a 16+ GiB USB drive).</li>
-            <li>Launch the Desktop GUI (<code>create-autoinstall-usb.bat</code> on Windows 11 or <code>sudo bash create-autoinstall-usb.sh --gui</code> on Ubuntu), select the <strong><code>server</code></strong> (headless) or <strong><code>desktop</code></strong> (standalone workstation + <code>oscarop</code> local browser user + auto-trusted Firefox TLS) Install Profile, and pick a removable USB drive while internal NVMe OS and <code>OSCAR_BACKUP</code> disks stay hidden.</li>
-            <li>Set the hostname, Linux admin password (<code>$6$</code> SHA-512), optional LUKS2 encryption, initial OSCAR web <code>admin</code> password (PBKDF2-hashed), and <code>lanes.csv</code> with <code>Auto-initialize OSCAR on first boot</code>, then type <code>ERASE-USB</code> to build and export the local Letter-size (8.5×11 in) Technician Handover One-Sheet PDF.</li>
-            <li>Use the interactive terminal TUI (<code>-Tui</code> / <code>--tui</code>) or non-interactive CLI flags (<code>--profile server|desktop</code>, <code>--operator-user oscarop</code>, <code>--oscar-admin-password-file</code>, <code>--lanes-file</code>, <code>--auto-init-oscar</code>, <code>--confirm ERASE-USB</code>) for repeatable headless server or standalone desktop staging.</li>
+            <li>Download <code>oscar-4.5.16-autoinstall-usb-creator.zip</code> (<code>~250 KiB</code>), extract it, and double-click <code>Install-OSCAR.bat</code> (Windows 11), <code>Install-OSCAR.command</code> (macOS), or <code>Install-OSCAR.sh</code> (Ubuntu). Switch among all 11 languages anytime and choose <strong>Dedicated Server USB</strong>, <strong>Standalone Desktop Workstation USB</strong>, or <strong>Install OSCAR on This Computer</strong>.</li>
+            <li>On Step 2, keep automatic verified downloads enabled (Ubuntu 26.04 LTS recommended or 24.04 LTS + Ed25519/SHA-256 verified OSCAR release) or expand <strong>Use local files instead</strong> for strictly air-gapped staging.</li>
+            <li>On Step 3, enter the site hostname, target language, keyboard layout, and hashed credentials (<code>$6$</code> SHA-512 + PBKDF2-SHA256, optional LUKS2 encryption, <code>lanes.csv</code>, and static IP), review <strong>BIOS &amp; Boot Keys</strong>, and pick your protected <code>16+ GB</code> USB drive on Step 4.</li>
+            <li>After building and verifying the USB, open the offline zero-secret <strong>11-Language Interactive Handover Guide HTML</strong> staged on USB (or switch languages live via <code>[L]</code> on the server's <code>tty1</code> Headless Appliance Console with scannable QR code, or launch <strong>OSCAR Console</strong> on Desktop workstations).</li>
         </ol>
         <div class="links">
           <a href="videos/31-bare-metal-autoinstall-usb-creator.mp4" aria-label="MP4 Video — Module 31: Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (Server &amp; Desktop Profiles)">MP4 Video</a>

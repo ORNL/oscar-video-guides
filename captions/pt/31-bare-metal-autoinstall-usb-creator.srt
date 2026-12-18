@@ -1,19 +1,19 @@
 1
-00:00:00,040 --> 00:00:09,949
-Abra o Autoinstall USB Creator, escolha server (sem interface) ou
-desktop (oscarop e TLS do Firefox) e selecione o USB.
+00:00:00,843 --> 00:00:12,284
+Baixe oscar-4.5.16-autoinstall-usb-creator.zip (~250 KiB), abra Install-OSCAR,
+alterne entre 11 idiomas e escolha USB Servidor, USB Desktop ou Instalação Local.
 
 2
-00:00:09,989 --> 00:00:26,065
-Pré-configure a senha admin PBKDF2 e lanes.csv com auto-init,
-digite ERASE-USB e gere o USB verificado.
+00:00:12,384 --> 00:00:22,340
+O Passo 2 baixa e verifica (Ed25519 + SHA-256) Ubuntu 26.04/24.04 LTS e OSCAR
+automaticamente, ou expanda Usar arquivos locais para preparo offline.
 
 3
-00:00:26,213 --> 00:00:36,814
-Execute --list-drives no terminal para confirmar que os discos
-NVMe internos e OSCAR_BACKUP permanecem protegidos.
+00:00:22,440 --> 00:00:33,759
+Informe site, idioma alvo, teclado e credenciais com hash no Passo 3, revise o
+checklist seguro de BIOS e selecione seu USB 16+ GB protegido no Passo 4.
 
 4
-00:00:36,854 --> 00:01:06,019
-Execute a CLI com --profile server ou --profile desktop
---operator-user oscarop e --auto-init-oscar para preparo pronto.
+00:00:33,859 --> 00:00:45,440
+Abra o Guia Interativo HTML em 11 idiomas offline no USB para teclas de boot,
+QR code do Console do Appliance ou o atalho OSCAR Console no Desktop.
