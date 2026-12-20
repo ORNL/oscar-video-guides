@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:10.800
+00:00:00.040 --> 00:00:10.221
 Abra Extensões de Execução (/extensions), veja os padrões OCR,
 envie plate-rules.json regional e confirme CUSTOM OVERRIDE.
 
 2
-00:00:10.840 --> 00:00:24.133
+00:00:10.261 --> 00:00:21.526
 Vá para Mapas Offline (.pmtiles), nomeie a camada como
 Regional Port Corridor e envie o arquivo PMTiles v3.
 
 3
-00:00:24.173 --> 00:00:36.213
+00:00:21.566 --> 00:00:32.966
 Abra o Mapa (/map) e selecione Offline: Regional Port Corridor
 para ver estradas, hidrovias e todas as 50 faixas offline.
 
 4
-00:00:36.253 --> 00:00:47.445
-Volte a Extensões (/extensions) e clique em Reset to Shipped
-Default para restaurar SHIPPED DEFAULT ACTIVE.
+00:00:33.784 --> 00:00:55.224
+Volte a Extensões (/extensions), revise a verificação de cadeia de suprimentos
+do EML Alarm Assessment e restaure o OCR para SHIPPED DEFAULT ACTIVE.

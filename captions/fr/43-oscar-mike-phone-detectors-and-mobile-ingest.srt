@@ -1,19 +1,19 @@
 1
-00:00:00,040 --> 00:00:13,592
-Dans /admin/?tab=mobile, choisissez Téléphone OSCAR-MIKE (sans hôte ni port) et
-vérifiez /sensorhub/buckets/mobile/<laneKey>.
+00:00:00,040 --> 00:00:13,086
+Dans /admin/?tab=mobile, sélectionnez Téléphone OSCAR-MIKE (sans hôte ni port) et
+vérifiez l'avis de blocage par défaut ainsi que /sensorhub/buckets/mobile/{laneKey}.
 
 2
-00:00:14,909 --> 00:00:25,509
-Dans Utilisateurs et Rôles (/users), créez un compte mobile-ingest limité aux envois
-du téléphone, sans connexion web.
+00:00:13,396 --> 00:00:27,883
+Cliquez sur Pair Phone pour générer un jeton Bearer oscar_mob_* lié à la voie avec
+code QR, empreinte TLS SPKI LAN, durée d'expiration et révocation instantanée.
 
 3
-00:00:28,050 --> 00:00:39,490
-Sur Carte (/map), suivez le marqueur mobile en direct et consultez taux gamma/neutron,
-dose, batterie et alarme.
+00:00:30,209 --> 00:00:41,649
+Sur Carte (/map), suivez le marqueur du téléphone OSCAR-MIKE appairé et ouvrez sa
+fenêtre de télémétrie pour taux gamma/neutron, dose, batterie et alarme.
 
 4
-00:00:39,778 --> 00:00:51,876
-Activez --mobile-ingest sur le Federation Hub pour recevoir les téléphones par
-HTTPS cellulaire sans accès VPN.
+00:00:41,918 --> 00:00:53,942
+Activez en option --enable-mobile-ingest sur le Federation Hub afin que les téléphones
+transmettent en HTTPS cellulaire avec des jetons Bearer oscar_mob_* dédiés.
