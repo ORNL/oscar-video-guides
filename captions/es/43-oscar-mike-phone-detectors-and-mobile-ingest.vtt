@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:13.592
+00:00:00.040 --> 00:00:13.086
 En /admin/?tab=mobile, seleccione Teléfono OSCAR-MIKE (sin host ni puerto) y verifique
-/sensorhub/buckets/mobile/<laneKey>.
+el aviso de bloqueo por defecto y la ruta /sensorhub/buckets/mobile/{laneKey}.
 
 2
-00:00:14.909 --> 00:00:25.509
-En Usuarios y Roles (/users), cree una cuenta mobile-ingest limitada solo a cargas del
-teléfono, sin acceso web.
+00:00:13.396 --> 00:00:27.883
+Pulse Pair Phone para emitir un token Bearer oscar_mob_* ligado al carril con QR,
+pin TLS SPKI de LAN, selector de vencimiento y revocación inmediata.
 
 3
-00:00:28.050 --> 00:00:39.490
-En Mapa (/map), siga el marcador móvil en vivo y abra su ventana emergente con tasas,
-dosis, batería y estado de alarma.
+00:00:30.209 --> 00:00:41.649
+En Mapa (/map), siga el marcador del teléfono OSCAR-MIKE emparejado y abra su ventana
+emergente con tasas gamma/neutrón, dosis, batería y estado de alarma.
 
 4
-00:00:39.778 --> 00:00:51.876
-Opcionalmente active --mobile-ingest en el Federation Hub para cargar por HTTPS
-celular sin acceso VPN plano.
+00:00:41.918 --> 00:00:53.942
+Opcionalmente active --enable-mobile-ingest en el Federation Hub para que los teléfonos
+suban datos por HTTPS celular usando tokens Bearer oscar_mob_* ligados al carril.

@@ -1,21 +1,19 @@
 WEBVTT
 
 1
-00:00:00.843 --> 00:00:12.284
-Download oscar-4.5.16-autoinstall-usb-creator.zip (~250 KiB), run Install-OSCAR,
-switch among 11 languages, and pick Server USB, Desktop USB, or Local Install.
+00:00:00.040 --> 00:00:10.980
+Download oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB), run Install-OSCAR, switch among 11 languages, and pick Server USB, Desktop USB, or Local Install.
 
 2
-00:00:12.384 --> 00:00:22.340
-Step 2 automatically downloads and Ed25519 + SHA-256 verifies Ubuntu 26.04/24.04
-LTS and OSCAR—or expand Use local files instead for strictly offline staging.
+00:00:11.261 --> 00:00:23.543
+Step 2 automatically downloads and Ed25519 + SHA-256 verifies Ubuntu 26.04/24.04 LTS
+and OSCAR 4.5.20—or expand Use local files instead for strictly offline staging.
 
 3
-00:00:22.440 --> 00:00:33.759
-Enter site name, target language, keyboard, and hashed credentials on Step 3,
-review Safe BIOS & Boot Keys, and choose your protected 16+ GB USB on Step 4.
+00:00:23.860 --> 00:00:38.694
+Enter site hostname, target language, and hashed credentials on Step 3, then optionally
+expand Site Configuration Kit to pre-stage WPA2/WPA3 Wi-Fi for headless staging.
 
 4
-00:00:33.859 --> 00:00:45.440
-Open the offline 11-language Interactive Handover Guide HTML staged on USB for
-boot keys, the server Headless Appliance Console QR, or Desktop OSCAR Console.
+00:00:39.017 --> 00:00:56.177
+Review Safe BIOS & Boot Keys, verify your settings and protected 16+ GB USB on Step 4, and open the staged offline 11-language Interactive Handover Guide.

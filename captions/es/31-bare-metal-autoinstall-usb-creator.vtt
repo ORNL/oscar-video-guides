@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.843 --> 00:00:12.284
-Descargue oscar-4.5.16-autoinstall-usb-creator.zip (~250 KiB), abra Install-OSCAR,
+00:00:00.040 --> 00:00:10.980
+Descargue oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB), ejecute Install-OSCAR,
 cambie entre 11 idiomas y elija USB Servidor, USB Escritorio o Instalación Local.
 
 2
-00:00:12.384 --> 00:00:22.340
-El Paso 2 descarga y verifica (Ed25519 + SHA-256) Ubuntu 26.04/24.04 LTS y OSCAR
-automáticamente, o abra Usar archivos locales para preparación sin conexión.
+00:00:11.261 --> 00:00:23.543
+El Paso 2 descarga y verifica con Ed25519 + SHA-256 Ubuntu 26.04/24.04 LTS y
+OSCAR 4.5.20, o abra Usar archivos locales para preparación sin conexión.
 
 3
-00:00:22.440 --> 00:00:33.759
-Configure sitio, idioma destino, teclado y credenciales con hash en el Paso 3,
-revise la lista segura de BIOS y elija su unidad USB 16+ GB protegida en el Paso 4.
+00:00:23.860 --> 00:00:38.694
+Ingrese nombre de host, idioma y credenciales con hash en el Paso 3; opcionalmente
+abra el Kit de Sitio para preconfigurar Wi-Fi WPA2/WPA3 en preparación sin monitor.
 
 4
-00:00:33.859 --> 00:00:45.440
-Abra la Guía Interactiva HTML en 11 idiomas del USB sin conexión para teclas de
-arranque, el QR de la Consola de Dispositivo o el lanzador OSCAR Console.
+00:00:39.017 --> 00:00:56.177
+Revise Teclas Seguras de BIOS, verifique su configuración y unidad USB 16+ GB protegida
+en el Paso 4, y abra la Guía Interactiva sin conexión en 11 idiomas.

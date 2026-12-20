@@ -1,19 +1,19 @@
 1
-00:00:00,843 --> 00:00:12,284
-Téléchargez oscar-4.5.16-autoinstall-usb-creator.zip (~250 KiB), lancez Install-OSCAR,
+00:00:00,040 --> 00:00:10,980
+Téléchargez oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB), lancez Install-OSCAR,
 changez parmi 11 langues et choisissez USB Serveur, USB Bureau ou Local.
 
 2
-00:00:12,384 --> 00:00:22,340
-L'étape 2 télécharge et vérifie (Ed25519 + SHA-256) Ubuntu 26.04/24.04 LTS et
-OSCAR automatiquement, ou ouvrez Utiliser des fichiers locaux hors ligne.
+00:00:11,261 --> 00:00:23,543
+L'étape 2 télécharge et vérifie par Ed25519 + SHA-256 Ubuntu 26.04/24.04 LTS et
+OSCAR 4.5.20, ou ouvrez Utiliser des fichiers locaux hors ligne.
 
 3
-00:00:22,440 --> 00:00:33,759
-Saisissez site, langue cible, clavier et identifiants hachés à l'étape 3, consultez
-la liste sûre BIOS et choisissez votre clé USB 16+ Go protégée à l'étape 4.
+00:00:23,860 --> 00:00:38,694
+Saisissez le nom d'hôte, la langue et les identifiants hachés à l'étape 3, puis ouvrez
+en option le Kit de Site pour préconfigurer le Wi-Fi WPA2/WPA3 sans écran.
 
 4
-00:00:33,859 --> 00:00:45,440
-Ouvrez le Guide Interactif HTML 11 langues hors ligne sur USB pour les touches
-BIOS, le QR code de la Console d'Appliance ou le lanceur OSCAR Console.
+00:00:39,017 --> 00:00:56,177
+Consultez les Touches BIOS Sûres, vérifiez vos réglages et votre clé USB 16+ Go protégée
+à l'étape 4, puis ouvrez le Guide Interactif hors ligne en 11 langues.
