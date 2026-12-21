@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Active Development Notice:** This repository is part of [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. Features, workflows, and UI elements may evolve between releases; please report issues or feedback via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.20 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.22 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -70,9 +70,9 @@ All 44 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 28 | [Master OSCAR in the 23-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.6s | 4151.4 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
 | 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44.5s | 2787.6 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
 | 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 42s | 2080.7 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
-| 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 57.1s | 1740.9 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
+| 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 57.1s | 1740.8 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 37.5s | 3974.2 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
-| 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350, Kromek D5 & OSCAR-MIKE Phone)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 37.5s | 2929.7 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
+| 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 Backpack & OSCAR-MIKE Phone)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 36s | 1373.6 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 47.5s | 3743.8 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
 | 35 | [Deploy, Connect & Manage the Zero-Trust Federation Hub](#35-federation-hub-setup-site-connect-and-patching) ([MP4](videos/35-federation-hub-setup-site-connect-and-patching.mp4)) | Track A | 66.5s | 2393.1 KiB | [VTT](captions/35-federation-hub-setup-site-connect-and-patching.vtt) · [SRT](captions/35-federation-hub-setup-site-connect-and-patching.srt) |
 | 36 | [Configure Native UPS Monitoring, Power-Loss Alerts & Graceful Controlled Shutdown](#36-ups-monitoring-and-controlled-shutdown) ([MP4](videos/36-ups-monitoring-and-controlled-shutdown.mp4)) | Track A | 57.5s | 2216.5 KiB | [VTT](captions/36-ups-monitoring-and-controlled-shutdown.vtt) · [SRT](captions/36-ups-monitoring-and-controlled-shutdown.srt) |
@@ -442,13 +442,13 @@ Open Custom Dashboards (/dashboards) to launch starter templates such as Multi-L
 4. Click **Done** to lock the view-scoped layout and use **Import / Export** to download or restore validated JSON layouts (`<= 512 KiB`).
 
 <a id="33-mobile-radiation-detectors"></a>
-### 33. Configure & Monitor Mobile Radiation Detectors (RS-350, Kromek D5 & OSCAR-MIKE Phone)
+### 33. Configure & Monitor Mobile Radiation Detectors (RS-350 Backpack & OSCAR-MIKE Phone)
 
-Provision a Mobile Detector System (RS-350 Backpack, Kromek D5, or OSCAR-MIKE Phone) on the Mobile Detectors tab in the unified Admin Console (/admin/), track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).
+Provision a Mobile Detector System (RS-350 Backpack or OSCAR-MIKE Phone) on the Mobile Detectors tab in the unified Admin Console (/admin/), track live GPS trails and hotspot popups on Map (/map), and inspect live gamma/neutron counts and 1,024-channel spectra in Lane View (/lane-view).
 
-- **Video:** [Watch `33-mobile-radiation-detectors.mp4` (37.5s, 2929.7 KiB)](videos/33-mobile-radiation-detectors.mp4) · [WebVTT Captions](captions/33-mobile-radiation-detectors.vtt) · [SRT Captions](captions/33-mobile-radiation-detectors.srt)
+- **Video:** [Watch `33-mobile-radiation-detectors.mp4` (36s, 1373.6 KiB)](videos/33-mobile-radiation-detectors.mp4) · [WebVTT Captions](captions/33-mobile-radiation-detectors.vtt) · [SRT Captions](captions/33-mobile-radiation-detectors.srt)
 
-1. In the unified **Admin Console** (`/admin/?tab=mobile`), click **Add Mobile Detector** (`PatrolRS350`), select **RS-350 Backpack** (or **Kromek D5** / **OSCAR-MIKE Phone**), enter the detector TCP host and port for backpack units, and click **Save & Apply** + **Start**.
+1. In the unified **Admin Console** (`/admin/?tab=mobile`), click **Add Mobile Detector** (`PatrolRS350`), select **RS-350 Backpack** (or **OSCAR-MIKE Phone**), enter the detector TCP host and port for backpack units, and click **Save & Apply** + **Start**.
 2. Open **Map** (`/map`) to track the live roving walker marker, GPS breadcrumb trail, and spectroscopic alarm popups alongside fixed portal lanes.
 3. Click the mobile unit marker to open **Lane View** (`/lane-view`) and inspect the **LIVE** telemetry card, GPS coordinates, real-time gamma/neutron count waveforms, and full-channel energy spectrum.
 
@@ -579,7 +579,7 @@ Launch the isolated ephemeral Training Sandbox (:8444) with zero production data
 
 Use the compact 11-language oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB) on Windows 11, macOS, or Ubuntu to auto-download and Ed25519 + SHA-256 verify Ubuntu 26.04/24.04 LTS and OSCAR 4.5.20, configure site credentials and optional pre-staged WPA2/WPA3 Wi-Fi for headless staging, review Safe BIOS & Boot Keys, and build a verified Server USB, Desktop USB, or Local Install with an offline 11-language Interactive Handover Guide.
 
-- **Video:** [Watch `31-bare-metal-autoinstall-usb-creator.mp4` (57.1s, 1740.9 KiB)](videos/31-bare-metal-autoinstall-usb-creator.mp4) · [WebVTT Captions](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT Captions](captions/31-bare-metal-autoinstall-usb-creator.srt)
+- **Video:** [Watch `31-bare-metal-autoinstall-usb-creator.mp4` (57.1s, 1740.8 KiB)](videos/31-bare-metal-autoinstall-usb-creator.mp4) · [WebVTT Captions](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT Captions](captions/31-bare-metal-autoinstall-usb-creator.srt)
 
 1. Download `oscar-4.5.20-autoinstall-usb-creator.zip` (~250 KiB), run `Install-OSCAR`, choose among 11 languages, and pick **Dedicated Server USB**, **Standalone Desktop Workstation USB**, or **Install OSCAR on This Computer**.
 2. On Step 2 (**Get Files**), let the installer automatically download and Ed25519 + SHA-256 verify Ubuntu 26.04/24.04 LTS and `oscar-4.5.20` — or expand **Use local files instead** for strictly offline staging.

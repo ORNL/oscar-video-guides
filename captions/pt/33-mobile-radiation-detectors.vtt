@@ -1,16 +1,15 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:08.960
-Configure PatrolRS350 na aba Detectores Móveis (/admin/) junto a unidades Kromek D5 e
-telefones OSCAR-MIKE.
+00:00:00.040 --> 00:00:08.442
+Configure PatrolRS350 na aba Detectores Móveis (/admin/) junto a telefones OSCAR-MIKE.
 
 2
-00:00:09.562 --> 00:00:19.975
+00:00:08.765 --> 00:00:19.124
 Abra o Mapa (/map) para acompanhar o marcador móvel PatrolRS350 e a trilha GPS ao lado
 das faixas fixas.
 
 3
-00:00:23.039 --> 00:00:36.818
+00:00:21.565 --> 00:00:35.304
 Abra Visão da Faixa (/lane-view) para ver status AO VIVO, GPS, taxas gama/nêutron e
 espectro de 1.024 canais.

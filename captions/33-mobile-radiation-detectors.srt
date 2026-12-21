@@ -1,14 +1,11 @@
 1
-00:00:00,040 --> 00:00:08,960
-Configure PatrolRS350 on the Mobile Detectors tab in /admin/ alongside Kromek D5 and
-OSCAR-MIKE Phone units.
+00:00:00,040 --> 00:00:08,442
+Configure PatrolRS350 on the Mobile Detectors tab in /admin/ alongside OSCAR-MIKE Phone units.
 
 2
-00:00:09,562 --> 00:00:19,975
-Open Map (/map) to track the roving PatrolRS350 walker marker and live GPS breadcrumb
-trail alongside portal lanes.
+00:00:08,765 --> 00:00:19,124
+Open Map (/map) to track the roving PatrolRS350 walker marker and live GPS breadcrumb trail alongside portal lanes.
 
 3
-00:00:23,039 --> 00:00:36,818
-Open Lane View (/lane-view) for PatrolRS350 to inspect LIVE status, GPS coordinates,
-gamma/neutron counts, and the 1,024-channel spectrum.
+00:00:21,565 --> 00:00:35,304
+Open Lane View (/lane-view) for PatrolRS350 to inspect LIVE status, GPS coordinates, gamma/neutron counts, and the 1,024-channel spectrum.
