@@ -1,19 +1,24 @@
 1
-00:00:00,040 --> 00:00:10,980
-Baixe oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB), execute Install-OSCAR,
-alterne entre 11 idiomas e escolha USB Servidor, USB Desktop ou Instalação Local.
+00:00:00,040 --> 00:00:11,901
+Abra o aplicativo nativo OSCAR Installer & Imager sem privilégios, alterne entre
+11 idiomas e escolha Instalação Local, USB Servidor ou USB Desktop.
 
 2
-00:00:11,261 --> 00:00:23,543
-O Passo 2 baixa e verifica via Ed25519 + SHA-256 o Ubuntu 26.04/24.04 LTS e o
-OSCAR 4.5.20—ou expanda Usar arquivos locais para preparação offline.
+00:00:11,941 --> 00:00:23,342
+Selecione Ubuntu 26.04 ou 24.04 LTS com verificação Ed25519 do OSCAR 4.5.24,
+ou expanda Usar arquivos locais para preparação totalmente offline.
 
 3
-00:00:23,860 --> 00:00:38,694
-Informe nome do host, idioma e credenciais com hash no Passo 3 e, opcionalmente,
-expanda o Kit de Site para pré-configurar Wi-Fi WPA2/WPA3 sem monitor.
+00:00:23,596 --> 00:00:34,196
+Abra Configurações do Site para definir hostname, senhas com hash, criptografia
+LUKS2, IPv4 estático ou Wi-Fi WPA2/WPA3 opcional para bancada.
 
 4
-00:00:39,017 --> 00:00:56,177
-Revise Teclas Seguras de BIOS, confirme configurações e USB 16+ GB protegido no
-Passo 4, e abra o Guia Interativo offline em 11 idiomas.
+00:00:34,454 --> 00:00:45,894
+Abra Teclas de BIOS e Inicialização para ver atalhos dos fabricantes e manter
+o UEFI Secure Boot ativo sem ativar Legacy/CSM nem falhas Intel VMD.
+
+5
+00:00:46,155 --> 00:00:58,015
+Escolha o pendrive USB removível protegido de 16+ GB, confirme ERASE-USB e
+autorize apenas uma elevação para o utilitário assinado oscar-ctl.

@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Active Development Notice:** This repository is part of [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. Features, workflows, and UI elements may evolve between releases; please report issues or feedback via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.22 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.24 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -70,7 +70,7 @@ All 44 guides ship synchronized UTF-8 WebVTT (`.vtt`) and SubRip (`.srt`) tracks
 | 28 | [Master OSCAR in the 23-Lab Guided Academy & Isolated Training Sandbox](#28-hands-on-training-sandbox) ([MP4](videos/28-hands-on-training-sandbox.mp4)) | Track D | 100.6s | 4151.4 KiB | [VTT](captions/28-hands-on-training-sandbox.vtt) · [SRT](captions/28-hands-on-training-sandbox.srt) |
 | 29 | [Configure & Control Per-Lane Physical RPM Lights & Sound (WebRelay-Quad)](#29-lane-webrelay-lights-and-sound) ([MP4](videos/29-lane-webrelay-lights-and-sound.mp4)) | Track C | 44.5s | 2787.6 KiB | [VTT](captions/29-lane-webrelay-lights-and-sound.vtt) · [SRT](captions/29-lane-webrelay-lights-and-sound.srt) |
 | 30 | [Update OSCAR From the GUI & Choose Release Channels (GitHub & Offline .zip)](#30-zero-login-github-system-update) ([MP4](videos/30-zero-login-github-system-update.mp4)) | Track C | 42s | 2080.7 KiB | [VTT](captions/30-zero-login-github-system-update.vtt) · [SRT](captions/30-zero-login-github-system-update.srt) |
-| 31 | [Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 57.1s | 1740.8 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
+| 31 | [Deploy OSCAR Locally or Build a Bare-Metal Autoinstall USB (Native 11-Language OSCAR Installer & Imager)](#31-bare-metal-autoinstall-usb-creator) ([MP4](videos/31-bare-metal-autoinstall-usb-creator.mp4)) | Track D | 58.5s | 2020.6 KiB | [VTT](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT](captions/31-bare-metal-autoinstall-usb-creator.srt) |
 | 32 | [Build, Customize & Share Custom Widget Dashboards](#32-custom-widget-dashboards) ([MP4](videos/32-custom-widget-dashboards.mp4)) | Track C | 37.5s | 3974.2 KiB | [VTT](captions/32-custom-widget-dashboards.vtt) · [SRT](captions/32-custom-widget-dashboards.srt) |
 | 33 | [Configure & Monitor Mobile Radiation Detectors (RS-350 Backpack & OSCAR-MIKE Phone)](#33-mobile-radiation-detectors) ([MP4](videos/33-mobile-radiation-detectors.mp4)) | Track C | 36s | 1373.6 KiB | [VTT](captions/33-mobile-radiation-detectors.vtt) · [SRT](captions/33-mobile-radiation-detectors.srt) |
 | 34 | [Launch the Training Sandbox & Start Your First Guided Academy Lab](#34-start-training-sandbox-and-academy) ([MP4](videos/34-start-training-sandbox-and-academy.mp4)) | Track C | 47.5s | 3743.8 KiB | [VTT](captions/34-start-training-sandbox-and-academy.vtt) · [SRT](captions/34-start-training-sandbox-and-academy.srt) |
@@ -575,16 +575,16 @@ Launch the isolated ephemeral Training Sandbox (:8444) with zero production data
 4. Review **Release Channels, Continual Upgrades & 10-Year Storage**, enter the trainee name to download a watermarked 1-page PDF **Training Completion Record**, and run `oscar.sh sandbox stop` when finished to flush disposable sandbox volumes.
 
 <a id="31-bare-metal-autoinstall-usb-creator"></a>
-### 31. Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)
+### 31. Deploy OSCAR Locally or Build a Bare-Metal Autoinstall USB (Native 11-Language OSCAR Installer & Imager)
 
-Use the compact 11-language oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB) on Windows 11, macOS, or Ubuntu to auto-download and Ed25519 + SHA-256 verify Ubuntu 26.04/24.04 LTS and OSCAR 4.5.20, configure site credentials and optional pre-staged WPA2/WPA3 Wi-Fi for headless staging, review Safe BIOS & Boot Keys, and build a verified Server USB, Desktop USB, or Local Install with an offline 11-language Interactive Handover Guide.
+Use the native cross-platform Wails v3 OSCAR Installer & Imager on Windows 11, macOS, or Ubuntu in Least-Privilege Mode to verify Ed25519-signed OSCAR 4.5.24 and Ubuntu 26.04/24.04 LTS releases, customize site settings and optional bench Wi-Fi, review BIOS & Boot Keys, and install OSCAR locally or build a protected 16+ GB UEFI Secure Boot autoinstall USB via a single signed oscar-ctl elevation.
 
-- **Video:** [Watch `31-bare-metal-autoinstall-usb-creator.mp4` (57.1s, 1740.8 KiB)](videos/31-bare-metal-autoinstall-usb-creator.mp4) · [WebVTT Captions](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT Captions](captions/31-bare-metal-autoinstall-usb-creator.srt)
+- **Video:** [Watch `31-bare-metal-autoinstall-usb-creator.mp4` (58.5s, 2020.6 KiB)](videos/31-bare-metal-autoinstall-usb-creator.mp4) · [WebVTT Captions](captions/31-bare-metal-autoinstall-usb-creator.vtt) · [SRT Captions](captions/31-bare-metal-autoinstall-usb-creator.srt)
 
-1. Download `oscar-4.5.20-autoinstall-usb-creator.zip` (~250 KiB), run `Install-OSCAR`, choose among 11 languages, and pick **Dedicated Server USB**, **Standalone Desktop Workstation USB**, or **Install OSCAR on This Computer**.
-2. On Step 2 (**Get Files**), let the installer automatically download and Ed25519 + SHA-256 verify Ubuntu 26.04/24.04 LTS and `oscar-4.5.20` — or expand **Use local files instead** for strictly offline staging.
-3. On Step 3 (**Site Settings**), configure language, keyboard, hostname, and hashed credentials — and optionally open **Site Configuration Kit** to pre-stage `lanes.csv`, static IPv4, or WPA2/WPA3 **Pre-Staged Wi-Fi** (hashed PSK scrubbed automatically on first boot).
-4. Review **Safe BIOS & Boot Keys**, pick your protected 16+ GB USB on Step 4 (internal NVMe OS and `OSCAR_BACKUP` disks remain hidden), and open the staged offline 11-language Interactive Handover Guide.
+1. Launch the native **OSCAR Installer & Imager** in **Least-Privilege Mode**, switch among 11 languages, and pick **Install OSCAR on This Computer**, **Dedicated Server USB**, or **Standalone Desktop Workstation USB**.
+2. Select **Ubuntu 26.04 LTS** or **24.04 LTS** with live Ed25519-signed OSCAR 4.5.24 manifest and SHA-256 verification—or expand **Use local files instead** for air-gapped offline staging.
+3. Open **Edit Site Settings, Passwords & Network…** to configure computer hostname, hashed passwords, target language, optional LUKS2 encryption, static IPv4 (`192.0.2.20/24`), or bench staging WPA2/WPA3 Wi-Fi.
+4. Review **BIOS & Boot Keys**, select your protected 16+ GB removable USB drive (internal OS and `OSCAR_BACKUP` disks remain hidden), type `ERASE-USB`, and authorize one elevation prompt for the signed `oscar-ctl` helper.
 
 ## Track A — Deployment & Lifecycle (CLI)
 

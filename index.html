@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OSCAR 4.5.22 (Gelato) How-To Video Guides</title>
+  <title>OSCAR 4.5.24 (Gelato) How-To Video Guides</title>
   <style>
     :root {
       color-scheme: dark;
@@ -115,7 +115,7 @@
 </head>
 <body>
   <header>
-    <h1>OSCAR 4.5.22 (Gelato) How-To Video Guides</h1>
+    <h1>OSCAR 4.5.24 (Gelato) How-To Video Guides</h1>
     <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 11-language (English, Español, Français, Ελληνικά, 中文, हिन्दी, العربية, বাংলা, Português, Русский, اردو) closed captions and sequential step references.</p>
     <div class="caption-bar">
       <label for="caption-lang-select">Caption Language:</label>
@@ -1211,11 +1211,11 @@
         <div class="card-head">
           <span class="badge">31</span>
           <div>
-            <h2>Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)</h2>
-            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 57.1s · 1740.8 KiB · 1080p NVENC H.264 30 FPS</p>
+            <h2>Deploy OSCAR Locally or Build a Bare-Metal Autoinstall USB (Native 11-Language OSCAR Installer &amp; Imager)</h2>
+            <p class="meta">Track D — End-to-End Regression &amp; Multi-OS Capacity Scaling · 58.5s · 2020.6 KiB · 1080p NVENC H.264 30 FPS</p>
           </div>
         </div>
-        <p class="summary">Use the compact 11-language oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB) on Windows 11, macOS, or Ubuntu to auto-download and Ed25519 + SHA-256 verify Ubuntu 26.04/24.04 LTS and OSCAR 4.5.20, configure site credentials and optional pre-staged WPA2/WPA3 Wi-Fi for headless staging, review Safe BIOS &amp; Boot Keys, and build a verified Server USB, Desktop USB, or Local Install with an offline 11-language Interactive Handover Guide.</p>
+        <p class="summary">Use the native cross-platform Wails v3 OSCAR Installer &amp; Imager on Windows 11, macOS, or Ubuntu in Least-Privilege Mode to verify Ed25519-signed OSCAR 4.5.24 and Ubuntu 26.04/24.04 LTS releases, customize site settings and optional bench Wi-Fi, review BIOS &amp; Boot Keys, and install OSCAR locally or build a protected 16+ GB UEFI Secure Boot autoinstall USB via a single signed oscar-ctl elevation.</p>
         <video controls width="1920" height="1080" preload="metadata" playsinline>
           <source src="videos/31-bare-metal-autoinstall-usb-creator.mp4" type="video/mp4" />
           <track kind="captions" srclang="en" label="English" src="captions/31-bare-metal-autoinstall-usb-creator.vtt" default>
@@ -1231,15 +1231,15 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/31-bare-metal-autoinstall-usb-creator.vtt">
         </video>
         <ol class="steps">
-            <li>Download <code>oscar-4.5.20-autoinstall-usb-creator.zip</code> (~250 KiB), run <code>Install-OSCAR</code>, choose among 11 languages, and pick <strong>Dedicated Server USB</strong>, <strong>Standalone Desktop Workstation USB</strong>, or <strong>Install OSCAR on This Computer</strong>.</li>
-            <li>On Step 2 (<strong>Get Files</strong>), let the installer automatically download and Ed25519 + SHA-256 verify Ubuntu 26.04/24.04 LTS and <code>oscar-4.5.20</code> — or expand <strong>Use local files instead</strong> for strictly offline staging.</li>
-            <li>On Step 3 (<strong>Site Settings</strong>), configure language, keyboard, hostname, and hashed credentials — and optionally open <strong>Site Configuration Kit</strong> to pre-stage <code>lanes.csv</code>, static IPv4, or WPA2/WPA3 <strong>Pre-Staged Wi-Fi</strong> (hashed PSK scrubbed automatically on first boot).</li>
-            <li>Review <strong>Safe BIOS &amp; Boot Keys</strong>, pick your protected 16+ GB USB on Step 4 (internal NVMe OS and <code>OSCAR_BACKUP</code> disks remain hidden), and open the staged offline 11-language Interactive Handover Guide.</li>
+            <li>Launch the native <strong>OSCAR Installer &amp; Imager</strong> in <strong>Least-Privilege Mode</strong>, switch among 11 languages, and pick <strong>Install OSCAR on This Computer</strong>, <strong>Dedicated Server USB</strong>, or <strong>Standalone Desktop Workstation USB</strong>.</li>
+            <li>Select <strong>Ubuntu 26.04 LTS</strong> or <strong>24.04 LTS</strong> with live Ed25519-signed OSCAR 4.5.24 manifest and SHA-256 verification—or expand <strong>Use local files instead</strong> for air-gapped offline staging.</li>
+            <li>Open <strong>Edit Site Settings, Passwords &amp; Network…</strong> to configure computer hostname, hashed passwords, target language, optional LUKS2 encryption, static IPv4 (<code>192.0.2.20/24</code>), or bench staging WPA2/WPA3 Wi-Fi.</li>
+            <li>Review <strong>BIOS &amp; Boot Keys</strong>, select your protected 16+ GB removable USB drive (internal OS and <code>OSCAR_BACKUP</code> disks remain hidden), type <code>ERASE-USB</code>, and authorize one elevation prompt for the signed <code>oscar-ctl</code> helper.</li>
         </ol>
         <div class="links">
-          <a href="videos/31-bare-metal-autoinstall-usb-creator.mp4" aria-label="MP4 Video — Module 31: Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)">MP4 Video</a>
-          <a href="captions/31-bare-metal-autoinstall-usb-creator.vtt" aria-label="WebVTT (.vtt) — Module 31: Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)">WebVTT (.vtt)</a>
-          <a href="captions/31-bare-metal-autoinstall-usb-creator.srt" aria-label="SubRip (.srt) — Module 31: Build an Air-Gapped Ubuntu 24.04 / 26.04 LTS Autoinstall USB Drive (11-Language Guided Installer + Optional Wi-Fi)">SubRip (.srt)</a>
+          <a href="videos/31-bare-metal-autoinstall-usb-creator.mp4" aria-label="MP4 Video — Module 31: Deploy OSCAR Locally or Build a Bare-Metal Autoinstall USB (Native 11-Language OSCAR Installer &amp; Imager)">MP4 Video</a>
+          <a href="captions/31-bare-metal-autoinstall-usb-creator.vtt" aria-label="WebVTT (.vtt) — Module 31: Deploy OSCAR Locally or Build a Bare-Metal Autoinstall USB (Native 11-Language OSCAR Installer &amp; Imager)">WebVTT (.vtt)</a>
+          <a href="captions/31-bare-metal-autoinstall-usb-creator.srt" aria-label="SubRip (.srt) — Module 31: Deploy OSCAR Locally or Build a Bare-Metal Autoinstall USB (Native 11-Language OSCAR Installer &amp; Imager)">SubRip (.srt)</a>
         </div>
       </article>
 

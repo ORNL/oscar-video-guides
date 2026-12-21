@@ -1,21 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:10.980
-Téléchargez oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB), lancez Install-OSCAR,
-changez parmi 11 langues et choisissez USB Serveur, USB Bureau ou Local.
+00:00:00.040 --> 00:00:11.901
+Lancez l'application native OSCAR Installer & Imager sans privilèges, choisissez
+parmi 11 langues et sélectionnez Local, USB Serveur ou USB Poste.
 
 2
-00:00:11.261 --> 00:00:23.543
-L'étape 2 télécharge et vérifie par Ed25519 + SHA-256 Ubuntu 26.04/24.04 LTS et
-OSCAR 4.5.20, ou ouvrez Utiliser des fichiers locaux hors ligne.
+00:00:11.941 --> 00:00:23.342
+Choisissez Ubuntu 26.04 ou 24.04 LTS avec vérification Ed25519 d'OSCAR 4.5.24,
+ou ouvrez Utiliser des fichiers locaux pour un déploiement hors ligne.
 
 3
-00:00:23.860 --> 00:00:38.694
-Saisissez le nom d'hôte, la langue et les identifiants hachés à l'étape 3, puis ouvrez
-en option le Kit de Site pour préconfigurer le Wi-Fi WPA2/WPA3 sans écran.
+00:00:23.596 --> 00:00:34.196
+Ouvrez Paramètres du site pour définir nom d'hôte, mots de passe hachés,
+chiffrement LUKS2, IPv4 statique ou Wi-Fi WPA2/WPA3 optionnel.
 
 4
-00:00:39.017 --> 00:00:56.177
-Consultez les Touches BIOS Sûres, vérifiez vos réglages et votre clé USB 16+ Go protégée
-à l'étape 4, puis ouvrez le Guide Interactif hors ligne en 11 langues.
+00:00:34.454 --> 00:00:45.894
+Ouvrez Touches BIOS et démarrage pour consulter les raccourcis fabricant et
+garder UEFI Secure Boot actif tout en évitant Legacy/CSM et Intel VMD.
+
+5
+00:00:46.155 --> 00:00:58.015
+Sélectionnez la clé USB protégée de 16+ Go, confirmez ERASE-USB et validez
+une seule élévation pour l'assistant signé oscar-ctl.

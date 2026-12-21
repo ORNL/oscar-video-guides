@@ -1,21 +1,26 @@
 WEBVTT
 
 1
-00:00:00.040 --> 00:00:10.980
-Descargue oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB), ejecute Install-OSCAR,
-cambie entre 11 idiomas y elija USB Servidor, USB Escritorio o Instalación Local.
+00:00:00.040 --> 00:00:11.901
+Abra el instalador nativo OSCAR Installer & Imager sin privilegios, cambie entre
+11 idiomas y elija Instalación local, USB Servidor o USB Escritorio.
 
 2
-00:00:11.261 --> 00:00:23.543
-El Paso 2 descarga y verifica con Ed25519 + SHA-256 Ubuntu 26.04/24.04 LTS y
-OSCAR 4.5.20, o abra Usar archivos locales para preparación sin conexión.
+00:00:11.941 --> 00:00:23.342
+Seleccione Ubuntu 26.04 o 24.04 LTS con verificación Ed25519 de OSCAR 4.5.24,
+o abra Usar archivos locales para preparación totalmente sin conexión.
 
 3
-00:00:23.860 --> 00:00:38.694
-Ingrese nombre de host, idioma y credenciales con hash en el Paso 3; opcionalmente
-abra el Kit de Sitio para preconfigurar Wi-Fi WPA2/WPA3 en preparación sin monitor.
+00:00:23.596 --> 00:00:34.196
+Abra Editar configuración del sitio para definir nombre de host, contraseñas
+con hash, cifrado LUKS2, IPv4 estática o Wi-Fi WPA2/WPA3 opcional.
 
 4
-00:00:39.017 --> 00:00:56.177
-Revise Teclas Seguras de BIOS, verifique su configuración y unidad USB 16+ GB protegida
-en el Paso 4, y abra la Guía Interactiva sin conexión en 11 idiomas.
+00:00:34.454 --> 00:00:45.894
+Abra Teclas de BIOS y arranque para ver accesos de fabricantes y mantener
+UEFI Secure Boot activo sin caer en Legacy/CSM ni fallos de Intel VMD.
+
+5
+00:00:46.155 --> 00:00:58.015
+Elija su unidad USB extraíble protegida de 16+ GB, confirme ERASE-USB y
+autorice una sola elevación para el asistente firmado oscar-ctl.

@@ -1,17 +1,19 @@
 1
-00:00:00,040 --> 00:00:10,980
-Download oscar-4.5.20-autoinstall-usb-creator.zip (~250 KiB), run Install-OSCAR, switch among 11 languages, and pick Server USB, Desktop USB, or Local Install.
+00:00:00,040 --> 00:00:11,901
+Launch the native OSCAR Installer & Imager in Least-Privilege Mode, switch among 11 languages, and pick Local Install, Server USB, or Desktop USB.
 
 2
-00:00:11,261 --> 00:00:23,543
-Step 2 automatically downloads and Ed25519 + SHA-256 verifies Ubuntu 26.04/24.04 LTS
-and OSCAR 4.5.20—or expand Use local files instead for strictly offline staging.
+00:00:11,941 --> 00:00:23,342
+Select Ubuntu 26.04 or 24.04 LTS with live Ed25519-signed OSCAR 4.5.24 verification, or expand Use local files instead for air-gapped offline staging.
 
 3
-00:00:23,860 --> 00:00:38,694
-Enter site hostname, target language, and hashed credentials on Step 3, then optionally
-expand Site Configuration Kit to pre-stage WPA2/WPA3 Wi-Fi for headless staging.
+00:00:23,596 --> 00:00:34,196
+Open Edit Site Settings to configure hostname, hashed passwords, LUKS2 encryption, static IPv4, or optional WPA2/WPA3 Wi-Fi for bench staging.
 
 4
-00:00:39,017 --> 00:00:56,177
-Review Safe BIOS & Boot Keys, verify your settings and protected 16+ GB USB on Step 4, and open the staged offline 11-language Interactive Handover Guide.
+00:00:34,454 --> 00:00:45,894
+Open BIOS & Boot Keys to check vendor boot-menu shortcuts and keep UEFI Secure Boot enabled while avoiding Legacy/CSM or VMD pitfalls.
+
+5
+00:00:46,155 --> 00:00:58,015
+Pick your protected 16+ GB removable USB drive, confirm ERASE-USB, and authorize one elevation prompt for the signed oscar-ctl helper to build it.
