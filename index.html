@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OSCAR 4.5.24 (Gelato) How-To Video Guides</title>
+  <title>OSCAR 4.6.0 (Empanada) How-To Video Guides</title>
   <style>
     :root {
       color-scheme: dark;
@@ -115,7 +115,7 @@
 </head>
 <body>
   <header>
-    <h1>OSCAR 4.5.24 (Gelato) How-To Video Guides</h1>
+    <h1>OSCAR 4.6.0 (Empanada) How-To Video Guides</h1>
     <p>Human-paced, step-by-step 1080p workflow screen recordings encoded via NVIDIA RTX 5060 Ti hardware NVENC H.264 (NV12 4:2:0, 8s GOP 240, 30 FPS CFR) with synchronized 11-language (English, Español, Français, Ελληνικά, 中文, हिन्दी, العربية, বাংলা, Português, Русский, اردو) closed captions and sequential step references.</p>
     <div class="caption-bar">
       <label for="caption-lang-select">Caption Language:</label>
@@ -943,7 +943,7 @@
           <track kind="captions" srclang="ur" label="اردو" src="captions/ur/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt">
         </video>
         <ol class="steps">
-            <li>On Windows 11 x86-64 (Administrator PowerShell 5.1), run <code>.\oscar.bat host-check</code>, <code>.\oscar.bat prepare-host</code>, and <code>.\oscar.bat migrate-wsl</code> to provision dedicated non-sparse <code>OSCAR-Linux</code> WSL 2 with native Docker Engine (no Docker Desktop) and connect outbound TLS <code>443</code> via <code>.\oscar-remote-access.ps1 configure</code>.</li>
+            <li>On Windows 11 x86-64 (Administrator PowerShell 5.1), run <code>.\oscar.bat host-check</code>, <code>.\oscar.bat prepare-host</code>, and <code>.\oscar.bat migrate-wsl</code> to provision dedicated non-sparse <code>OSCAR-Linux</code> WSL 2 with native Docker Engine (no Docker Desktop) and connect outbound TLS <code>443</code> via <code>.\oscar.bat remote-access configure</code>.</li>
             <li>Launch <strong>OSCAR Maintenance Utility</strong> from the All-Users Start Menu (UAC elevation) or <code>.\oscar.bat maintenance-gui</code> to patch the <code>OSCAR-Linux</code> guest OS, perform controlled restarts, compact the VHDX safely, run offline bundle upgrades with <code>WAITING_FOR_BACKUP</code> queuing, or export Support Bundles (including multi-admin <code>S4U</code> Broker execution via <code>OSCAR-Maintenance-Worker</code>).</li>
             <li>When enabling <code>100%</code> per-lane Container &amp; License Plate OCR (<code>ocrConfig.enabled = true</code>), size Windows 11 WSL 2 deployments to <code>1–8</code> lanes (<code>6</code> lanes validated) for smooth <code>200 ms</code> (<code>5 Hz</code>) radiation plots, and deploy <code>25–50</code> OCR lanes on Ubuntu Server 24.04/26.04 LTS bare-metal.</li>
             <li>Verify smooth <code>5 Hz</code> Gamma and Neutron waveforms alongside live <code>1080p</code> camera video on a right-sized lane.</li>
