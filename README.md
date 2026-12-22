@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Active Development Notice:** This repository is part of [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. Features, workflows, and UI elements may evolve between releases; please report issues or feedback via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
 
-Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.5.24 (Gelato)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
+Human-paced, single-task `1920x1080` screen-recording guides covering every major workflow in **OSCAR 4.6.0 (Empanada)** ([`ORNL/oscar`](https://github.com/ORNL/oscar)). Each module starts immediately at `00:00` with the workflow action, runs under 2 minutes, includes embedded `mov_text` soft subtitles plus 11-language (`en`, `es`, `fr`, `el`, `zh`, `hi`, `ar`, `bn`, `pt`, `ru`, `ur`) standalone `.vtt` / `.srt` caption files, and pairs with a 3-to-4-step sequential reference block.
 
 ## Encoding & Playback Profile
 
@@ -533,7 +533,7 @@ Prepare unattended 24/7 Windows 11 hosts with native OSCAR-Linux WSL 2 (zero Doc
 
 - **Video:** [Watch `23-windows-wsl2-host-readiness-and-ocr-scaling.mp4` (53s, 6057.2 KiB)](videos/23-windows-wsl2-host-readiness-and-ocr-scaling.mp4) · [WebVTT Captions](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.vtt) · [SRT Captions](captions/23-windows-wsl2-host-readiness-and-ocr-scaling.srt)
 
-1. On Windows 11 x86-64 (Administrator PowerShell 5.1), run `.\oscar.bat host-check`, `.\oscar.bat prepare-host`, and `.\oscar.bat migrate-wsl` to provision dedicated non-sparse `OSCAR-Linux` WSL 2 with native Docker Engine (no Docker Desktop) and connect outbound TLS `443` via `.\oscar-remote-access.ps1 configure`.
+1. On Windows 11 x86-64 (Administrator PowerShell 5.1), run `.\oscar.bat host-check`, `.\oscar.bat prepare-host`, and `.\oscar.bat migrate-wsl` to provision dedicated non-sparse `OSCAR-Linux` WSL 2 with native Docker Engine (no Docker Desktop) and connect outbound TLS `443` via `.\oscar.bat remote-access configure`.
 2. Launch **OSCAR Maintenance Utility** from the All-Users Start Menu (UAC elevation) or `.\oscar.bat maintenance-gui` to patch the `OSCAR-Linux` guest OS, perform controlled restarts, compact the VHDX safely, run offline bundle upgrades with `WAITING_FOR_BACKUP` queuing, or export Support Bundles (including multi-admin `S4U` Broker execution via `OSCAR-Maintenance-Worker`).
 3. When enabling `100%` per-lane Container & License Plate OCR (`ocrConfig.enabled = true`), size Windows 11 WSL 2 deployments to `1–8` lanes (`6` lanes validated) for smooth `200 ms` (`5 Hz`) radiation plots, and deploy `25–50` OCR lanes on Ubuntu Server 24.04/26.04 LTS bare-metal.
 4. Verify smooth `5 Hz` Gamma and Neutron waveforms alongside live `1080p` camera video on a right-sized lane.
